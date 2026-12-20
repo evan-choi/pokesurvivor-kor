@@ -469,7 +469,7 @@ test('shop translates every rotating TM while keeping type badges and prices int
     await expect(frame.locator('#shop-body b .tag-chip')).toHaveText(shopMoves.map(() => '에스퍼'));
     await expect(frame.locator('#shop-body .cat')).toHaveText(shopMoves.map(() => '특수'));
     expect(await frame.locator('#shop-body .sub').allTextContents()).toEqual(expect.arrayContaining([expect.stringContaining('마비')]));
-    expect((await frame.locator('#shop-body .sub').allTextContents()).some((text) => /[A-Za-z]/.test(text))).toBe(false);
+    expect((await frame.locator('#shop-body .sub').allTextContents()).some((text) => /[A-Za-z]/.test(text.replace(/\bHP\b/g, '')))).toBe(false);
     await expect(frame.locator('#shop-body button')).toHaveText(shopMoves.map(() => '1,500'));
   }
   await popup.evaluate(() => chrome.storage.local.set({ enabled: false }));

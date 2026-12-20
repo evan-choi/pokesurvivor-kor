@@ -1548,7 +1548,7 @@ globalThis.PSKO_MESSAGES = (globalThis.PSKO_MESSAGES || []).concat([
   ["Ala Mortífera", "Oblivion Wing", "데스윙"],
   ["Llama Embrujada", "Mystical Fire", "매지컬플레임"],
   ["Danza Aleteo", "Quiver Dance", "나비춤"],
-  ["Psicoataque", "Psystrike", "사이코브레이크"],
+  ["Onda Mental", "Psystrike", "사이코브레이크"],
   ["Hidrovapor", "Hydro Steam", "하이드로스팀"],
   ["Roca Veloz", "Accelerock", "액셀록"],
   ["Una onda de dragón enorme y lenta que atraviesa a todos los que pilla.", "A huge, slow dragon wave that pierces everything it catches.", "거대하고 느린 드래곤의 파동이 닿는 모든 적을 관통합니다."],

@@ -20,6 +20,7 @@ function boot(preferences = {}) {
       ['Tu apodo es {x}', 'Your nickname is {x}', '내 닉네임은 {x}입니다'],
       ['¡{x} necesita ayuda! · {x} m', '{x} needs help! · {x} m', '{name} 님에게 도움이 필요합니다! · {x} m']],
     PSKO_POKEMON: { Shaymin: '쉐이미' },
+    PSKO_ABILITIES: { 'Espejo Mágico': '매직미러', 'Magic Bounce': '매직미러', Simple: '단순' },
   });
   vm.runInContext(source, context);
   const choices = [['es', 'Español', 'es-ES'], ['en', 'English', 'en-GB'], ['fr', 'Français', 'fr-FR']];
@@ -42,6 +43,9 @@ test('Korean is registered before the game consumes its locales and dictionaries
   assert.equal(dictionary.Luminosfera, '빛의구슬');
   assert.equal(dictionary['Luminous Orb'], '빛의구슬');
   assert.equal(dictionary.Shaymin, '쉐이미');
+  assert.equal(dictionary['Espejo Mágico'], '매직미러');
+  assert.equal(dictionary['Magic Bounce'], '매직미러');
+  assert.equal(dictionary.Simple, undefined);
   assert.equal(dictionary['빛의구슬'], '빛의구슬');
   assert.equal(dictionary['쉐이미'], '쉐이미');
   assert.equal(dictionary['내 닉네임은 {x}입니다'], undefined);

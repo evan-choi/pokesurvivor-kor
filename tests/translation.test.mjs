@@ -5,7 +5,7 @@ import vm from 'node:vm';
 
 const extensionUrl = new URL('../extension/', import.meta.url);
 const gameDictionaries = [
-  ['moves', 368],
+  ['moves', 862],
   ['menus', 300],
   ['progress', 501],
   ['settings', 288],
@@ -70,7 +70,7 @@ test('all power moves use their official Korean names in both game languages', (
 
 test('new game news translates the complete Spanish and English paragraphs', () => {
   const { entries } = JSON.parse(readFileSync(new URL('fixtures/official-game-news.json', import.meta.url), 'utf8'));
-  assert.equal(entries.length, 52);
+  assert.equal(entries.length, 206);
   for (const { spanish, english, korean } of entries) {
     assert.equal(translate(spanish), korean, spanish);
     assert.equal(translate(english), korean, english);
@@ -377,6 +377,10 @@ test('Psychic is distinguished as a type or a move', () => {
   assert.equal(context.PSKO.translateMove('Psychic Fangs'), '사이코팽');
   assert.equal(context.PSKO.translateMove('Psychic Fangs Lv.3'), '사이코팽 레벨 3');
   assert.equal(context.PSKO.translateMove(null), null);
+  assert.equal(context.PSKO.translateMove('기술머신 에스퍼 +'), '기술머신 사이코키네시스 +');
+  assert.equal(context.PSKO.translateMove('에스퍼 (기본)'), '사이코키네시스 (기본)');
+  assert.equal(context.PSKO.translateMove('에스퍼 타입'), '에스퍼 타입');
+  assert.equal(translate('에스퍼'), '에스퍼');
 });
 
 test('starting-move labels preserve all move names, including short names and type homonyms', () => {
@@ -410,7 +414,7 @@ test('all base game messages have complete translations and matching placeholder
       assert.deepEqual(placeholders(korean), placeholders(english), `${name}[${index}] English placeholders`);
     }
   }
-  assert.equal(total, 1457);
+  assert.equal(total, 1951);
 });
 
 test('audited interface, shop and changelog text resolves as a complete phrase in both input forms', () => {
@@ -428,14 +432,14 @@ test('audited interface, shop and changelog text resolves as a complete phrase i
 
 test('every current move uses its Korean name and a complete translated description', () => {
   const { moves } = JSON.parse(readFileSync(new URL('./fixtures/official-game-moves.json', import.meta.url), 'utf8'));
-  assert.equal(moves.length, 176);
+  assert.equal(moves.length, 442);
   for (const { id, name: [spanish, english, korean], desc } of moves) {
     assert.equal(context.PSKO.translateMove(spanish), korean, id);
     assert.equal(context.PSKO.translateMove(english), korean, id);
     assert.equal(context.PSKO.translateMove(`TM ${english}`), `기술머신 ${korean}`, id);
     assert.equal(context.PSKO.translateMove(`MT ${spanish}`), `기술머신 ${korean}`, id);
     for (const text of desc) {
-      assert.doesNotMatch(translate(text).replace(/\b(?:HP|XP|DPS)\b|DD(?=래리어트)/g, ''), /[\p{Script=Latin}\p{Script=Han}]/u, id);
+      assert.doesNotMatch(translate(text).replace(/\b(?:HP|XP|DPS)\b|DD(?=래리어트)|V(?=제너레이트)/g, ''), /[\p{Script=Latin}\p{Script=Han}]/u, id);
     }
   }
   assert.equal(translate('Turtwig can learn it'), '학습 가능: 모부기');
@@ -450,8 +454,8 @@ test('hover descriptions cover all current moves and fully translate evolved nam
     const data = context.PSKO_MOVE_INFO[id];
     for (const name of data.name) assert.equal(context.PSKO.translateMove(name), korean, id);
     for (const entry of [data, data.evo].filter(Boolean)) {
-      for (const name of entry.name) assert.doesNotMatch(context.PSKO.translateMove(name).replace(/DD(?=래리어트)/g, ''), /[\p{Script=Latin}\p{Script=Han}]/u, id);
-      for (const desc of entry.desc) assert.doesNotMatch(translate(desc).replace(/\b(?:HP|XP|DPS)\b|DD(?=래리어트)/g, ''), /[\p{Script=Latin}\p{Script=Han}]/u, id);
+      for (const name of entry.name) assert.doesNotMatch(context.PSKO.translateMove(name).replace(/DD(?=래리어트)|V(?=제너레이트)/g, ''), /[\p{Script=Latin}\p{Script=Han}]/u, id);
+      for (const desc of entry.desc) assert.doesNotMatch(translate(desc).replace(/\b(?:HP|XP|DPS)\b|DD(?=래리어트)|V(?=제너레이트)/g, ''), /[\p{Script=Latin}\p{Script=Han}]/u, id);
     }
   }
 });

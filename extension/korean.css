@@ -191,7 +191,12 @@ html.psko-enabled .tab {
 }
 
 /* Keep ordinary purchases beside their descriptions. */
-html.psko-enabled #upg-list > .upg-item {
+html.psko-enabled #menu-twitch-t {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+html.psko-enabled #upg-list > .upg-item:not(.pres-row) {
   grid-template-columns: 40px minmax(0, 1fr) auto;
 }
 

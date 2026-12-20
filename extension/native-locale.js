@@ -13,6 +13,10 @@
   const messages = Object.fromEntries((globalThis.PSKO_MESSAGES || []).flatMap(([spanish, english, korean]) =>
     [[spanish, korean], [english, korean]]));
   Object.assign(messages, globalThis.PSKO_POKEMON);
+  // Match compound abilities before the native DOM hook translates their individual words.
+  for (const [name, korean] of Object.entries(globalThis.PSKO_ABILITIES || {})) {
+    if (name.includes(' ')) messages[name] ??= korean;
+  }
   // The native game translates this template before substituting the species.
   messages['{x} Primigenio'] = '원시{x}';
   messages['Primal {x}'] = '원시{x}';

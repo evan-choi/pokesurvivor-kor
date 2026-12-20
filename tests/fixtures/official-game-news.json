@@ -1,265 +1,1035 @@
 {
-  "source": "https://pokesurvivor.com/js/app.min.js?v=05f665510a",
+  "source": "https://pokesurvivor.com/js/app.min.js?v=5b0575a351",
   "entries": [
     {
-      "spanish": "Con cuenta, el Casino Rocket y abrir huevos necesitan conexión, como la gacha. Los tickets que coges en una partida se guardan al acabarla; si el juego se cierra a mitad, te llegan al volver a entrar.",
-      "english": "With an account, the Rocket Casino and hatching eggs need a connection, like the gacha. The tickets you pick up in a run are saved when it ends; if the game closes halfway, you get them when you come back.",
-      "korean": "계정으로 플레이할 때는 뽑기와 마찬가지로 로켓 카지노 이용과 알 부화에도 인터넷 연결이 필요합니다. 전투 중 얻은 티켓은 전투가 끝날 때 저장되며, 도중에 게임이 닫혀도 다시 접속하면 받을 수 있습니다."
+      "spanish": "Cooperativo sin «reconectando», partidas más fluidas y muchos arreglos",
+      "english": "Co-op without “reconnecting”, smoother runs and lots of fixes",
+      "korean": "협동 플레이 재연결 문제 해결과 성능 개선"
     },
     {
-      "spanish": "Cooperativo: la partida ya no se queda parada para siempre con «X está eligiendo…» cuando X ya había elegido. Pasaba al coger un objeto con otra elección abierta (otro objeto, la evolución, un vínculo…) y, siempre, con el regalo de Munchlax, que deja un objeto por jugador y se los llevaba todos uno detrás de otro. Ahora cada objeto espera su turno.",
-      "english": "Co-op: the run no longer stays paused forever with «X is choosing…» when X had already chosen. It happened when picking up an item with another choice open (another item, evolution, a bond…) and, every time, with Munchlax's gift, which leaves one item per player and one player picked them all up back to back. Now each item waits its turn.",
-      "korean": "협동 플레이에서 팀원이 이미 선택했는데도 ‘선택 중…’ 안내와 함께 전투가 계속 멈추던 문제를 수정했습니다. 도구, 진화, 연계 등을 선택하는 중에 다른 도구를 주우면 발생했습니다. 특히 먹고자의 선물은 플레이어마다 도구를 하나씩 주는데, 한 명이 연속으로 모두 주우면서 항상 문제가 생겼습니다. 이제 각 도구를 차례로 선택합니다."
+      "spanish": "Dinamax, Gigamax y Teracristal ahora también suben el daño de los ataques que vuelan (Lanzallamas, bolas que persiguen, que rebotan, bumeranes…), y con Dinamax también salpican: antes sólo valían para los ataques que golpean, y con una build de proyectiles el poder casi no subía tu daño.",
+      "english": "Dynamax, Gigantamax and Terastal now also boost the damage of flying attacks (Flamethrower, homing, bouncing and boomerang shots…), and with Dynamax they splash too: before, they only worked for attacks that strike, so with a projectile build the power barely raised your damage.",
+      "korean": "다이맥스, 거다이맥스, 테라스탈이 화염방사와 추적·반사·부메랑 등 날아가는 공격의 피해도 높입니다. 다이맥스는 주변 피해도 줍니다. 이전에는 직접 타격에만 적용되어 투사체 위주 구성은 피해가 거의 늘지 않았습니다."
     },
     {
-      "spanish": "Con cuatro objetos (carta Cuarto objeto), la tecla 5, «Quedarme con los que llevo», ya funciona, y el título dice que puedes llevar cuatro. Al evolucionar, las teclas valen para todas las cartas (Eevee tiene más de cuatro).",
-      "english": "With four items (Fourth Item card), the 5 key, «Keep the ones I have», now works, and the title says you can hold four. When evolving, the keys work for every card (Eevee has more than four).",
-      "korean": "‘네 번째 도구’ 카드로 도구를 4개 지닐 때도 5번 키의 ‘현재 도구 유지’가 작동하며, 제목에도 도구를 4개 지닐 수 있다고 표시됩니다. 포켓몬 진화 시 모든 선택 카드에 단축키가 적용됩니다. 이브이처럼 선택지가 4개를 넘는 경우도 지원합니다."
+      "spanish": "Partidas más fluidas con muchos enemigos, ataques y efectos en pantalla, sobre todo en el móvil; también van más fluidas la Sentencia, la Tienda Kecleon, la Colección y el buscador de Maestría. Las chispas de los poderes salen igual con cualquier número de FPS y las Z de los Pokémon dormidos ahora son de píxeles.",
+      "english": "Smoother runs with lots of enemies, attacks and effects on screen, especially on phones; the Judgment, Kecleon Shop, Collection and Mastery search are smoother too. Power sparkles look the same at any frame rate, and the Z's over sleeping Pokémon are now pixel art.",
+      "korean": "적과 공격, 효과가 많을 때 특히 모바일에서 더 부드럽게 진행됩니다. 심판, 켈리몬 상점, 도감, 숙련도 검색도 개선했습니다. 특수 능력의 불꽃은 프레임에 관계없이 같아졌고 잠든 포켓몬의 수면 표시는 픽셀 그림으로 바꿨습니다."
     },
     {
-      "spanish": "Si el navegador reiniciaba la gráfica (un parpadeo de toda la página), el suelo salía negro a trozos y los árboles, las rocas y los ataques dejaban de verse, a veces hasta recargar la página. Ahora se vuelven a pintar solos.",
-      "english": "If the browser restarted its graphics (the whole page flickering), the ground turned black in patches and trees, rocks and attacks stopped showing, sometimes until reloading the page. Now they redraw themselves.",
-      "korean": "브라우저가 그래픽 처리를 다시 시작하며 페이지 전체가 깜빡이면 바닥 일부가 검게 보이고 나무, 바위, 공격이 사라지던 문제를 수정했습니다. 새로고침할 때까지 이어지기도 했던 현상이며, 이제 자동으로 다시 그립니다."
+      "spanish": "Sprites nuevos con todas sus animaciones (andar, atacar, recibir golpes) para 30 megaevoluciones (Mega Diancie, Mega Rayquaza, Mega Charizard X, Mega Lucario…), Mega Mewtwo Y, Cufant y los shiny de Barraskewda y Naclstack: antes tenían un solo dibujo quieto.",
+      "english": "New sprites with all their animations (walking, attacking, getting hit) for 30 Mega Evolutions (Mega Diancie, Mega Rayquaza, Mega Charizard X, Mega Lucario…), Mega Mewtwo Y, Cufant and shiny Barraskewda and Naclstack: they used to have a single still frame.",
+      "korean": "정지 그림만 있던 메가진화 30종(메가디안시, 메가레쿠쟈, 메가리자몽X, 메가루카리오 등), 메가뮤츠Y, 끼리동, 색이 다른 꼬치조와 스태솔트에 걷기, 공격, 피격 동작을 모두 추가했습니다."
     },
     {
-      "spanish": "Con el juego en chino, abrir el Vestidor de algunos Pokémon (Pikachu, por ejemplo) ya no deja la pantalla congelada.",
-      "english": "With the game in Chinese, opening the Wardrobe of some Pokémon (Pikachu, for example) no longer freezes the screen.",
-      "korean": "중국어로 플레이할 때 피카츄 등 일부 포켓몬의 드레스룸을 열면 화면이 멈추던 문제를 수정했습니다."
+      "spanish": "El juego pesa un tercio menos: carga antes y ocupa mucho menos en el navegador (ya no guarda una copia de cada versión).",
+      "english": "The game is a third smaller: it loads faster and takes up much less space in your browser (it no longer keeps a copy of every version).",
+      "korean": "게임 크기가 3분의 1 줄어 더 빨리 불러옵니다. 버전마다 사본을 보관하지 않아 브라우저 저장 공간도 훨씬 적게 씁니다."
     },
     {
-      "spanish": "Mando: tu poder (Mega, Dinamax, Z o Teracristal) pasa al botón B, y X usa siempre la esfera elegida (con el poder listo, X no la usaba).",
-      "english": "Controller: your power (Mega, Dynamax, Z or Terastal) moves to the B button, and X always uses the selected orb (with the power ready, X didn't use it).",
-      "korean": "컨트롤러의 특수 능력(메가진화, 다이맥스, Z기술, 테라스탈)을 B 버튼으로 옮겼습니다. X 버튼은 항상 선택한 구슬을 사용합니다. 특수 능력이 준비되면 X 버튼으로 구슬을 사용할 수 없던 문제를 수정했습니다."
+      "spanish": "La barra de maestría de tu compañero y el icono de maestría de su ficha llevan a la pantalla Maestría.",
+      "english": "Your partner's mastery bar and the mastery icon on its entry now open the Mastery screen.",
+      "korean": "파트너의 숙련도 표시줄과 상세 정보의 숙련도 아이콘으로 숙련도 화면을 열 수 있습니다."
     },
     {
-      "spanish": "Ranking en grupo",
-      "english": "Group leaderboard",
-      "korean": "그룹 순위표"
+      "spanish": "Cooperativo: si te quedas fuera de la partida del grupo mucho rato (el móvil bloqueado, otra app) y al volver el grupo ya ha seguido sin ti, tu partida termina ahí con lo que llevabas, como al salir. Si vuelves a tiempo (al anfitrión se le espera un minuto), sigues con ellos.",
+      "english": "Co-op: if you are away from the group's run for a long time (phone locked, another app) and the group has carried on without you when you return, your run ends there with what you had, as if you had left. If you come back in time (the host is waited for one minute), you keep playing with them.",
+      "korean": "협동 플레이 중 휴대폰 잠금이나 다른 앱 사용으로 오래 자리를 비워 그룹이 이미 진행했다면 나간 것처럼 기존 획득물을 유지하고 전투를 마칩니다. 제때 돌아오면 함께 계속합니다. 방장은 1분간 기다립니다."
     },
     {
-      "spanish": "Compras que se quedan",
-      "english": "Purchases that stick",
-      "korean": "구매 내역 저장 개선"
+      "spanish": "Cooperativo: lo que gana el grupo mientras tienes el juego escondido, bloqueado o sin conexión no es tuyo (ni monedas, ni tickets, ni shinies, ni lo que se reparte); bloquear el móvil ya no sirve para quitarte de encima a los enemigos ni a Arceus; y si te quedas fuera más de lo que el grupo te espera, tu partida termina con lo que llevabas también aunque no haya conexión con el servidor.",
+      "english": "Co-op: what the group earns while your game is hidden, locked or offline is no longer yours (no coins, tickets, shinies or shared rewards); locking your phone no longer shakes off enemies or Arceus; and if you're away longer than the group waits for you, your run ends with what you had even without a connection to the server.",
+      "korean": "협동 중 게임을 숨기거나 화면을 잠그거나 연결이 끊긴 동안에는 그룹이 얻은 코인, 티켓, 색이 다른 포켓몬과 공유 보상을 받지 못합니다. 화면을 잠가도 적이나 아르세우스를 따돌릴 수 없습니다. 대기 시간을 넘기면 서버 연결 없이도 기존 획득물을 유지하고 종료합니다."
     },
     {
-      "spanish": "Con cuenta, los huevos (de la gacha, las misiones y las grietas) quedan en tu cuenta en cuanto los consigues: el de una misión llega a los pocos segundos de recogerla y el de una grieta, al acabar la partida.",
-      "english": "With an account, eggs (from the gacha, missions and rifts) go straight to your account: a mission's egg arrives a few seconds after claiming it, and a rift's when the run ends.",
-      "korean": "계정으로 플레이할 때 뽑기, 미션, 균열에서 얻은 알을 계정에 바로 저장합니다. 미션 보상 알은 보상을 받은 뒤 몇 초 안에, 균열 보상 알은 전투가 끝날 때 지급됩니다."
+      "spanish": "En el móvil, entrar y elegir apodo ya no abren el teclado solos, y las pestañas se pueden elegir con el teclado. Ajustes › Acerca de enseña la versión exacta del juego.",
+      "english": "On phones, signing in and choosing a nickname no longer pop up the keyboard by themselves, and tabs can be reached with the keyboard. Settings › About shows the exact game version.",
+      "korean": "휴대폰에서 로그인과 닉네임 선택 시 키보드가 자동으로 뜨지 않습니다. 키보드로 탭에 접근할 수 있고 설정의 정보에서 정확한 버전을 확인할 수 있습니다."
     },
     {
-      "spanish": "Si al tirar en el gacha o apostar en el casino no te llegaban los tickets o las monedas, el juego seguía enseñando los que no tenías. Ahora enseña los de verdad.",
-      "english": "If you didn't have enough tickets or coins to pull in the gacha or bet in the casino, the game kept showing the ones you didn't have. Now it shows the real ones.",
-      "korean": "티켓이나 코인이 부족해 뽑기나 카지노 베팅을 할 수 없어도 실제보다 많은 수량이 표시되던 문제를 수정했습니다. 이제 실제 보유량을 표시합니다."
+      "spanish": "Cooperativo: si cambia el anfitrión en plena grieta, la pelea con el legendario sigue por donde iba (antes volvíais al mapa sin premio); y ya no se pueden coger dos veces los mismos objetos del suelo al separarse el grupo. Volver a tiempo tras bloquear el móvil ya no deja la partida sin maestría.",
+      "english": "Co-op: if the host changes during a rift, the legendary fight continues where it was (before, you went back to the map with no reward); and the same floor items can no longer be picked up twice when the group splits. Coming back in time after locking your phone no longer costs you that run's mastery.",
+      "korean": "협동 중 균열에서 방장이 바뀌어도 보상 없이 맵으로 돌아가지 않고 전설의 포켓몬과 계속 싸웁니다. 그룹이 갈라져도 바닥 도구를 중복 획득할 수 없습니다. 휴대폰을 잠갔다 제때 돌아오면 해당 판의 숙련도도 유지됩니다."
     },
     {
-      "spanish": "Con cuenta, al comprar varias mejoras u objetos muy seguidos, alguno podía desaparecer al rato y las monedas volvían: el juego enseñaba de más las monedas de una compra que aún se estaba guardando. Ahora cada compra se queda y las monedas son las de verdad.",
-      "english": "With an account, when buying several upgrades or items in quick succession, one could vanish a moment later and the coins came back: the game briefly showed the coins of a purchase that was still being saved. Now every purchase sticks and the coins are the real ones.",
-      "korean": "계정으로 플레이하며 강화나 도구를 연속 구매하면 일부 구매 내역이 잠시 뒤 사라지고 코인이 돌아오던 문제를 수정했습니다. 저장 중인 구매에 사용한 코인까지 보유량에 표시하던 문제로, 이제 모든 구매 내역을 유지하고 실제 보유 코인을 표시합니다."
+      "spanish": "Cooperativo: si el anfitrión se quedaba sin conexión en plena pelea con Eternatus, la pelea se cortaba sin premio ni poder (y quien estaba caído se levantaba en el mapa); ahora sigue por donde iba, con la vida que le quedaba. El daño a Arceus de la maestría ya no se pierde al cambiar de anfitrión en la Sentencia, y en grupos de 3 o 4 nadie se queda atrapado en la grieta si cambia el anfitrión.",
+      "english": "Co-op: if the host lost connection during the Eternatus fight, the fight ended with no reward or power (and anyone who had fallen got back up on the map); it now continues where it was, with the health it had left. Arceus damage for mastery is no longer lost when the host changes during the Judgment, and in groups of 3 or 4 nobody is left stuck in the rift if the host changes.",
+      "korean": "협동 중 무한다이노와 싸울 때 방장 연결이 끊기면 보상이나 능력 없이 종료되고 쓰러진 플레이어가 맵에서 부활하던 문제를 수정했습니다. 이제 남은 체력 그대로 이어집니다. 심판 중 방장이 바뀌어도 숙련도에 반영되는 아르세우스 피해량이 유지되고 3~4인 그룹도 균열에 갇히지 않습니다."
     },
     {
-      "spanish": "Si la conexión fallaba justo al empezar una partida, sus minutos no contaban para la Maestría y un Pokémon rescatado podía desaparecer un momento al acabar. Ahora el juego lo vuelve a intentar.",
-      "english": "If the connection failed right as a run started, its minutes didn't count towards Mastery and a rescued Pokémon could briefly vanish at the end. Now the game tries again.",
-      "korean": "전투 시작 직후 연결이 끊기면 플레이 시간이 숙련도에 반영되지 않고, 구조한 포켓몬이 전투 종료 후 잠시 사라지던 문제를 수정했습니다. 이제 저장에 실패하면 다시 시도합니다."
+      "spanish": "Cooperativo: si el anfitrión se quedaba sin conexión en plena Sentencia, al seguir sin él la Sentencia empezaba otra vez desde el principio; ahora sigue por donde iba. Y al cambiar de anfitrión ya no salen de más los Pokémon cargados de monedas (o con un ticket ×10) que huyen.",
+      "english": "Co-op: if the host lost connection during the Judgment, carrying on without them restarted the Judgment from the beginning; it now continues where it was. And changing host no longer brings extra Pokémon loaded with coins (or a ×10 ticket) that run away.",
+      "korean": "협동 중 심판에서 방장 연결이 끊겨도 처음부터 다시 시작하지 않고 이어집니다. 방장이 바뀔 때 코인이나 10회 뽑기 티켓을 들고 달아나는 포켓몬이 추가로 나오던 문제도 수정했습니다."
     },
     {
-      "spanish": "Con cuenta, comprar (mejoras, Tienda Kecleon, estelas, skins, fotos y marcos) necesita conexión, como la gacha y el casino. Las monedas y los tickets de una partida llegan al acabarla.",
-      "english": "With an account, buying (upgrades, Kecleon Shop, trails, skins, photos and frames) needs a connection, like the gacha and the casino. A run’s coins and tickets arrive when it ends.",
-      "korean": "계정으로 플레이할 때는 뽑기와 카지노처럼 구매에도 인터넷 연결이 필요합니다. 강화, 켈리몬 상점, 궤적, 스킨, 프로필 사진과 테두리 구매가 해당합니다. 전투에서 얻은 코인과 티켓은 전투 종료 시 지급됩니다."
+      "spanish": "Cooperativo: si el anfitrión dejaba la pestaña más de 30 s y la partida pasaba a otro jugador, al volver veía a sus amigos «reconectando…» sin fin; ahora sigue solo al momento. Una conexión que se cae (móvil bloqueado, cambio de wifi a datos) se nota antes y se reintenta cada pocos segundos, y si alguien cierra la pestaña los demás lo saben al momento.",
+      "english": "Co-op: if the host left the tab for more than 30 s and the run passed to another player, on returning they saw their friends “reconnecting…” forever; now they carry on alone right away. A dropped connection (phone locked, switching from Wi-Fi to mobile data) is noticed sooner and retried every few seconds, and if someone closes the tab the others know right away.",
+      "korean": "협동 중 방장이 30초 넘게 다른 탭에 있어 방장이 교체되면 돌아온 뒤 친구의 재연결 표시가 계속되던 문제를 고쳤습니다. 이제 바로 혼자 이어갑니다. 화면 잠금이나 무선 인터넷에서 모바일 데이터로 바꿀 때 끊김을 더 빨리 감지해 몇 초마다 재시도하며 탭을 닫으면 즉시 동료에게 알립니다."
     },
     {
-      "spanish": "Modos: Normal es un poco más fácil (enemigos y jefes con algo menos de vida y daño, y ningún golpe te quita más de un cuarto de la vida) y Pesadilla, un poco más difícil (más vida y daño, golpes más duros y más enemigos a la vez). La Sentencia de Arceus no cambia en Normal.",
-      "english": "Modes: Normal is a bit easier (enemies and bosses with a little less health and damage, and no hit takes more than a quarter of your health) and Nightmare a bit harder (more health and damage, harder hits and more enemies at once). Arceus's Judgment doesn't change on Normal.",
-      "korean": "노말 난이도가 조금 쉬워졌습니다. 적과 보스의 체력·피해량이 줄고, 한 번의 공격으로 잃는 체력이 최대 체력의 4분의 1을 넘지 않습니다. 악몽 난이도는 적의 체력·피해량과 동시 출현 수가 늘고 공격이 더 강해졌습니다. 노말 난이도의 아르세우스 심판은 기존과 같습니다."
+      "spanish": "Cooperativo: si el juego se actualiza mientras estás en la sala de espera, vuelves a la sala tú solo; al volver de un corte ya no aparecen de golpe disparos de hace segundos; «Invitar» sin conexión dice el error, y «Mostrar ping» vuelve a enseñar el ping.",
+      "english": "Co-op: if the game updates while you're in the lobby, you go back to the room by yourself; after a connection drop, shots from seconds ago no longer appear all at once; “Invite” without a connection shows the error, and “Show ping” shows the ping again.",
+      "korean": "협동 대기실에서 게임이 업데이트되면 자동으로 방에 복귀합니다. 연결 복구 후 이전 발사체가 한꺼번에 나타나지 않습니다. 연결 없이 초대하면 오류가 표시되고 핑 표시도 다시 작동합니다."
     },
     {
-      "spanish": "En grupo, el regalo de Munchlax es uno para cada uno: le aparece a cada jugador a sus pies y sólo lo puede coger él (antes se los llevaba todos el que le daba la última baya).",
-      "english": "In a group, Munchlax's gift is one for each: it appears at each player's feet and only they can pick it up (before, whoever gave the last berry took them all).",
-      "korean": "협동 플레이에서 먹고자의 선물이 각 플레이어의 발밑에 나타나며, 해당 플레이어만 주울 수 있습니다. 이전에는 마지막 열매를 준 플레이어가 선물을 모두 가져갔습니다."
+      "spanish": "Cooperativo: si el anfitrión se va, los Pokémon shiny ya no recuperan toda su vida al pasar la partida a otro jugador.",
+      "english": "Co-op: when the host leaves, shiny Pokémon no longer get their full health back when the run passes to another player.",
+      "korean": "협동 중 방장이 나가 다른 플레이어가 방장을 맡아도 색이 다른 포켓몬의 체력이 전부 회복되지 않습니다."
     },
     {
-      "spanish": "Las Botas Gruesas, el Guante de Boxeo y la Gafa Protectora de la Mochila ya no se pierden al jugar en dos aparatos o con dos pestañas.",
-      "english": "Heavy-Duty Boots, Punching Glove and Safety Goggles in your Bag are no longer lost when playing on two devices or in two tabs.",
-      "korean": "두 기기나 두 탭에서 플레이하면 가방의 통굽부츠, 펀치글러브, 방진고글이 사라지던 문제를 수정했습니다."
+      "spanish": "Sentencia de Arceus: con Tormenta Arena, a los pocos minutos ya no se le podía hacer daño; en grupo, un compañero con el móvil lento o la pestaña en segundo plano ya puede pegarle; y entrar en una grieta justo cuando empieza la Sentencia o Eternatus ya no abre la arena en plena pelea.",
+      "english": "Arceus's Judgment: with Sandstorm, Arceus stopped taking damage after a few minutes; in co-op, a teammate with a slow phone or a background tab can now hit it; and entering a rift right as the Judgment or Eternatus begins no longer opens its arena mid-fight.",
+      "korean": "아르세우스의 심판에서 모래바람 사용 몇 분 뒤 아르세우스가 피해를 받지 않던 문제를 고쳤습니다. 협동 중 느린 휴대폰이나 백그라운드 탭에서도 공격이 명중합니다. 심판이나 무한다이노 전투 시작과 동시에 균열에 들어가도 전투 도중 균열 경기장이 열리지 않습니다."
     },
     {
-      "spanish": "Al coger un objeto llevando ya uno, ahora salen dos opciones claras: llevar el nuevo o quedarte con el tuyo (antes el número de la tecla salía encima de tu objeto y parecía que era para quedártelo).",
-      "english": "When you pick up an item while already holding one, you now get two clear options: take the new one or keep yours (before, the key number showed on your item and looked like it meant keeping it).",
-      "korean": "도구를 하나 지닌 채 새 도구를 주우면 ‘새 도구 장착’과 ‘현재 도구 유지’ 두 가지 선택지를 명확하게 표시합니다. 이전에는 단축키 번호가 현재 도구 위에 표시되어 기존 도구를 유지하는 키처럼 보였습니다."
+      "spanish": "El Dinamax ya no tapa los agujeros del suelo de la Sala del Origen.",
+      "english": "Dynamax no longer fills in the holes in the Hall of Origin floor.",
+      "korean": "다이맥스가 시작의 방 바닥 구멍을 메우지 않습니다."
     },
     {
-      "spanish": "Los huevos de formas regionales (Sandshrew de Alola, Zorua de Hisui, Zigzagoon de Galar…) ya se abren: antes se quedaban sin eclosionar aunque estuvieran listos.",
-      "english": "Eggs of regional forms (Alolan Sandshrew, Hisuian Zorua, Galarian Zigzagoon…) now hatch: before, they stayed unhatched even when ready.",
-      "korean": "알로라 모래두지, 히스이 조로아, 가라르 지그제구리 등 리전폼의 알이 부화 준비를 마쳐도 부화하지 않던 문제를 수정했습니다."
+      "spanish": "Poderes: si caías mientras megaevolucionabas, te quedabas megaevolucionado sin tiempo; usar el poder mientras tu Pokémon evoluciona ya no deshace la evolución, y la carta para elegir forma ya no sale mientras se carga la Megaevolución.",
+      "english": "Powers: if you fainted while Mega Evolving, you stayed Mega Evolved with no timer; using your power while your Pokémon evolves no longer undoes the evolution, and the form choice card no longer pops up while Mega Evolution is charging.",
+      "korean": "메가진화 중 쓰러지면 시간제한 없이 메가진화가 유지되던 문제를 고쳤습니다. 진화 중 특수 능력을 써도 진화가 취소되지 않고 메가진화 충전 중 모습 선택 카드가 뜨지 않습니다."
     },
     {
-      "spanish": "Cooperativo: si el anfitrión se va cuando los demás ya habéis elegido carta de nivel, la partida sigue (antes se quedaba parada para todos).",
-      "english": "Co-op: if the host leaves when the rest of you have already picked your level-up card, the run goes on (before, it froze for everyone).",
-      "korean": "협동 플레이에서 다른 플레이어들이 레벨 업 카드를 선택한 뒤 방장이 나가도 전투가 계속됩니다. 이전에는 모든 플레이어의 전투가 멈췄습니다."
+      "spanish": "Un altar ya usado ya no vuelve a funcionar al regresar más tarde a esa zona del mapa, y el Pokémon perdido te espera mientras estás en una grieta (antes se iba andando).",
+      "english": "An altar you already used no longer works again when you come back to that part of the map later, and the lost Pokémon now waits for you while you're in a rift (it used to wander off).",
+      "korean": "맵을 돌아와도 이미 사용한 제단은 다시 작동하지 않습니다. 균열에 있는 동안 길 잃은 포켓몬이 떠나지 않고 기다립니다."
     },
     {
-      "spanish": "Casino Rocket: sin conexión ya no se queda bloqueada la salida en Voltorb escondido, y un corte de red de un momento ya no te quita la victoria contra Pikachu.",
-      "english": "Rocket Casino: without a connection the exit no longer stays locked in Hidden Voltorb, and a brief network drop no longer costs you your win against Pikachu.",
-      "korean": "로켓 카지노에서 인터넷 연결이 없어도 ‘숨은 찌리리공’의 출구가 잠기지 않습니다. 잠시 연결이 끊겨도 피카츄에게 거둔 승리가 취소되지 않습니다."
+      "spanish": "Los avisos de ataque y las grietas que quedaban al acabar una partida ya no se ven en el fondo del menú.",
+      "english": "Attack warnings and rifts left over at the end of a run no longer show up in the menu background.",
+      "korean": "전투 종료 시 남은 공격 경고와 균열이 메뉴 배경에 표시되지 않습니다."
     },
     {
-      "spanish": "Grietas: los remolinos de los legendarios (Tornado, Torbellino, Giro Fuego…) van más despacio y te atraen menos.",
-      "english": "Rifts: legendaries' whirlwinds (Gust, Whirlpool, Fire Spin…) move slower and pull you in less.",
-      "korean": "균열에서 전설의 포켓몬이 사용하는 회오리 공격(바람일으키기, 바다회오리, 회오리불꽃 등)의 이동 속도와 끌어당기는 힘이 줄었습니다."
+      "spanish": "Botón Atrás del móvil: ya no te saca del juego en Maestría, Vestidor, Desafío semanal, Aviso legal ni en el aviso de vídeo nuevo; vuelve atrás como Esc y el botón B del mando, y tocar fuera de la ventana también la cierra. Con el editor de botones abierto, Atrás lo cierra a él y no los Ajustes. La build de una marca del ranking y la ventana de borrar la cuenta también se cierran así.",
+      "english": "Phone Back button: it no longer takes you out of the game in Mastery, Wardrobe, Weekly Challenge, Legal notice or the new-video notice; it goes back like Esc and the gamepad's B button, and tapping outside the window closes it too. With the button editor open, Back closes it instead of the Settings. A leaderboard entry's build and the delete-account window close the same way.",
+      "korean": "모바일 뒤로 가기가 숙련도, 드레스룸, 주간 도전, 법적 고지와 새 영상 알림에서 게임을 종료하지 않고 취소 키나 게임패드 뒤로 가기 버튼처럼 작동합니다. 창 밖을 눌러도 닫힙니다. 버튼 편집 중에는 설정보다 편집기를 먼저 닫습니다. 순위표의 기술 구성과 계정 삭제 창도 같은 방식으로 닫습니다."
     },
     {
-      "spanish": "Surf hace un 28 % menos de daño: ahora pega como los demás ataques de área.",
-      "english": "Surf deals 28% less damage: it now hits like the other area moves.",
-      "korean": "파도타기의 피해량이 28% 감소하여 다른 범위 공격 기술과 비슷해졌습니다."
+      "spanish": "Guardado: los objetos y MT nuevos ya no desaparecen si tenías abierta una pestaña o un aparato con la versión anterior; si entras con otra cuenta en otra pestaña, ésta se recarga y no se mezclan las dos; tras cerrar sesión y volver a entrar, tu progreso se vuelve a guardar en la nube solo, y antes de recargar por una versión nueva el juego espera a que se guarde lo pendiente.",
+      "english": "Saving: new items and TMs no longer vanish if a tab or device was still on the previous version; if you log into another account in another tab, this one reloads and the two accounts don't get mixed; after logging out and back in, your progress syncs to the cloud on its own again, and before reloading for a new version the game waits until pending progress is saved.",
+      "korean": "다른 탭이나 기기에 이전 버전이 남아 있어도 새 도구와 기술머신이 사라지지 않습니다. 다른 탭에서 계정을 바꾸면 이 탭도 새로고침해 계정이 섞이지 않습니다. 재로그인 시 클라우드 동기화가 자동 재개되며 업데이트 새로고침 전에 저장을 마칩니다."
     },
     {
-      "spanish": "Más experiencia, Surf y arreglos",
-      "english": "More experience, Surf and fixes",
-      "korean": "경험치 증가, 파도타기 조정과 오류 수정"
+      "spanish": "Las partidas acabadas se cobran aunque la conexión falle un momento, el navegador esté lleno o juegues muchas partidas sin conexión, y las monedas que ves al acabar una partida o al comprar mientras se guarda coinciden con las de tu cuenta: menos compras deshechas.",
+      "english": "Finished runs are paid out even if the connection drops for a moment, your browser storage is full or you play many runs offline, and the coins you see after a run, or when buying while saving, match your account's: fewer undone purchases.",
+      "korean": "접속이 잠시 끊기거나 브라우저 저장 공간이 가득 차거나 오프라인으로 여러 판을 해도 완료 보상을 받습니다. 전투 후 또는 저장 중 구매 시 표시 코인이 계정과 일치해 구매 취소가 줄었습니다."
     },
     {
-      "spanish": "Cartas de mejora de la partida sin tope: Vigor, Potencia, Carrera, Reflejos, Coraza, Síntesis, Imán, Ojo Crítico, Golpe Brutal, Cazador y Poder rápido salen todas las veces que quieras, para montarte la build que quieras, y el daño a Arceus cuenta entero en el ranking. Aprendizaje llega ahora hasta 15. Reflejos y Poder rápido quitan cada vez un poco menos (la recarga nunca llega a cero), la reducción de daño no pasa del 80 % y el crítico mantiene sus topes.",
-      "english": "In-run upgrade cards with no limit: Vigor, Power, Sprint, Reflexes, Armor, Synthesis, Magnet, Critical Eye, Brutal Blow, Hunter and Quick Power can come up as many times as you like, so you can build however you want, and your damage to Arceus counts in full on the ranking. Learning now goes up to 15. Reflexes and Quick Power take off a little less each time (cooldowns never reach zero), damage reduction stays at 80% at most and crits keep their caps.",
-      "korean": "전투 중 강화 카드의 획득 횟수 제한을 없앴습니다. 활력, 위력, 질주, 반사신경, 갑옷, 광합성, 자석, 급소 포착, 강력한 일격, 사냥꾼, 빠른 능력 충전을 원하는 만큼 골라 육성할 수 있으며, 아르세우스에게 준 피해도 순위에 전부 반영됩니다. 학습은 최대 15회까지 획득할 수 있습니다. 반사신경과 빠른 능력 충전은 획득할수록 대기시간 감소 효과가 줄어들며, 대기시간이 0이 되지는 않습니다. 피해 감소율은 최대 80%이며 급소 관련 상한도 유지됩니다."
+      "spanish": "Los sprites que se han cambiado (megas, Gigamax de Butterfree y Venusaur, Calyrex) ya no salen cortados ni con el dibujo antiguo si los tenías guardados.",
+      "english": "Updated sprites (Megas, Gigantamax Butterfree and Venusaur, Calyrex) no longer show up cut off or with the old art if your browser had them saved.",
+      "korean": "브라우저에 이전 그림이 저장돼 있어도 메가진화, 거다이맥스 버터플과 이상해꽃, 버드렉스의 새 그림이 잘리거나 이전 모습으로 표시되지 않습니다."
     },
     {
-      "spanish": "La reducción de daño (Coraza, objetos y mejoras) también te protege de los ataques de Arceus, pero mucho menos: como mucho un 30 %, y sólo con la reducción al máximo (80 %); con la mitad, la mitad. Al máximo, un pilar que quita el 35 % de tu vida se queda en un 24,5 %. Tocarle sigue quitando lo mismo.",
-      "english": "Damage reduction (Armor, items and upgrades) now also protects you from Arceus's attacks, but much less: 30% at most, and only with reduction maxed out (80%); with half, half. Maxed out, a pillar that takes 35% of your health is cut to 24.5%. Touching him still takes the same.",
-      "korean": "갑옷, 도구, 강화의 피해 감소 효과가 아르세우스의 공격에도 적용되지만 효과는 더 작습니다. 피해 감소율이 최대인 80%일 때 아르세우스의 공격 피해가 최대 30% 줄며, 감소율이 절반이면 효과도 절반입니다. 최대치에서는 체력의 35%를 깎는 기둥의 피해가 24.5%로 줄어듭니다. 아르세우스에게 직접 닿을 때 받는 피해는 그대로입니다."
+      "spanish": "En otros idiomas, el aviso grande de la partida en el móvil, las mejoras activas (VEL, AT.E, REG) y la carta Reflejos salían en español; además, los números ya salen con el formato de tu idioma y los ataques de Mejoras, ordenados y con su nombre en tu idioma.",
+      "english": "In other languages, the big in-game notice on phones, the active boosts (VEL, AT.E, REG) and the Reflexes card came out in Spanish; numbers now also use your language's format, and Upgrades moves are sorted and named in your language.",
+      "korean": "다른 언어에서 모바일 대형 알림, 스피드·특수공격·재생 강화와 반사 신경 카드가 스페인어로 나오던 문제를 고쳤습니다. 숫자 형식과 강화 화면의 기술 이름 및 정렬도 언어에 맞춥니다."
     },
     {
-      "spanish": "Más experiencia: cada nivel pide un 25 % menos que hasta ahora (la experiencia pasa de ×3 a ×4).",
-      "english": "More experience: each level needs 25% less than before (experience goes from ×3 to ×4).",
-      "korean": "경험치를 더 쉽게 얻습니다. 레벨 업에 필요한 경험치가 25% 줄었습니다. 경험치 배율이 ×3에서 ×4로 올랐습니다."
+      "spanish": "Tienda Kecleon: si salías mientras se abría el puesto, sus sonidos seguían en el menú. Huevos: un doble toque en «Abrir» podía decir «Sin conexión» aunque el huevo se había abierto.",
+      "english": "Kecleon Shop: if you left while the stall was opening, its sounds kept playing in the menu. Eggs: double-tapping “Open” could say “No connection” even though the egg had hatched.",
+      "korean": "켈리몬 상점이 열리는 도중 나가면 메뉴에서도 소리가 이어지던 문제와 알 열기를 두 번 누르면 부화했는데도 연결 오류가 뜨던 문제를 고쳤습니다."
     },
     {
-      "spanish": "En grupo, un cofre con candado ya no sube un nivel a todos: da medio nivel con dos jugadores, un tercio con tres y un cuarto con cuatro. En solitario sigue dando un nivel.",
-      "english": "In a group, a locked chest no longer gives everyone a full level: half a level with two players, a third with three and a quarter with four. Solo, it still gives one level.",
-      "korean": "협동 플레이에서 잠긴 상자가 모두의 레벨을 1씩 올려 주지 않습니다. 2명일 때는 레벨의 절반, 3명일 때는 3분의 1, 4명일 때는 4분의 1만큼 경험치를 줍니다. 혼자 플레이할 때는 그대로 1레벨을 올려 줍니다."
+      "spanish": "«Al azar» con el filtro Shiny: el compañero shiny volvía a salir normal en el Vestidor.",
+      "english": "“Random” with the Shiny filter: the shiny partner showed up as normal again in the Wardrobe.",
+      "korean": "색이 다른 포켓몬 필터에서 무작위로 선택한 파트너가 드레스룸에서 일반 모습으로 돌아가던 문제를 고쳤습니다."
     },
     {
-      "spanish": "Surf, más flojo: la ola llega menos lejos (360 en vez de 560), es más estrecha y hace un 60 % menos de daño.",
-      "english": "Surf toned down: the wave travels less far (360 instead of 560), is narrower and deals 60% less damage.",
-      "korean": "파도타기가 약해졌습니다. 사거리가 560에서 360으로 줄고 파도의 폭이 좁아졌으며, 피해량이 60% 감소했습니다."
+      "spanish": "Ataques de legendarios más fuertes, novedades más grandes y botón de Discord",
+      "english": "Stronger legendary moves, a bigger news card and a Discord button",
+      "korean": "전설의 기술 강화, 더 커진 소식 카드와 디스코드 버튼"
     },
     {
-      "spanish": "Gravedad de Arceus: mientras dura, Arceus se queda quieto (antes te perseguía mientras ibas lento y te alcanzaba). Primero hace su animación de gravedad y luego otra en cada tanda de pilares.",
-      "english": "Arceus's Gravity: while it lasts, Arceus stays still (before, it chased you while you were slowed and caught you). First it does its gravity animation, then another for each wave of pillars.",
-      "korean": "아르세우스의 중력 효과가 지속되는 동안 아르세우스가 제자리에 머뭅니다. 이전에는 플레이어가 느려진 상태에서 추격해 따라잡았습니다. 먼저 중력 연출을 재생하고, 이후 기둥이 나타날 때마다 연출을 다시 재생합니다."
+      "spanish": "Los ataques característicos de los legendarios y singulares (Onda Mental, Aerochorro, Fuego Sagrado, Sentencia, Distorsión…) ahora evolucionan con su «+», como los demás: antes no podían y al final de la partida pegaban menos de la mitad que un ataque evolucionado. Evolucionados, pegan igual que uno.",
+      "english": "Legendary and Mythical signature moves (Psystrike, Aeroblast, Sacred Fire, Judgment, Roar of Time…) now evolve with their “+” like the rest: before they couldn't, and late in a run they did less than half of an evolved move. Once evolved, they hit just as hard as one.",
+      "korean": "전설·환상의 포켓몬 전용기(사이코브레이크, 에어로블라스트, 성스러운불꽃, 심판의뭉치, 시간의포효 등)도 다른 기술처럼 + 진화가 가능합니다. 이전에는 후반 피해가 진화 기술의 절반에도 못 미쳤지만 이제 진화하면 대등해집니다."
     },
     {
-      "spanish": "La ficha de cada Pokémon dice con qué vida empieza la partida: los que ya están evolucionados empiezan con la fuerza de su primera fase y llegan a la suya en el nivel 40, y los que no evolucionan, con el 65 % de sus stats.",
-      "english": "Each Pokémon's card now says how much HP it starts a run with: evolved Pokémon start with the strength of their first stage and reach their own at level 40, and those that don't evolve start with 65% of their stats.",
-      "korean": "포켓몬 상세 화면에 전투 시작 시 체력이 표시됩니다. 이미 진화한 포켓몬은 첫 단계의 능력치로 시작해 레벨 40에 본래 능력치에 도달하며, 진화하지 않는 포켓몬은 능력치의 65%로 시작합니다."
+      "spanish": "Los ataques psíquicos que persiguen (Confusión, Psíquico, Bola Neblina y Onda Mental) persiguen un poco menos.",
+      "english": "Psychic attacks that home in (Confusion, Psychic, Mist Ball and Psystrike) now home in a little less.",
+      "korean": "추적형 에스퍼 공격인 염동력, 사이코키네시스, 미스트볼과 사이코브레이크의 추적 성능을 조금 낮췄습니다."
     },
     {
-      "spanish": "Los Pokémon que empiezan ya evolucionados pegan por su lado desde el principio: Gallade, Lucario o Volcarona, con la fuerza de su primera fase, pegaban por el lado contrario hasta el nivel 40.",
-      "english": "Pokémon that start already evolved now hit with their own side from the start: Gallade, Lucario or Volcarona, with their first stage's strength, hit with the opposite side until level 40.",
-      "korean": "이미 진화한 포켓몬이 처음부터 자신의 물리·특수 공격 구분에 맞게 공격합니다. 엘레이드, 루카리오, 불카모스 등은 첫 단계의 능력치로 시작할 때 레벨 40까지 반대쪽 능력치로 공격하던 문제가 있었습니다."
+      "spanish": "La tarjeta de novedades del menú es mucho más grande: en el PC va arriba a la derecha, con la imagen arriba, y en el móvil la imagen también es más grande. Enseña el último vídeo del canal; sus primeros días lleva «Nuevo» y brilla. Púlsala para verlo en YouTube.",
+      "english": "The menu news card is much bigger: on PC it sits at the top right with the picture on top, and on phones the picture is bigger too. It shows the channel's latest video; for its first few days it says “New” and glows. Tap it to watch on YouTube.",
+      "korean": "메뉴 소식 카드를 크게 키웠습니다. PC에서는 오른쪽 위에 그림이 상단에 오며 모바일에서도 그림이 커졌습니다. 채널 최신 영상을 표시하고 처음 며칠은 신규 표시가 빛납니다. 누르면 유튜브에서 재생합니다."
     },
     {
-      "spanish": "El Modo Daruma de Darmanitan (también el de Galar) sólo se activa con la habilidad Modo Daruma: salía con cualquier habilidad.",
-      "english": "Darmanitan's Zen Mode (Galarian too) only triggers with the Zen Mode ability: it triggered with any ability.",
-      "korean": "불비달마의 달마모드는 가라르의 모습도 포함해 달마모드 특성이 있을 때만 발동합니다. 이전에는 어떤 특성이든 발동했습니다."
+      "spanish": "El Discord oficial tiene su propio botón en la barra de arriba, junto al de YouTube, siempre a mano.",
+      "english": "The official Discord has its own button in the top bar, next to the YouTube one, always at hand.",
+      "korean": "상단 유튜브 버튼 옆에 언제든 누를 수 있는 공식 디스코드 버튼을 추가했습니다."
     },
     {
-      "spanish": "Grietas: si la Luminosfera se acaba dentro de la arena, la cámara vuelve a la vista de la arena (se quedaba demasiado cerca); y si sales con ella puesta, la vista sigue alejada hasta que se acaba.",
-      "english": "Rifts: if the Luminous Orb runs out inside the arena, the camera goes back to the arena view (it stayed too close); and if you leave with it still on, the view stays wide until it runs out.",
-      "korean": "균열 안에서 빛의구슬 효과가 끝나면 카메라가 투기장 시점으로 돌아갑니다. 이전에는 너무 가까운 시점이 유지됐습니다. 효과가 남은 채 밖으로 나가면 효과가 끝날 때까지 넓은 시야가 유지됩니다."
+      "spanish": "La comunidad: foro, builds, sugerencias y wiki",
+      "english": "The community: forum, builds, suggestions and wiki",
+      "korean": "커뮤니티 · 포럼, 기술 구성, 제안과 위키"
     },
     {
-      "spanish": "La grieta ya no puede aparecer en un sitio cerrado al que no se llega andando, ni detrás de un paso demasiado estrecho para los Pokémon grandes.",
-      "english": "Rifts can no longer appear in an enclosed spot you can't walk to, or behind a gap too narrow for big Pokémon.",
-      "korean": "걸어서 갈 수 없는 막힌 곳이나 큰 포켓몬이 통과하기에 너무 좁은 통로 너머에는 균열이 나타나지 않습니다."
+      "spanish": "Llega la comunidad de PokéSurvivor: el botón «Foro» del menú abre el foro, las builds, las sugerencias y la wiki de los jugadores, con tu misma cuenta, tu foto y tu marco.",
+      "english": "The PokéSurvivor community is here: the menu's “Forum” button opens the players' forum, builds, suggestions and wiki, with your same account, photo and frame.",
+      "korean": "PokéSurvivor 커뮤니티가 열렸습니다. 메뉴의 포럼 버튼으로 기존 계정, 사진과 테두리를 그대로 사용해 플레이어 포럼, 기술 구성, 제안과 위키를 이용하세요."
     },
     {
-      "spanish": "Grietas en el móvil: el suelo de la arena ya no se queda negro a trozos al entrar (se vuelve a pintar en un momento), y el juego suelta antes la memoria del suelo que ya no usa.",
-      "english": "Rifts on mobile: the arena floor no longer stays black in patches when you enter (it redraws in a moment), and the game frees the floor memory it no longer uses sooner.",
-      "korean": "모바일에서 균열에 들어갈 때 투기장 바닥 일부가 검게 남던 문제를 수정했습니다. 이제 곧바로 다시 그리며, 사용하지 않는 바닥의 메모리도 더 빨리 해제합니다."
+      "spanish": "Participar da Puntos de Exploración para subir de rango: cada rango y cada medalla del foro te dan tickets del gacha en el juego, y el rango más alto tendrá un cosmético exclusivo.",
+      "english": "Taking part gives Exploration Points to rank up: every forum rank and medal gives you gacha tickets in the game, and the top rank will have an exclusive cosmetic.",
+      "korean": "참여하면 탐험 포인트를 얻어 등급을 올립니다. 포럼 등급과 메달마다 게임 내 뽑기 티켓을 받고 최고 등급에는 전용 꾸미기 보상이 있습니다."
     },
     {
-      "spanish": "Gafas Radar: el minimapa gasta mucho menos y en el móvil se repinta 10 veces por segundo (bajaba los FPS).",
-      "english": "Radar Goggles: the minimap is much lighter, and on mobile it redraws 10 times per second (it lowered the FPS).",
-      "korean": "레이더 고글의 미니맵 처리 부담이 크게 줄었습니다. 모바일에서는 초당 10번 다시 그립니다. 이전에는 프레임 속도가 떨어지는 문제가 있었습니다."
+      "spanish": "La skin Deoxys Xenomorfo ya no sale en la Tienda Kecleon: es exclusiva, el premio del rango Maestro de la comunidad.",
+      "english": "The Xenomorph Deoxys skin no longer appears in the Kecleon Shop: it is exclusive, the reward for the community's Master rank.",
+      "korean": "제노모프 테오키스 스킨은 커뮤니티 마스터 등급 전용 보상으로 켈리몬 상점에서 더 이상 나오지 않습니다."
     },
     {
-      "spanish": "Con un mando conectado que se mueve solo (con deriva, o un volante o unos pedales), las listas de la Colección y de la Tienda ya no se desplazan solas: en los menús, el stick vuelve a contar cuando lo sueltas.",
-      "english": "With a connected controller that moves on its own (drift, or a wheel or pedals), the Collection and Shop lists no longer scroll by themselves: in menus, the stick counts again once you let go of it.",
-      "korean": "쏠림이 있는 컨트롤러나 핸들·페달처럼 저절로 입력이 들어오는 장치가 연결돼도 컬렉션과 상점 목록이 자동으로 스크롤되지 않습니다. 메뉴에서는 스틱을 놓은 뒤 다시 움직여야 입력이 적용됩니다."
+      "spanish": "Arreglos",
+      "english": "Fixes",
+      "korean": "수정"
     },
     {
-      "spanish": "Cooperativo: un corte de conexión de unos segundos entre dos jugadores ya no parte la partida en dos (cada uno seguía solo viendo al otro quieto), y al volver llega lo que pasó mientras (ya no faltan los enemigos nuevos).",
-      "english": "Co-op: a connection drop of a few seconds between two players no longer splits the run in two (each kept playing alone, seeing the other standing still), and when it comes back, what happened in the meantime arrives (new enemies are no longer missing).",
-      "korean": "협동 플레이에서 두 플레이어 사이의 연결이 몇 초 끊겨도 전투가 둘로 갈라지지 않습니다. 이전에는 상대가 멈춘 것처럼 보이며 각자 따로 플레이하게 됐습니다. 다시 연결되면 끊긴 동안의 변화도 전달되어 새로 등장한 적이 누락되지 않습니다."
+      "spanish": "Con el Teracristal (o la Mega) puesto, las cartas de ataque nuevo y el Quitamovimientos ofrecían ataques del tipo del Tera: ahora sólo los de tu Pokémon.",
+      "english": "With Terastal (or Mega) on, new-move cards and Move Deleter offered moves of the Tera type: now only your Pokémon's own.",
+      "korean": "테라스탈이나 메가진화 중 새 기술 카드와 기술을 잊게 하는 사람이 테라스탈 타입의 기술을 제안하던 문제를 고쳤습니다. 이제 포켓몬 본래 타입만 제안합니다."
     },
     {
-      "spanish": "En grupo, el tiempo «Ante Arceus» del resumen se cuenta con el mismo reloj que el de la partida: podía salir más largo de lo que fue.",
-      "english": "In a group, the end-screen «Against Arceus» time uses the same clock as the run time: it could come out longer than it really was.",
-      "korean": "협동 플레이의 결과 화면에서 ‘아르세우스와 대결한 시간’을 전투 시간과 같은 시계로 계산합니다. 이전에는 실제보다 길게 표시될 수 있었습니다."
+      "spanish": "Mega Froslass trae la nevada cada vez que megaevoluciona: sólo la ponía la primera vez. Lo mismo con Mega Abomasnow y Mega Tyranitar cuando su habilidad normal no es la del clima.",
+      "english": "Mega Froslass brings snow every time it Mega Evolves: it only did the first time. Same for Mega Abomasnow and Mega Tyranitar when their normal ability is not the weather one.",
+      "korean": "메가눈여아가 첫 메가진화뿐 아니라 매번 눈을 내립니다. 기본 특성이 날씨와 무관한 메가눈설왕과 메가마기라스도 마찬가지입니다."
     },
     {
-      "spanish": "Monedas y tickets bien al abrir el juego",
-      "english": "Correct coins and tickets when opening the game",
-      "korean": "게임 접속 시 코인·티켓 표시 수정"
+      "spanish": "Cooperativo, para quien no es el anfitrión: el reloj de la grieta es el mismo que el del anfitrión (cada uno llevaba el suyo y no cuadraba), la barra de vida de los jefes ya no baja de más y vuelve a subir con cada golpe, las embestidas de los jefes ya no van a saltos, y con la cámara alejada (grieta, Luminosfera, Dinamax) los enemigos del borde de la pantalla ya no se quedan quietos.",
+      "english": "Co-op, for players who are not the host: the rift clock matches the host's (each player ran their own and it didn't add up), boss health bars no longer drop too far and jump back up with every hit, boss charges no longer stutter, and with the camera zoomed out (rift, Luminous Orb, Dynamax) enemies at the edge of the screen no longer stand still.",
+      "korean": "협동 참가자의 균열 시간이 방장과 일치합니다. 보스 체력 표시가 타격마다 지나치게 줄었다 되돌아오거나 돌진이 끊기는 현상을 고쳤습니다. 균열, 빛의구슬, 다이맥스로 시야가 넓어져도 화면 가장자리의 적이 멈추지 않습니다."
     },
     {
-      "spanish": "Monedas y tickets: al abrir el juego en otro aparato, en otra pestaña o con una copia antigua guardada en el navegador, ya no aparecen de más. Antes se veían monedas que no tenías y lo que comprabas con ellas se deshacía al guardar.",
-      "english": "Coins and tickets: when you open the game on another device, in another tab or with an old copy saved in the browser, they no longer show up as more than you have. Before, you could see coins you didn't have, and whatever you bought with them was undone when saving.",
-      "korean": "다른 기기나 탭에서 게임을 열거나 브라우저에 저장된 오래된 버전으로 접속해도 코인과 티켓이 실제보다 많게 표시되지 않습니다. 이전에는 보유하지 않은 코인이 표시되고, 그 코인으로 구매한 내용이 저장 시 취소될 수 있었습니다."
+      "spanish": "Opacidad de los ataques y arreglos",
+      "english": "Attack opacity and fixes",
+      "korean": "공격 불투명도와 오류 수정"
     },
     {
-      "spanish": "Si acabas de conseguir monedas o tickets (un premio, el final de una partida), la tienda espera un momento a que se guarden antes de dejarte comprar, para que la compra no se deshaga.",
-      "english": "If you have just earned coins or tickets (a reward, the end of a run), the shop waits a moment for them to be saved before letting you buy, so the purchase isn't undone.",
-      "korean": "보상이나 전투 종료로 코인·티켓을 막 얻었다면, 상점에서 저장이 끝날 때까지 잠시 기다린 뒤 구매할 수 있습니다. 구매 내용이 취소되는 일을 방지합니다."
+      "spanish": "Accesibilidad (Ajustes): ahora eliges cuánto se ven los ataques, con una barra para los tuyos, otra para los de tus compañeros en cooperativo y otra para los de los enemigos y los jefes (estos, como poco, al 25 %). Sólo cambia cómo se ven, no el daño.",
+      "english": "Accessibility (Settings): you can now choose how visible attacks are, with one slider for yours, one for your co-op teammates' and one for enemies and bosses (never below 25%). It only changes how they look, not the damage.",
+      "korean": "설정의 접근성에서 자신, 협동 동료, 적과 보스의 공격 불투명도를 각각 조절할 수 있습니다. 적과 보스는 최소 25%입니다. 표시만 바뀌며 피해량은 같습니다."
     },
     {
-      "spanish": "Una mejora comprada sin monedas suficientes mientras jugabas al casino o abrías un huevo ya no se queda en pantalla para desaparecer después.",
-      "english": "An upgrade bought without enough coins while playing the casino or opening an egg no longer stays on screen only to disappear later.",
-      "korean": "카지노 이용이나 알 부화 중 코인이 부족한 상태에서 구매한 강화가 화면에 남았다가 나중에 사라지던 문제를 수정했습니다."
+      "spanish": "Viento Plata: el texto decía que subía sólo el Ataque y la Velocidad, pero también sube el Ataque Especial (siempre lo ha hecho). Ahora lo dice.",
+      "english": "Silver Wind: the text said it only raised Attack and Speed, but it also raises Special Attack (it always has). Now it says so.",
+      "korean": "은빛바람은 원래 공격, 스피드와 함께 특수공격도 올렸습니다. 설명에서 빠졌던 특수공격을 추가했습니다."
     },
     {
-      "spanish": "Tienda, misiones y desafío semanal: con la hora del aparato mal puesta salían los de otro día, y lo que comprabas ahí se deshacía. Ahora van siempre con la hora real, aunque el reloj esté mal.",
-      "english": "Shop, missions and weekly challenge: with your device's clock set wrong, you saw another day's, and whatever you bought there was undone. They now always follow the real time, even if the clock is wrong.",
-      "korean": "기기 시계가 틀리면 상점, 미션, 주간 도전에 다른 날짜의 내용이 표시되고 구매가 취소되던 문제를 수정했습니다. 이제 기기 시계와 관계없이 서버 시간을 기준으로 동작합니다."
+      "spanish": "Códigos de regalo",
+      "english": "Gift codes",
+      "korean": "선물 코드"
     },
     {
-      "spanish": "Ranking: en algunos navegadores tus marcas podían no contar; ahora cuentan.",
-      "english": "Leaderboard: in some browsers your scores might not count; now they do.",
-      "korean": "일부 브라우저에서 기록이 순위표에 반영되지 않던 문제를 수정했습니다."
+      "spanish": "Nueva pestaña «Códigos» en los Ajustes: canjea códigos de regalo y el premio va directo a tu partida (Pokémon, también shiny, tickets, monedas, skins…). Saldrán en mis vídeos de YouTube y en los torneos y sorteos de Discord. Cada código se canjea una vez por cuenta.",
+      "english": "New “Codes” tab in Settings: redeem gift codes and the reward goes straight to your save (Pokémon, shiny ones too, tickets, coins, skins…). They'll show up in my YouTube videos and in Discord tournaments and giveaways. Each code can be redeemed once per account.",
+      "korean": "설정에 ‘코드’ 탭이 생겼습니다. 선물 코드를 사용하면 포켓몬(색이 다른 포켓몬 포함), 티켓, 코인, 스킨 등 보상이 저장 데이터에 바로 추가됩니다. 제 유튜브 영상, 디스코드 대회와 경품 행사에서 코드를 공개합니다. 코드마다 계정당 한 번 사용할 수 있습니다."
     },
     {
-      "spanish": "Las megaevoluciones, los Gigamax y algunos Pokémon más ya no dan vueltas sobre sí mismos cada vez que atacan o reciben un golpe (se notaba mucho con Mega Scolipede): ahora siguen mirando hacia donde atacan.",
-      "english": "Mega Evolutions, Gigantamax forms and a few other Pokémon no longer spin around every time they attack or get hit (very noticeable with Mega Scolipede): they now keep facing where they attack.",
-      "korean": "메가진화나 거다이맥스를 한 포켓몬과 일부 다른 포켓몬이 공격하거나 맞을 때마다 제자리에서 돌던 문제를 수정했습니다. 특히 메가펜드라에서 두드러졌으며, 이제 공격하는 방향을 계속 바라봅니다."
+      "spanish": "Calendario de adviento",
+      "english": "Advent calendar",
+      "korean": "강림절 달력"
     },
     {
-      "spanish": "La letra del juego: la «j» minúscula tiene ahora punto y rabo, como la «i» y la «g». Antes parecía una «J» mayúscula y se leía «meJora» o «RefleJos».",
-      "english": "Game font: the lowercase “j” now has a dot and a tail, like the “i” and the “g”. Before, it looked like a capital “J”.",
-      "korean": "게임 글꼴의 소문자 ‘j’에 ‘i’처럼 점을, ‘g’처럼 아래로 내려오는 획을 추가했습니다. 이전에는 대문자 ‘J’처럼 보였습니다."
+      "spanish": "¡Llega el calendario de adviento! Del 1 al 24 de diciembre, cada día un regalo en el botón del menú: Delibird te trae la caja y la abres como una Poké Ball. Cada día tiene su rareza (común, poco común, rara, épica o legendaria; las legendarias, el 15, el 21 y el 24) y al abrirla puede subir de rareza.",
+      "english": "The advent calendar is here! From December 1st to 24th, a gift every day from the menu button: Delibird brings you the box and you open it like a Poké Ball. Each day has its own rarity (common, uncommon, rare, epic or legendary; the legendary ones on the 15th, 21st and 24th) and it can rarity up when you open it.",
+      "korean": "강림절 달력이 왔습니다! 12월 1일부터 24일까지 메뉴 버튼에서 매일 선물을 받으세요. 딜리버드가 가져온 상자를 몬스터볼처럼 열면 됩니다. 날짜마다 등급이 다르고(일반, 고급, 희귀, 영웅, 전설 중 하나로 15일, 21일, 24일은 전설) 열 때 등급이 오를 수도 있습니다."
     },
     {
-      "spanish": "Grietas en el móvil: en algunos teléfonos, al entrar, la pantalla podía quedarse morada o negra (con la música sonando) y se perdía la partida. Ahora entrar gasta menos memoria y, si la pantalla deja de dibujarse, el juego la recupera solo; si no puede, la partida se guarda con lo ganado.",
-      "english": "Rifts on mobile: on some phones, entering one could leave the screen stuck purple or black (with the music still playing) and the run was lost. Entering now uses less memory and, if the screen stops drawing, the game recovers it by itself; if it can't, the run is saved with what you earned.",
-      "korean": "일부 휴대전화에서 균열에 들어갈 때 음악은 계속 나오지만 화면이 보라색이나 검은색으로 멈춰 진행 중인 전투가 사라지는 문제가 있었습니다. 이제 진입 시 메모리를 덜 쓰고, 화면이 멈추면 게임이 자동으로 복구합니다. 복구할 수 없으면 진행 내용과 획득한 보상을 저장합니다."
+      "spanish": "Dentro: tickets, monedas, Pokémon de tipo Hielo (shiny en las legendarias), el Marco glacial en las épicas y, con un poco de suerte, una de las 6 skins de Navidad (en las legendarias, siempre). Si ya tienes lo que sale, te toca otra cosa que no tengas.",
+      "english": "Inside: tickets, coins, Ice-type Pokémon (shiny in the legendary ones), the Glacial Frame in the epic ones and, with a bit of luck, one of the 6 Christmas skins (always in the legendary ones). If you already have what comes out, you get something you don't have.",
+      "korean": "티켓, 코인, 얼음타입 포켓몬(전설 상자는 색이 다른 포켓몬)이 들어 있습니다. 영웅 상자에서는 빙하 테두리를, 운이 좋으면 크리스마스 스킨 6종 중 하나를 얻습니다(전설 상자는 확정). 이미 가진 보상이 나오면 없는 보상으로 대체됩니다."
     },
     {
-      "spanish": "Cooperativo: si la hora de tu aparato iba adelantada un par de horas o más, no se podía conectar con nadie («No se pudo conectar (reintentando…)»). Ahora conecta aunque el reloj esté mal puesto.",
-      "english": "Co-op: if your device's clock was a couple of hours or more ahead, you couldn't connect with anyone (“Could not connect (retrying…)”). It now connects even if the clock is wrong.",
-      "korean": "협동 플레이에서 기기 시계가 두 시간가량 또는 그 이상 빠르면 ‘연결하지 못했습니다 (다시 시도 중…)’가 표시되고 다른 플레이어와 연결되지 않았습니다. 이제 기기 시계가 틀려도 연결할 수 있습니다."
+      "spanish": "La caja de cada día se abre ese día: si no, se queda congelada. Las del 1 y el 2 se pueden abrir cuando quieras. Hace falta tu cuenta online: los premios van a tu partida.",
+      "english": "Each day's box opens on its day: otherwise, it freezes. The ones from the 1st and 2nd can be opened whenever you want. You need your online account: the prizes go to your save.",
+      "korean": "상자는 해당 날짜에 열지 않으면 얼어붙습니다. 1일과 2일 상자는 언제든 열 수 있습니다. 온라인 계정이 필요하며 상품은 저장 데이터에 추가됩니다."
     },
     {
-      "spanish": "Formas, megas y Gigamax: si su dibujo tardaba en cargar salían como una bola gris (pasaba con la Forma Origen de Giratina o con Articuno de Galar en una grieta). Ahora, mientras tanto, se ve su forma normal, y si la descarga se queda colgada se vuelve a pedir. En las cartas de forma y de evolución, lo que no cambia sale como «±0».",
-      "english": "Forms, Megas and Gigantamax: if their sprite was slow to load they showed up as a grey ball (it happened with Giratina's Origin Forme or with Galarian Articuno in a rift). Now their regular form shows in the meantime, and a download that gets stuck is requested again. On form and evolution cards, stats that don't change show as “±0”.",
-      "korean": "폼을 바꾸거나 메가진화, 거다이맥스를 한 포켓몬의 이미지가 늦게 뜨면 회색 공으로 보이던 문제를 수정했습니다. 균열의 기라티나 오리진폼이나 프리져(가라르의 모습)에서 발생하던 문제입니다. 이제 이미지가 뜰 때까지 기본 모습이 표시되고, 내려받기가 멈추면 다시 시도합니다. 폼과 진화 카드에서 변화가 없는 능력치는 ‘±0’으로 표시합니다."
+      "spanish": "Algo se esconde en el menú principal. Solo los más insistentes conseguirán una skin que no se vende en ninguna tienda.",
+      "english": "Something is hiding in the main menu. Only the most persistent will get a skin that isn't sold in any shop.",
+      "korean": "메인 메뉴에 무언가 숨어 있습니다. 끝까지 포기하지 않으면 어느 상점에서도 팔지 않는 스킨을 얻을 수 있습니다."
     },
     {
-      "spanish": "Skins Dragonite cartero y Snorlax viajero, retocadas por su creador: al atacar ya no asoman trozos de la gorra o del sombrero por el borde.",
-      "english": "Mail Carrier Dragonite and Wanderer Snorlax skins, touched up by their creator: bits of the cap or hat no longer peek out from the edge when attacking.",
-      "korean": "제작자가 우편배달부 망나뇽과 여행자 잠만보 스킨을 수정했습니다. 공격할 때 모자 일부가 가장자리 밖으로 튀어나오지 않습니다."
+      "spanish": "Calendario de adviento: con algunos bloqueadores de anuncios no se veían las cajas (sólo los números de los días). Ya se ven siempre.",
+      "english": "Advent calendar: with some ad blockers the boxes didn't show (only the day numbers). They always show now.",
+      "korean": "일부 광고 차단기를 사용하면 강림절 달력에 날짜만 보이고 상자가 보이지 않던 문제를 해결했습니다."
     },
     {
-      "spanish": "Skins de la semana en otro orden: desde el viernes 20 salen todas mezcladas (las de esta semana, al final), con 7 nuevas: Kyogre abisal (con su forma Primigenia), Reshiram oscuro, Luxray cibernético, Scizor rey Unown, Tentacruel muerto, Koffing tóxico y el pack Groudon multiescamas, de Frisma32: una compra, 7 estilos para elegir en el Vestidor.",
-      "english": "Weekly skins in a new order: from Friday the 20th they all come up shuffled (this week's ones at the end), with 7 new ones: Abyssal Kyogre (with its Primal form), Dark Reshiram, Cyber Luxray, Unown King Scizor, Dead Tentacruel, Toxic Koffing and the Multiscale Groudon pack by Frisma32: one purchase, 7 styles to pick from in the Wardrobe.",
-      "korean": "주간 스킨의 판매 순서가 바뀝니다. 20일 금요일부터 모든 스킨이 섞인 순서로 등장하며, 이번 주 스킨은 마지막에 배치됩니다. 새 스킨 7종은 심해 가이오가(원시회귀 모습 포함), 어둠의 레시라무, 사이버 렌트라, 안농왕 핫삼, 죽은 독파리, 맹독 또가스, Frisma32의 멀티스케일 그란돈 묶음입니다. 그란돈 묶음은 한 번 구매하면 드레스룸에서 스타일 7종을 고를 수 있습니다."
+      "spanish": "Daño de verdad y cooperativo con lag",
+      "english": "Real damage and laggy co-op",
+      "korean": "실제 피해량과 협동 지연"
+    },
+    {
+      "spanish": "El «Daño» de la pausa y del resumen final cuenta lo que de verdad le quitas a los enemigos. Antes contaba el golpe entero, también lo que sobra al rematar a uno con poca vida, así que ahora verás números más bajos aunque pegues igual que antes.",
+      "english": "The “Damage” in the pause menu and the final summary counts what you really take off enemies. It used to count the whole hit, including the leftover when finishing off one with little health left, so you'll now see lower numbers even though you hit just as hard as before.",
+      "korean": "일시 정지 메뉴와 최종 요약의 피해량은 이제 실제로 줄인 적의 체력만 셉니다. 이전에는 남은 체력보다 큰 마무리 피해까지 모두 셌으므로 공격력이 같아도 숫자는 낮아집니다."
+    },
+    {
+      "spanish": "Cooperativo: con lag, el «Daño» de quien no es el anfitrión salía disparado en el resumen final (hasta cientos de millones). Ahora lo cuenta el anfitrión, golpe a golpe, y es el de verdad para todos.",
+      "english": "Co-op: with lag, the “Damage” of players who are not the host shot up in the final summary (up to hundreds of millions). Now the host counts it, hit by hit, and it's the real one for everyone.",
+      "korean": "협동 지연 시 방장 외 참가자의 최종 피해가 수억까지 치솟던 문제를 고쳤습니다. 방장이 타격별로 집계해 모두에게 실제 피해량을 표시합니다."
+    },
+    {
+      "spanish": "Cooperativo con lag, para quien no es el anfitrión: los enemigos que rematas caen al momento en tu pantalla, sin esperar al anfitrión, y tus ataques van a por el siguiente. Antes se quedaban un rato de pie y se llevaban golpes que ya no servían de nada.",
+      "english": "Laggy co-op, for players who are not the host: enemies you finish off fall right away on your screen, without waiting for the host, and your attacks go for the next one. Before, they stayed standing for a while and soaked up hits that did nothing.",
+      "korean": "협동 지연 시 참가자가 쓰러뜨린 적은 방장의 응답을 기다리지 않고 즉시 쓰러지며 다음 적을 공격합니다. 이전에는 쓰러진 적이 잠시 서서 무의미한 공격을 받았습니다."
+    },
+    {
+      "spanish": "La Navidad se acerca",
+      "english": "Christmas is coming",
+      "korean": "다가오는 크리스마스"
+    },
+    {
+      "spanish": "Cuenta atrás para la Actualización de Navidad: llega el viernes 11 de diciembre a las 19:00 (hora de España). La verás en grande al entrar y después bajo el título; tócala para verla otra vez en grande. Lo que trae, lo descubrirás ese día.",
+      "english": "Countdown to the Christmas Update: it arrives on Friday, December 11th at 19:00 (Spain time). You'll see it big when you come in and then under the title; tap it to see it big again. What it brings, you'll find out that day.",
+      "korean": "크리스마스 업데이트까지 남은 시간입니다. 스페인 시간 12월 11일 금요일 19시에 찾아옵니다. 입장 시 크게 표시된 뒤 제목 아래로 이동하며 누르면 다시 커집니다. 업데이트 내용은 당일에 공개됩니다."
+    },
+    {
+      "spanish": "Ya puedes cambiar tu apodo en Ajustes → Cuenta: la primera vez es gratis; la segunda cuesta 1.000.000 de monedas, la tercera 5.000.000 y, después, 10.000.000 cada vez.",
+      "english": "You can now change your nickname in Settings → Account: the first time is free; the second costs 1,000,000 coins, the third 5,000,000, and after that 10,000,000 each time.",
+      "korean": "이제 설정 → 계정에서 닉네임을 바꿀 수 있습니다. 첫 변경은 무료, 두 번째는 100만 코인, 세 번째는 500만 코인, 이후에는 매번 1,000만 코인이 필요합니다."
+    },
+    {
+      "spanish": "Los códigos de regalo pueden dar premios al azar: por ejemplo, un shiny que aún no tengas.",
+      "english": "Gift codes can now give random prizes: for example, a shiny you don't have yet.",
+      "korean": "이제 선물 코드에서 아직 없는 색이 다른 포켓몬 등 무작위 상품도 나옵니다."
+    },
+    {
+      "spanish": "Sábados de códigos",
+      "english": "Code Saturdays",
+      "korean": "토요일 코드 행사"
+    },
+    {
+      "spanish": "Todos los sábados (de 00:00 a 00:00, hora de España), por cada 100 suscriptores nuevos en el canal de YouTube, subimos un código al Discord y otro al foro: 50.000 monedas y 20 tickets ×10 cada uno. Los que lleguen mientras dormimos, los daremos al despertarnos. En el menú verás cuántos suscriptores lleva el canal y cuánto falta para los premios de 15.000 y 20.000; tócalo para verlos.",
+      "english": "Every Saturday (00:00 to 00:00, Spain time), for every 100 new subscribers on the YouTube channel, we post one code on Discord and another on the forum: 50,000 coins and 20 ×10 tickets each. Any that arrive while we're asleep, we'll post when we wake up. In the menu you'll see how many subscribers the channel has and how far it is to the 15,000 and 20,000 rewards; tap it to see them.",
+      "korean": "매주 토요일(스페인 시간 0시부터 다음 날 0시까지) 유튜브 신규 구독자 100명마다 디스코드와 포럼에 코드를 하나씩 올립니다. 코드마다 5만 코인과 10회 뽑기 티켓 20장을 드립니다. 잠든 사이에 달성한 분량은 일어나서 올립니다. 메뉴에서 구독자 수와 1만 5천 명 및 2만 명 보상까지 남은 인원을 확인하고 눌러서 보상을 볼 수 있습니다."
+    },
+    {
+      "spanish": "Los códigos de regalo también pueden dar MT al azar.",
+      "english": "Gift codes can also give random TMs.",
+      "korean": "선물 코드로 무작위 기술머신도 받을 수 있습니다."
+    },
+    {
+      "spanish": "La barra de los suscriptores va ahora justo encima de «Tu compañero» y, los sábados, se pone al día cada minuto.",
+      "english": "The subscriber bar now sits right above “Your partner”, and on Saturdays it updates every minute.",
+      "korean": "구독자 표시줄을 ‘내 파트너’ 바로 위로 옮겼습니다. 토요일에는 1분마다 갱신됩니다."
+    },
+    {
+      "spanish": "La skin sorpresa del premio de los 20.000 suscriptores ya está en el juego: la verás cuando lleguemos.",
+      "english": "The surprise skin for the 20,000-subscriber reward is now in the game: you'll see it when we get there.",
+      "korean": "구독자 2만 명 깜짝 보상 스킨을 게임에 추가했습니다. 목표에 도달하면 공개됩니다."
+    },
+    {
+      "spanish": "Arreglo del juego en grupo",
+      "english": "Group play fix",
+      "korean": "그룹 플레이 오류 수정"
+    },
+    {
+      "spanish": "Jugar en grupo: si el anfitrión se iba en mitad de una horda, la partida se rompía para quien pasaba a mandar. Ya sigue con normalidad.",
+      "english": "Group play: if the host left in the middle of a horde, the run broke for whoever took over. It now carries on normally.",
+      "korean": "적 무리 등장 중 방장이 나가면 새 방장의 게임이 중단되던 문제를 고쳐 정상적으로 이어집니다."
+    },
+    {
+      "spanish": "Códigos en los directos",
+      "english": "Codes on stream",
+      "korean": "방송 코드"
+    },
+    {
+      "spanish": "Cuando estoy en directo, debajo del botón rojo «EN DIRECTO» sale un cartel: en los directos doy códigos de regalo.",
+      "english": "When I'm live, a sign shows up under the red “LIVE” button: I give out gift codes on stream.",
+      "korean": "생방송 중에는 빨간색 생방송 버튼 아래에 방송에서 선물 코드를 배포한다는 안내가 표시됩니다."
+    },
+    {
+      "spanish": "Avisos de tráilers",
+      "english": "Trailer alerts",
+      "korean": "예고편 알림"
+    },
+    {
+      "spanish": "Cuando salga un tráiler, te avisará a toda pantalla la próxima vez que estés en el menú, con un botón para verlo en YouTube.",
+      "english": "When a trailer comes out, you'll get a full-screen alert the next time you're in the menu, with a button to watch it on YouTube.",
+      "korean": "예고편이 공개되면 다음 메뉴 방문 시 유튜브 시청 버튼이 있는 전체 화면 알림을 표시합니다."
+    },
+    {
+      "spanish": "Directos en Twitch",
+      "english": "Twitch streams",
+      "korean": "트위치 방송"
+    },
+    {
+      "spanish": "Cuando estoy en directo sólo en Twitch, el botón «EN DIRECTO» del menú se pone morado y te lleva a Twitch.",
+      "english": "When I'm live only on Twitch, the “LIVE” button in the menu turns purple and takes you to Twitch.",
+      "korean": "트위치 단독 방송 중에는 메뉴의 생방송 버튼이 보라색으로 변하고 트위치로 연결됩니다."
+    },
+    {
+      "spanish": "Actualización de Navidad",
+      "english": "Christmas Update",
+      "korean": "크리스마스 업데이트"
+    },
+    {
+      "spanish": "¡Hemos llegado a los 20.000 suscriptores! De regalo, la skin exclusiva de Psyduck de fiesta: reclámala tocando la barra de los suscriptores del menú. Y ahora, camino a los 30.000: otra skin sorpresa.",
+      "english": "We’ve reached 20,000 subscribers! As a gift, the exclusive Party Psyduck skin: claim it by tapping the subscriber bar in the menu. And now, the road to 30,000: another surprise skin.",
+      "korean": "구독자 2만 명을 달성했습니다! 메뉴의 구독자 표시줄을 눌러 한정 파티 고라파덕 스킨을 받으세요. 다음 목표인 3만 명 달성 시 또 다른 깜짝 스킨을 드립니다."
+    },
+    {
+      "spanish": "Los ataques, renovados: de 176 a 442. Cada tipo tiene ahora unos 8 físicos, 8 especiales y 2 o 3 de apoyo, más los exclusivos de los legendarios, y cada uno con su propio dibujo: ninguno se repite.",
+      "english": "Moves, renewed: from 176 to 442. Each type now has about 8 physical, 8 special and 2 or 3 support moves, plus the legendaries’ exclusive ones, and each one has its own animation: none is repeated.",
+      "korean": "기술을 176개에서 442개로 개편했습니다. 타입별로 물리 약 8개, 특수 약 8개, 보조 2~3개에 전설의 포켓몬 전용기까지 있으며 모든 기술의 동작이 서로 다릅니다."
+    },
+    {
+      "spanish": "Formas nuevas de atacar: golpes cargados, sumergirte y salir golpeando, golpear y saltar atrás, géiseres, zonas y terrenos que se quedan en el suelo, contraataques, combos (cada tercer golpe, un remate) y ataques que te cuestan vida a cambio de mucho daño.",
+      "english": "New ways to attack: charged blows, diving under and bursting out, hit-and-leap-back strikes, geysers, zones and terrains that stay on the ground, counters, combos (every third hit is a finisher) and moves that cost you HP in exchange for big damage.",
+      "korean": "모으기, 잠복 후 튀어나오기, 타격 후 뒤로 뛰기, 간헐천, 땅에 남는 영역과 필드, 반격, 연속 공격(세 번째마다 마무리 일격), HP를 소모하는 강력한 공격이 추가되었습니다."
+    },
+    {
+      "spanish": "Cada Pokémon aprende los ataques que aprende en los juegos: los de nivel y huevo salen en las cartas, y los de MT y tutor, con su MT. En la Tienda Kecleon hay ahora 247 MT (antes, 92).",
+      "english": "Each Pokémon learns the moves it learns in the games: level-up and egg moves show up on the cards, and TM and tutor moves through their TM. Kecleon’s Shop now has 247 TMs (it used to have 92).",
+      "korean": "각 포켓몬은 원작에서 배우는 기술을 배웁니다. 레벨과 알 기술은 카드로, 기술머신과 가르침 기술은 기술머신으로 배웁니다. 켈리몬 상점의 기술머신은 92개에서 247개로 늘었습니다."
+    },
+    {
+      "spanish": "¡Llega la Navidad a PokéSurvivor, hasta Reyes (6 de enero)! El mapa, nevado y nevando; el menú, con Pokémon de Hielo paseando; en las partidas salen más Pokémon de tipo Hielo; los Kecleon de la tienda, con gorro de Papá Noel; y la música, Jingle Bells al estilo de PokéSurvivor (en el menú, en las partidas y contra los jefes). Si llega otro clima, deja de nevar un rato.",
+      "english": "Christmas comes to PokéSurvivor, until Epiphany (January 6)! The map is snowy and snowing, Ice-type Pokémon stroll around the menu, more Ice types show up in runs, the shop's Kecleon wear Santa hats, and the music is Jingle Bells, PokéSurvivor style (in the menu, in runs and against bosses). If other weather comes, the snow stops for a while.",
+      "korean": "1월 6일까지 PokéSurvivor에 크리스마스가 찾아옵니다! 눈 덮인 맵에 눈이 내리고 메뉴에서 얼음타입이 돌아다니며 전투에서도 더 자주 나옵니다. 상점 켈리몬은 산타 모자를 쓰고 메뉴, 전투와 보스전에서 게임풍 징글벨이 흐릅니다. 다른 날씨가 오면 눈이 잠시 그칩니다."
+    },
+    {
+      "spanish": "Garrotes de caramelo: los sueltan los Pokémon en las partidas, sobre todo los de tipo Hielo, y Arceus te da 60 de golpe al llegar. Los caramelos de Halloween que te quedaban ahora son garrotes, uno a uno.",
+      "english": "Candy canes: Pokémon drop them during runs, especially Ice types, and Arceus gives you 60 at once when he arrives. The Halloween candy you had left is now candy canes, one for one.",
+      "korean": "전투 중 포켓몬, 특히 얼음타입이 지팡이 사탕을 떨어뜨리며 아르세우스 등장 시 한 번에 60개를 받습니다. 남은 핼러윈 사탕은 1대1로 교환했습니다."
+    },
+    {
+      "spanish": "Tienda navideña de Kecleon (pestaña «Navidad»): 9 skins navideñas por 200 garrotes (Gardevoir cristal oscuro, Gothitelle de cristal, Jirachi trineo, Mewtwo Botones, Psyduck, Tinkaton, Xerneas, Xurkitree y Snorlax Papá Noel) y los 29 starters con gorrito, por 50 garrotes o 30.000 Pokémonedas.",
+      "english": "Kecleon’s Christmas shop (“Christmas” tab): 9 Christmas skins for 200 candy canes (Dark Crystal Gardevoir, Crystal Gothitelle, Sleigh Jirachi, Mewtwo Buttons, Psyduck, Tinkaton, Xerneas, Xurkitree and Santa Snorlax) and the 29 starters with Santa hats, for 50 candy canes or 30,000 PokéCoins.",
+      "korean": "켈리몬 상점의 크리스마스 탭에서 지팡이 사탕 200개로 크리스마스 스킨 9종(암흑 수정 가디안, 수정 고디모아젤, 썰매 지라치, 뮤츠 단추, 고라파덕, 두드리짱, 제르네아스, 전수목, 산타 잠만보)을, 사탕 50개 또는 3만 포켓코인으로 산타 모자 스타팅 포켓몬 29종을 판매합니다."
+    },
+    {
+      "spanish": "El puesto de los Kecleon, de Navidad: anochece y nieva, con el toldo rojo y blanco, luces de colores, regalos y abetos.",
+      "english": "The Kecleon’s stall, dressed for Christmas: it’s dusk and snowing, with a red and white awning, colored lights, presents and fir trees.",
+      "korean": "켈리몬 가판대를 크리스마스 분위기로 꾸몄습니다. 눈 내리는 해 질 녘에 빨강과 하양 차양, 색색의 조명, 선물과 전나무가 보입니다."
+    },
+    {
+      "spanish": "Y en la tienda navideña, también 5 estelas (bastones de caramelo, cascabeles, luces, muñecos de nieve y arbolitos), 5 marcos y 12 fotos de perfil de Pokémon de Hielo, con garrotes o con Pokémonedas.",
+      "english": "The Christmas shop also has 5 trails (candy canes, bells, lights, snowmen and little trees), 5 frames and 12 profile pictures of Ice-type Pokémon, for candy canes or PokéCoins.",
+      "korean": "크리스마스 상점에서는 지팡이 사탕이나 포켓코인으로 흔적 5종(지팡이 사탕, 방울, 조명, 눈사람, 작은 나무), 테두리 5종과 얼음타입 포켓몬 프로필 사진 12종도 살 수 있습니다."
+    },
+    {
+      "spanish": "¡Persecución navideña! Un modo nuevo, sólo en Navidad (en el menú): Snorlax Papá Noel te rapta con su saco y te roba los regalos. Juegas con tu Pokémon como en una partida (tus ataques, tus cartas) y le persigues por el Pueblo Nevado, el Lago Helado, la Cueva de Cristal, la Fábrica de Juguetes y la Cumbre de la Ventisca, esquivando sus regalos bomba, Voltorb, muros de hielo, bolas de nieve, prensas y aludes. Cada vez que le rompes el saco huye por una grieta: al pasarla, fusionas un movimiento, y en la última, la de su Taller del Polo Norte, eliges un poder (Mega, movimiento Z, Teracristal o Dinamax/Gigamax) para plantarle cara en tres fases. Tienes 3 vidas, y si se aleja demasiado, se escapa. Pero ojo si te pegas a él: suelta zarpazos, y se le caen regalos que bajan rodando. Garrotes de caramelo por el camino y, la primera vez que le ganes, el Marco del Gran Trineo y las Huellas del trineo. Después, si quieres, sin fin: las vidas no se recargan, pero al vencerle a veces suelta una.",
+      "english": "Christmas Chase! A new mode, only at Christmas (in the menu): Santa Snorlax snatches you with his sack and steals your presents. You play with your Pokémon like in a normal run (your moves, your cards) and chase him through the Snowy Village, the Frozen Lake, the Crystal Cave, the Toy Factory and Blizzard Peak, dodging his bomb presents, Voltorb, ice walls, snowballs, presses and avalanches. Every time you tear his sack he flees through a rift: going through it lets you fuse a move, and in the last one, to his North Pole Workshop, you pick a power (Mega, Z-Move, Terastal or Dynamax/Gigantamax) to face him in three phases. You have 3 lives, and if he gets too far ahead, he escapes. But watch out up close: he swipes at you, and presents fall off his sleigh and roll down at you. Candy canes along the way and, the first time you beat him, the Great Sleigh Frame and the Sleigh Tracks. Afterwards, endless if you like: your lives don't refill, but sometimes he drops one when you beat him.",
+      "korean": "메뉴에서 크리스마스 한정 추격전을 즐기세요! 산타 잠만보가 자루로 낚아채 선물을 훔칩니다. 일반 전투처럼 내 포켓몬의 기술과 카드를 쓰며 눈 덮인 마을, 얼어붙은 호수, 수정 동굴, 장난감 공장, 눈보라 봉우리를 지나 추격하세요. 선물 폭탄, 찌리리공, 얼음벽, 눈덩이, 압착기와 눈사태를 피해야 합니다. 자루를 찢을 때마다 균열로 달아납니다. 통과할 때 기술을 융합하고 마지막 북극 작업장에서는 메가진화, Z기술, 테라스탈, 다이맥스·거다이맥스 중 하나를 골라 3단계로 싸웁니다. 목숨은 3개이며 너무 멀어지면 놓칩니다. 가까이에서는 손을 휘두르고 썰매에서 선물이 굴러오니 조심하세요. 길에서 지팡이 사탕을 모으고 처음 이기면 대형 썰매 테두리와 썰매 자국을 받습니다. 이후 무한으로 계속할 수 있습니다. 목숨은 충전되지 않지만 이기면 가끔 하나를 떨어뜨립니다."
+    },
+    {
+      "spanish": "Al ganar a Snorlax Papá Noel, a veces te llevas una caja navideña, como las del calendario de adviento (y puede subir de rareza): común 1 de cada 5, poco común 1 de cada 7, rara 1 de cada 10, épica 1 de cada 20 y legendaria 1 de cada 30.",
+      "english": "When you beat Santa Snorlax, you sometimes get a Christmas box, like the advent calendar ones (and it can go up in rarity): common 1 in 5, uncommon 1 in 7, rare 1 in 10, epic 1 in 20 and legendary 1 in 30.",
+      "korean": "산타 잠만보를 쓰러뜨리면 가끔 강림절 달력처럼 등급이 오를 수 있는 크리스마스 상자를 받습니다. 일반 1/5, 고급 1/7, 희귀 1/10, 영웅 1/20, 전설 1/30 확률입니다."
+    },
+    {
+      "spanish": "Persecución navideña en grupo, hasta 4: desde la sala de amigos, con el botón «¡Persecución navideña!». Snorlax Papá Noel aguanta más por cada uno de vosotros, las 3 vidas son de todo el grupo (se pierde una si caéis todos o si se os escapa) y quien cae se levanta con un compañero a su lado, o solo a los 12 segundos. Los garrotes que coge cualquiera son para todos.",
+      "english": "Christmas Chase in a group, up to 4: from the friends lobby, with the “Christmas Chase!” button. Santa Snorlax gets tougher for each of you, the 3 lives belong to the whole group (you lose one if you all go down or if he gets away), and anyone who goes down gets back up with a teammate next to them, or on their own after 12 seconds. Candy canes picked up by anyone are for everyone.",
+      "korean": "친구 대기실의 크리스마스 추격전 버튼으로 최대 4명이 함께합니다. 인원에 따라 산타 잠만보가 강해지며 목숨 3개를 공유합니다. 전멸하거나 놓치면 하나를 잃습니다. 쓰러지면 동료가 곁에 오거나 12초가 지나면 부활합니다. 누가 주워도 지팡이 사탕은 모두가 받습니다."
+    },
+    {
+      "spanish": "Ranking de la Persecución navideña, en solitario y en grupo: cuenta tu mejor tiempo ganándole desde el principio. Al acabar la Navidad (el 7 de enero), el top 50 de cada ranking se lleva una skin exclusiva (¿cuál será?) y tickets ×10: 50 el primero, 35 hasta el 3.º, 25 hasta el 10.º, 15 hasta el 25.º y 10 hasta el 50.º.",
+      "english": "Christmas Chase leaderboard, solo and group: your best time beating him from the start counts. When Christmas ends (January 7), the top 50 of each leaderboard get an exclusive skin (which one will it be?) and ×10 tickets: 50 for first place, 35 up to 3rd, 25 up to 10th, 15 up to 25th and 10 up to 50th.",
+      "korean": "크리스마스 추격전 솔로·그룹 순위에는 처음부터 쓰러뜨리기까지의 최고 기록이 반영됩니다. 1월 7일 종료 시 각 순위표 상위 50명에게 한정 스킨과 10회 뽑기 티켓을 드립니다. 1위 50장, 3위까지 35장, 10위까지 25장, 25위까지 15장, 50위까지 10장입니다."
+    },
+    {
+      "spanish": "En Navidad, llegar a Arceus en una partida también puede darte una caja navideña, como al ganar a Snorlax Papá Noel: común 1 de cada 5, poco común 1 de cada 7, rara 1 de cada 10, épica 1 de cada 20 y legendaria 1 de cada 30.",
+      "english": "At Christmas, reaching Arceus in a run can also give you a Christmas box, just like beating Santa Snorlax: common 1 in 5, uncommon 1 in 7, rare 1 in 10, epic 1 in 20 and legendary 1 in 30.",
+      "korean": "크리스마스에는 아르세우스에게 도달해도 산타 잠만보를 쓰러뜨릴 때처럼 상자를 받을 수 있습니다. 일반 1/5, 고급 1/7, 희귀 1/10, 영웅 1/20, 전설 1/30 확률입니다."
+    },
+    {
+      "spanish": "Evento navideño en las partidas: a Delibird se le caen los regalos y unos Sneasel corren a llevárselos. Abre los que puedas antes que ellos (cada uno, un garrote de caramelo y experiencia): a los Sneasel no se les puede derrotar, pero van algo más despacio que tú, y el que coge uno se escapa con él. Si recuperas 3, Delibird te deja un objeto, y con los 6, también un Caramelo Exp.",
+      "english": "Christmas in-run event: Delibird drops its presents and some Sneasel race to grab them. Open as many as you can before they do (a candy cane and experience each): the Sneasel can't be defeated, but they're a bit slower than you, and any that grabs one runs off with it. Get 3 back and Delibird leaves you an item; get all 6 and you also get an Exp. Candy.",
+      "korean": "전투 중 딜리버드가 선물을 떨어뜨리면 포푸니들이 달려듭니다. 먼저 열어 선물마다 지팡이 사탕 하나와 경험치를 받으세요. 포푸니는 쓰러뜨릴 수 없지만 조금 느리고 선물을 잡으면 들고 달아납니다. 3개를 되찾으면 딜리버드가 도구를, 6개 모두 되찾으면 경험사탕도 줍니다."
+    },
+    {
+      "spanish": "Gacha: banner «Navidad Helada» con los 56 Pokémon de tipo Hielo de todas las regiones, el triple de shiny y su propia cuenta para la Legendaria.",
+      "english": "Gacha: “Frozen Christmas” banner with the 56 Ice-type Pokémon from every region, triple shiny odds and its own Legendary pity.",
+      "korean": "‘얼어붙은 크리스마스’ 뽑기에 전 지방 얼음타입 포켓몬 56마리가 등장합니다. 색이 다른 포켓몬 확률은 3배이며 별도 전설 확정 횟수가 적용됩니다."
+    },
+    {
+      "spanish": "Skins de la semana: hasta Reyes, 3 navideñas cada semana en lugar de las de siempre (Abomasnow, Gengar y Gholdengo Papá Noel, Rayquaza y Reshiram navideños, Audino de jengibre…).",
+      "english": "Skins of the week: until Epiphany, 3 Christmas ones every week instead of the usual ones (Santa Abomasnow, Gengar and Gholdengo, Christmas Rayquaza and Reshiram, Gingerbread Audino…).",
+      "korean": "1월 6일까지 매주 기존 주간 스킨 대신 산타 눈설왕·팬텀·타부자고, 크리스마스 레쿠쟈·레시라무, 진저브레드 다부니 등 크리스마스 스킨 3종이 등장합니다."
+    },
+    {
+      "spanish": "Cajas navideñas (calendario de adviento y códigos): ahora también pueden traer 30 skins navideñas nuevas, como Eternatus, Mewtwo y Zoroark navideños, Zapdos de Galar invernal, Lapras de las nieves o los Eiscue regalo.",
+      "english": "Christmas boxes (advent calendar and codes): they can now also bring 30 new Christmas skins, like Christmas Eternatus, Mewtwo and Zoroark, Winter Galarian Zapdos, Snowy Lapras or the Gift Eiscue.",
+      "korean": "강림절 달력과 코드의 크리스마스 상자에서 크리스마스 무한다이노·뮤츠·조로아크, 겨울 가라르 썬더, 눈 덮인 라프라스와 선물 빙큐보 등 새 스킨 30종도 나옵니다."
+    },
+    {
+      "spanish": "Skins que cambian con su Pokémon: la Línea Fennekin de hielo es una sola skin para Fennekin, Braixen y Delphox (se la pones a uno y la llevan los tres, también al evolucionar en la partida), y la de Morpeko pasa de angelito a diablito con su habilidad.",
+      "english": "Skins that change with their Pokémon: the Ice Fennekin Line is a single skin for Fennekin, Braixen and Delphox (put it on one and all three wear it, also when evolving during a run), and Morpeko's goes from little angel to little devil with its Ability.",
+      "korean": "얼음 푸호꼬 계열은 푸호꼬, 테르나, 마폭시가 공유하는 스킨입니다. 하나에게 입히면 전투 중 진화할 때도 셋 모두 적용됩니다. 모르페코 스킨은 특성에 따라 천사에서 악마로 변합니다."
+    },
+    {
+      "spanish": "Skins con foto de perfil: las seis del calendario de adviento, Umbreon bruja, Snorlax viajero, Minccino explorador y Tentacruel muerto traen ahora también su foto. Si tienes la skin, ya tienes la foto: póntela en Perfil o en el Vestidor.",
+      "english": "Skins with a profile picture: the six from the advent calendar, Witch Umbreon, Wanderer Snorlax, Explorer Minccino and Dead Tentacruel now come with their picture too. If you own the skin, you already have the picture: put it on in Profile or in the Wardrobe.",
+      "korean": "강림절 달력 스킨 6종과 마녀 블래키, 방랑자 잠만보, 탐험가 치라미, 죽은 독파리에 프로필 사진이 추가되었습니다. 스킨 보유자는 이미 사진이 있으니 프로필이나 드레스룸에서 장착하세요."
+    },
+    {
+      "spanish": "Gardevoir cristal oscuro y Gothitelle de cristal estrenan su versión shiny.",
+      "english": "Dark Crystal Gardevoir and Crystal Gothitelle get their shiny version.",
+      "korean": "암흑 수정 가디안과 수정 고디모아젤에 색이 다른 모습이 추가되었습니다."
+    },
+    {
+      "spanish": "Personaliza la interfaz de la partida (Ajustes → Interfaz de partida): mueve y cambia de tamaño la vida, los ataques, el minimapa, las esferas y lo demás.",
+      "english": "Customize the in-game interface (Settings → In-game interface): move and resize your health, moves, minimap, orbs and everything else.",
+      "korean": "설정 → 게임 화면 구성에서 체력, 기술, 미니맵, 구슬 등 모든 요소의 위치와 크기를 조절하세요."
+    },
+    {
+      "spanish": "Estadísticas de la partida: daño, daño por segundo, vida, regeneración y las mejoras que llevas. Desde la pausa o con F3 (se cambia en Ajustes → Controles).",
+      "english": "Run stats: damage, damage per second, health, regeneration and the upgrades you've picked. From the pause menu or with F3 (change it in Settings → Controls).",
+      "korean": "일시 정지 메뉴나 F3 키로 피해량, 초당 피해, 체력, 재생, 선택한 강화를 확인합니다. 설정 → 조작에서 키를 바꿀 수 있습니다."
+    },
+    {
+      "spanish": "Tienda: compra varias unidades de golpe, hasta 99 si caben en la mochila.",
+      "english": "Shop: buy several at once, up to 99 if they fit in your Bag.",
+      "korean": "상점에서 가방에 들어가는 만큼 최대 99개까지 한꺼번에 살 수 있습니다."
+    },
+    {
+      "spanish": "Mejora máxima: sube de una vez todas las mejoras de un Pokémon, con el precio total a la vista.",
+      "english": "Max upgrade: raise all of a Pokémon's upgrades at once, with the total price shown up front.",
+      "korean": "최대 강화로 총비용을 미리 확인하고 포켓몬의 모든 강화를 한 번에 올립니다."
+    },
+    {
+      "spanish": "¡Prestigio! Con todas las mejoras de un Pokémon al máximo, vuelve a empezarlas desde 0 y gana +0,1 % de vida, ataque y velocidad para siempre, hasta 100 veces (+10 %). Cada prestigio pide algo más con ese Pokémon: derrotar Pokémon, llegar a la Sentencia de Arceus y conseguir shinies, y cuesta 1.000 Pokémonedas por cada número (el 60, 60.000). Se nota: estrellas junto a su nombre (bronce, plata, oro y arcoíris), un brillo en partida, títulos del perfil al llegar a 10, 25, 50 y 100, y un marco de Prestigio que cambia de aspecto cada 10.",
+      "english": "Prestige! With all of a Pokémon's upgrades maxed, start them over from 0 and gain +0.1% HP, attack and speed forever, up to 100 times (+10%). Each prestige asks a bit more of that Pokémon: defeating Pokémon, reaching Arceus's Judgment and catching shinies, and it costs 1,000 PokéCoins per number (the 60th, 60,000). It shows: stars next to its name (bronze, silver, gold and rainbow), a glow in runs, profile titles at 10, 25, 50 and 100, and a Prestige Frame that changes its look every 10.",
+      "korean": "프레스티지 등장! 모든 강화를 최대로 올린 뒤 0으로 되돌려 HP, 공격과 스피드를 영구적으로 0.1%씩 최대 100회(+10%) 올립니다. 단계마다 포켓몬 처치, 아르세우스의 심판 도달, 색이 다른 포켓몬 포획 조건이 높아지고 단계 수에 1,000을 곱한 포켓코인이 필요합니다(60단계는 6만). 이름 옆 별(동색, 은색, 금색, 무지개색), 전투 중 빛, 10·25·50·100단계 프로필 칭호와 10단계마다 변하는 테두리가 생깁니다."
+    },
+    {
+      "spanish": "Mandos: si tienes varios conectados, eliges cuál usar; y pulsando el stick derecho (o la M) cambias entre apuntado automático y manual.",
+      "english": "Controllers: if you have several connected, choose which one to use; and press the right stick (or M) to switch between auto and manual aiming.",
+      "korean": "컨트롤러가 여러 개면 사용할 것을 선택합니다. 오른쪽 스틱 또는 M 키를 눌러 자동·수동 조준을 전환합니다."
+    },
+    {
+      "spanish": "Invita a tu partida por apodo, aunque no seáis amigos, desde Amigos o desde la sala.",
+      "english": "Invite people to your run by nickname, even if you aren't friends, from Friends or from the lobby.",
+      "korean": "친구 화면이나 대기실에서 친구가 아니어도 닉네임으로 초대할 수 있습니다."
+    },
+    {
+      "spanish": "Ranking de daño a Arceus: ahora sale también cuánto aguantó cada uno.",
+      "english": "Arceus damage ranking: it now also shows how long each player survived.",
+      "korean": "아르세우스 피해 순위에 생존 시간도 표시합니다."
+    },
+    {
+      "spanish": "En el resumen de la partida se ven las mejoras que elegiste.",
+      "english": "The end-of-run summary shows the upgrades you picked.",
+      "korean": "전투 종료 요약에 선택한 강화를 표시합니다."
+    },
+    {
+      "spanish": "La regeneración se ve al lado de la barra de vida (+X HP/s).",
+      "english": "Regeneration is shown next to your health bar (+X HP/s).",
+      "korean": "체력 표시줄 옆에 초당 HP 재생량을 표시합니다."
+    },
+    {
+      "spanish": "El Ranking, de Arceus: la Sala del Origen con sus Tablas girando a su alrededor, Solo y Grupo en losas de mármol y oro, los tres primeros en un podio de columnas y cada puesto con el color de una Tabla.",
+      "english": "The Ranking, Arceus style: the Hall of Origin with his Plates circling around him, Solo and Group on marble and gold slabs, the top three on a podium of columns, and each rank in the color of a Plate.",
+      "korean": "아르세우스풍 순위표로 바꿨습니다. 시작의 방에서 플레이트가 아르세우스 주위를 돌며 솔로와 그룹은 대리석과 황금 석판에, 상위 3명은 기둥 시상대에 표시되고 순위마다 플레이트 색상이 적용됩니다."
+    },
+    {
+      "spanish": "Los 176 ataques de antes tienen dibujo nuevo, y los que jugaban igual que otro se han rehecho para que cada uno haga lo suyo. Conservan su nombre, su nivel y tu maestría.",
+      "english": "The 176 old moves have new animations, and the ones that played just like another one have been remade so each does its own thing. They keep their name, their level and your mastery.",
+      "korean": "기존 기술 176개의 동작을 새로 만들고 효과가 같던 기술은 각자 다르게 개편했습니다. 이름, 레벨과 숙련도는 유지됩니다."
+    },
+    {
+      "spanish": "Tropius celestial, con dibujo nuevo y su shiny; y Scizor rey Unown, también con shiny.",
+      "english": "Celestial Tropius gets a new drawing and its shiny; Unown King Scizor gets a shiny too.",
+      "korean": "천상의 트로피우스 그림을 바꾸고 색이 다른 모습을 추가했습니다. 안농왕 핫삼에도 색이 다른 모습이 생겼습니다."
+    },
+    {
+      "spanish": "Cada 5 minutos aparecen un 10 % más de Pokémon, y se va sumando.",
+      "english": "Every 5 minutes, 10% more Pokémon appear, and it keeps stacking.",
+      "korean": "5분마다 등장하는 포켓몬이 10%씩 누적 증가합니다."
+    },
+    {
+      "spanish": "Prestigio: los Pokémon derrotados se quedaban en 0 hasta recargar la página. Ahora se ven al momento al volver a Mejoras.",
+      "english": "Prestige: defeated Pokémon stayed at 0 until you reloaded the page. Now they show up right away when you go back to Upgrades.",
+      "korean": "프레스티지에서 새로고침 전까지 처치 수가 0이던 문제를 고쳤습니다. 강화 화면으로 돌아가면 즉시 반영됩니다."
+    },
+    {
+      "spanish": "La Persecución navideña ya no gasta tu objeto inicial en cada intento: lo llevas, pero se queda en tu Mochila.",
+      "english": "The Christmas Chase no longer uses up your starting item on every attempt: you still carry it, but it stays in your Bag.",
+      "korean": "크리스마스 추격전에 도전할 때마다 시작 도구가 소모되지 않습니다. 장착해도 가방에 남습니다."
+    },
+    {
+      "spanish": "El movimiento inicial que tenías elegido vuelve a ser el tuyo: desde la actualización, muchos Pokémon empezaban con el de serie.",
+      "english": "The starting move you had chosen is yours again: since the update, many Pokémon were starting with their default one.",
+      "korean": "업데이트 후 많은 포켓몬이 기본 기술로 시작하던 문제를 고쳐 선택한 시작 기술을 돌려드렸습니다."
+    },
+    {
+      "spanish": "Tienda Kecleon: la cantidad, el precio y el botón de comprar ya no se salen de su ficha.",
+      "english": "Kecleon’s Shop: the quantity, the price and the buy button no longer stick out of their card.",
+      "korean": "켈리몬 상점에서 수량, 가격과 구매 버튼이 카드 밖으로 튀어나오지 않습니다."
+    },
+    {
+      "spanish": "Borrar la búsqueda de la colección ya no quita los filtros ni el orden.",
+      "english": "Clearing the collection search no longer resets the filters or the sort order.",
+      "korean": "도감 검색어를 지워도 필터와 정렬 순서가 유지됩니다."
+    },
+    {
+      "spanish": "En ordenadores justos (portátiles de 4 hilos o menos), la música crujía o se entrecortaba con la partida a tope: ahora, en la partida, se prepara una vez y suena sin depender del juego, con la misma calidad. En los menús suena como siempre.",
+      "english": "On modest computers (laptops with 4 threads or fewer), the music crackled or stuttered when a run got busy: during runs it is now prepared once and plays without depending on the game, at the same quality. In the menus it sounds as always.",
+      "korean": "사양이 낮은 컴퓨터(4스레드 이하 노트북)에서 전투가 바빠질 때 음악이 튀거나 끊기던 문제를 고쳤습니다. 전투 음악을 한 번 준비해 게임과 독립적으로 같은 음질로 재생합니다. 메뉴 음악은 그대로입니다."
+    },
+    {
+      "spanish": "Música grabada, cambiar las MT y sábado de códigos",
+      "english": "Recorded music, TM swap and Code Saturday",
+      "korean": "녹음 음악, 기술머신 교환과 토요일 코드 행사"
+    },
+    {
+      "spanish": "La música suena ahora grabada, igual que antes pero sin cortes ni crujidos aunque el juego vaya a tope (en el ordenador, sin pérdida; en el móvil, en estéreo y con mucha más calidad que antes).",
+      "english": "The music now plays recorded: it sounds the same as before, but without cuts or crackles even when the game is at full load (lossless on computers; on mobile, in stereo and with much better quality than before).",
+      "korean": "음악을 녹음해 게임 부하가 커도 이전과 같은 소리를 끊김이나 잡음 없이 재생합니다. 컴퓨터는 무손실, 모바일은 이전보다 훨씬 좋은 스테레오 음질입니다."
+    },
+    {
+      "spanish": "Tienda Kecleon: si no te convencen las MT del día, cámbialas por otras 8 por 50.000 monedas (sólo para ti, hasta 3 veces al día).",
+      "english": "Kecleon Shop: if you don’t like the day’s TMs, swap them for 8 others for 50,000 coins (just for you, up to 3 times a day).",
+      "korean": "켈리몬 상점에서 오늘의 기술머신이 마음에 들지 않으면 5만 코인으로 다른 8개로 바꿀 수 있습니다. 본인에게만 적용되며 하루 최대 3회입니다."
+    },
+    {
+      "spanish": "Ajustes → Sonido → «Música del evento»: con «No», en Navidad suena la música de siempre.",
+      "english": "Settings → Sound → “Event music”: with “No”, the usual music plays at Christmas.",
+      "korean": "설정 → 소리 → 이벤트 음악을 ‘아니요’로 설정하면 크리스마스에도 평소 음악을 재생합니다."
+    },
+    {
+      "spanish": "Lo que te regalen desde el equipo del juego te sale al momento, con su ventana de premios (y las cajas, abriéndose).",
+      "english": "Anything the game team gifts you now shows up right away, with its rewards window (and boxes opening).",
+      "korean": "운영팀의 선물은 보상 창과 상자 개봉 화면에 즉시 표시됩니다."
+    },
+    {
+      "spanish": "Guía nueva de habilidades (Ajustes → Guías): qué hace cada una en la partida, qué Pokémon la tiene y cómo cambiarla. Y en la Comunidad, un apartado con todas las guías.",
+      "english": "New abilities guide (Settings → Guides): what each one does in a run, which Pokémon have it and how to change it. And in the Community, a section with every guide.",
+      "korean": "설정 → 가이드에 특성별 전투 효과, 보유 포켓몬과 변경 방법을 설명하는 가이드를 추가했습니다. 커뮤니티에도 모든 가이드를 모았습니다."
+    },
+    {
+      "spanish": "Los códigos de los sábados (por cada 100 suscriptores nuevos en el canal) dan ahora 10.000 monedas y 20 tickets ×10 cada uno.",
+      "english": "Saturday codes (for every 100 new subscribers on the channel) now give 10,000 coins and 20 ×10 tickets each.",
+      "korean": "토요일 코드(채널 신규 구독자 100명마다 지급)의 보상이 코드당 1만 코인과 10회 뽑기 티켓 20장으로 변경되었습니다."
+    },
+    {
+      "spanish": "El aviso grande de los directos de Twitch sale sólo mientras estoy en directo, y se quita al acabar.",
+      "english": "The big Twitch stream notice now only shows while I’m live, and goes away when the stream ends.",
+      "korean": "트위치 대형 방송 알림은 생방송 중에만 표시되며 종료하면 사라집니다."
+    },
+    {
+      "spanish": "Al empezar la Navidad, la persecución de Snorlax gastaba el objeto inicial en cada intento: ya no lo gasta, y los que se perdieron se han devuelto a la Mochila.",
+      "english": "When Christmas started, the Snorlax chase used up the starting item on every attempt: it no longer does, and the lost ones have been returned to the Bag.",
+      "korean": "크리스마스 시작 당시 잠만보 추격전에서 매번 소모되던 시작 도구를 더 이상 소모하지 않으며 잃어버린 도구는 가방에 돌려드렸습니다."
+    },
+    {
+      "spanish": "Al acabar la persecución de Snorlax desaparecían los demás objetos de la Mochila: ya no pasa, y se han devuelto todos.",
+      "english": "Finishing the Snorlax chase made the other items in your Bag disappear: this no longer happens, and they have all been returned.",
+      "korean": "잠만보 추격전을 마치면 가방의 다른 도구가 사라지던 문제를 고치고 모두 돌려드렸습니다."
+    },
+    {
+      "spanish": "La persecución de Snorlax ahora cuenta para la maestría y el prestigio del Pokémon con el que corres (derrotados y tiempo, como en una partida).",
+      "english": "The Snorlax chase now counts towards the mastery and prestige of the Pokémon you run with (defeated Pokémon and time, like a normal run).",
+      "korean": "잠만보 추격전도 일반 전투처럼 처치 수와 시간이 사용 포켓몬의 숙련도와 프레스티지에 반영됩니다."
+    },
+    {
+      "spanish": "Buzón y prestigio más fuerte",
+      "english": "Mailbox and stronger prestige",
+      "korean": "우편함과 프레스티지 강화"
+    },
+    {
+      "spanish": "Buzón nuevo en Ajustes: aquí llega lo que te regala el equipo del juego (premios, compensaciones…) y sus mensajes. Cuando tienes algo, sale un puntito rojo en Ajustes; lo recoges cuando quieras y lo recogido se queda a la vista 30 días.",
+      "english": "New Mailbox in Settings: gifts from the game team (prizes, compensations…) and their messages arrive here. When you have something, a red dot shows up on Settings; claim it whenever you want, and claimed items stay visible for 30 days.",
+      "korean": "설정의 새 우편함으로 운영팀 선물(상품, 보상 등)과 메시지가 도착합니다. 새 우편이 오면 설정에 빨간 점이 뜹니다. 언제든 받을 수 있고 받은 우편은 30일간 표시됩니다."
+    },
+    {
+      "spanish": "Daño a Arceus de cada ataque: en la pausa y en el resumen del final sale una columna «A Arceus» con lo que le ha quitado cada uno de tus ataques, también los que te ha roto.",
+      "english": "Damage to Arceus per move: the pause menu and the end-of-run summary now have a “To Arceus” column with how much each of your moves took off him, including the ones he broke.",
+      "korean": "일시 정지 메뉴와 전투 종료 요약에 아르세우스에게 기술별로 준 피해를 표시하는 열이 생겼습니다. 아르세우스가 파괴한 기술도 포함됩니다."
+    },
+    {
+      "spanish": "El prestigio da ahora +0,2 % de vida, ataque y velocidad por nivel (antes +0,1 %): hasta +20 % con el prestigio 100. Los niveles que ya tenías cuentan ya con la cifra nueva.",
+      "english": "Prestige now gives +0.2% HP, attack and speed per level (was +0.1%): up to +20% at prestige 100. The levels you already have use the new value right away.",
+      "korean": "프레스티지 단계당 HP, 공격과 스피드 보너스가 0.1%에서 0.2%로 증가해 100단계에서 최대 20%가 됩니다. 기존 단계에도 즉시 적용됩니다."
+    },
+    {
+      "spanish": "El prestigio ya no cuesta Pokémonedas: cada uno pide siempre 3 retos que van cambiando y se ponen más difíciles poco a poco. Algunos son con ese Pokémon (jefes de grieta, morir justo en un minuto, llegar a un minuto, jefes en una partida, derrotados, shinies) y uno con otro Pokémon tuyo al azar. Cada 5 prestigios, llegar a Arceus, y en el 100, tres veces con el Pokémon al azar.",
+      "english": "Prestige no longer costs PokéCoins: each one always asks for 3 challenges that keep changing and slowly get harder. Some are with that Pokémon (rift bosses, fainting exactly at a given minute, reaching a minute, bosses in one run, defeated Pokémon, shinies) and one is with another random Pokémon of yours. Every 5 prestiges, reach Arceus; at 100, three times with the random Pokémon.",
+      "korean": "프레스티지에 포켓코인이 들지 않습니다. 매번 달라지고 점점 어려워지는 과제 3개를 수행합니다. 해당 포켓몬으로 균열 보스, 정확한 시간에 쓰러지기, 특정 시간 도달, 한 판의 보스 처치, 포켓몬 처치와 색이 다른 포켓몬 포획 등에 도전하고 하나는 보유한 다른 무작위 포켓몬으로 진행합니다. 5단계마다 아르세우스에 도달해야 하며 100단계에는 무작위 포켓몬으로 3회 도달해야 합니다."
+    },
+    {
+      "spanish": "El +0,2 % por prestigio sirve ahora para todo: vida, ataque, velocidad, recarga, regeneración, defensa, críticos (probabilidad y daño), imán, experiencia y monedas.",
+      "english": "The +0.2% per prestige now applies to everything: HP, attack, speed, cooldown, regeneration, defense, critical hits (chance and damage), magnet, experience and coins.",
+      "korean": "프레스티지당 0.2% 보너스가 HP, 공격, 스피드, 재사용 대기시간, 재생, 방어, 급소 확률과 피해, 자석, 경험치, 코인에 모두 적용됩니다."
+    },
+    {
+      "spanish": "Mejoras más baratas: «Segundo objeto» cuesta ahora 1.500 monedas (antes 10.000) y «Tercer objeto», 3.000 (antes 30.000).",
+      "english": "Cheaper upgrades: “Second item” now costs 1,500 coins (was 10,000) and “Third item” 3,000 (was 30,000).",
+      "korean": "두 번째 도구 강화 비용을 1만 코인에서 1,500코인으로, 세 번째 도구는 3만 코인에서 3,000코인으로 낮췄습니다."
+    },
+    {
+      "spanish": "Sentencia de Arceus: si lanzas 10 veces Buceo, Golpe Fantasma, Excavar o Vuelo, Arceus se para y te lo rompe, como al que huye. Y a los 9:00 sale un tercer carril de Aspas Doradas, pegado al borde de la Sala.",
+      "english": "Arceus's Judgment: if you use Dive, Phantom Force, Dig or Fly 10 times, Arceus stops and breaks it, just like when you run away. And at 9:00 a third lane of Golden Wheels appears, right along the edge of the Hall.",
+      "korean": "아르세우스의 심판에서 다이빙, 고스트다이브, 구멍파기 또는 공중날기를 10번 쓰면 도망칠 때처럼 아르세우스가 멈춰 그 기술을 파괴합니다. 9분에 방 가장자리를 따라 세 번째 황금 바퀴 줄이 나타납니다."
+    },
+    {
+      "spanish": "Ataques algo más flojos: Electormenta echa como mucho 9 rayos (antes 10), y Rayo e Infortunio hacen un 15 % menos de daño.",
+      "english": "Some moves are a bit weaker: Wildbolt Storm fires up to 9 bolts (was 10), and Thunderbolt and Hex deal 15% less damage.",
+      "korean": "번개폭풍의 최대 번개 수를 10개에서 9개로 줄이고 10만볼트와 병상첨병의 피해를 15% 낮췄습니다."
+    },
+    {
+      "spanish": "Los rankings de Arceus (los tiempos y el daño, en todas las tablas) y de la persecución de Snorlax Papá Noel (solo y en grupo) empiezan de cero: con los cambios en los ataques y los arreglos de la persecución, los tiempos de antes ya no se podían comparar. El desafío de esta semana se puede volver a intentar, y lo que ya tienes se queda igual.",
+      "english": "The Arceus rankings (times and damage, on every board) and the Santa Snorlax chase rankings (solo and group) start from scratch: with the move changes and the chase fixes, the old times could no longer be compared. You can try this week’s challenge again, and everything you already have stays the same.",
+      "korean": "기술 변경과 추격전 수정으로 이전 기록을 비교할 수 없어 모든 아르세우스 시간·피해 순위와 산타 잠만보 솔로·그룹 추격전 순위를 초기화합니다. 이번 주 도전에 다시 참여할 수 있으며 보유품은 그대로입니다."
+    },
+    {
+      "spanish": "Las estadísticas de la partida (F3) y la pausa no cuadraban: el «Daño total» contaba el golpe entero (también lo que sobra al rematar y, contra Arceus, mucho más de lo que le quita). Ahora cuenta lo que quitas de verdad, y la pausa tiene una fila de total con el mismo número, con los ataques que ya no llevas.",
+      "english": "Run stats (F3) and the pause menu didn't match: “Total damage” counted the whole hit (including overkill and, against Arceus, far more than he actually loses). It now counts the real damage, and the pause menu has a total row with the same number, including moves you no longer have.",
+      "korean": "전투 통계(F3)의 총 피해가 초과 피해와 아르세우스의 실제 체력 감소량을 넘는 피해까지 계산해 일시 정지 메뉴와 달랐습니다. 이제 실제 피해만 계산하고 일시 정지 메뉴에도 없어진 기술을 포함해 동일한 합계를 표시합니다."
+    },
+    {
+      "spanish": "En grupo, con lag, el reloj de la partida podía ir hacia atrás y el de la Sentencia de Arceus era distinto para cada uno. Ahora el reloj nunca retrocede y el contador de la Sentencia es el mismo para todos.",
+      "english": "In co-op, with lag, the run clock could go backwards and Arceus's Judgment timer was different for each player. The clock now never goes back and the Judgment timer is the same for everyone.",
+      "korean": "협동 지연으로 전투 시간이 거꾸로 가고 플레이어마다 아르세우스의 심판 시간이 달랐습니다. 이제 시간이 되돌아가지 않고 심판 시간도 모두 같습니다."
+    },
+    {
+      "spanish": "Electormenta, buzón y cartas de nivel",
+      "english": "Wildbolt Storm, mailbox and level-up cards",
+      "korean": "번개폭풍, 우편함과 레벨 업 카드"
+    },
+    {
+      "spanish": "Maquinación y Danza Espada suben menos el ataque: con todas las cargas, ×1,70 desde el nivel 3 (antes ×2,09), ×1,42 en el nivel 1 (antes ×1,65) y ×2,14 en el máximo (antes ×2,78).",
+      "english": "Nasty Plot and Swords Dance boost attack less: with full stacks, ×1.70 from level 3 (was ×2.09), ×1.42 at level 1 (was ×1.65) and ×2.14 at max level (was ×2.78).",
+      "korean": "나쁜음모와 칼춤의 최대 누적 공격 배율을 낮췄습니다. 3레벨부터 2.09배에서 1.70배로, 1레벨은 1.65배에서 1.42배로, 최대 레벨은 2.78배에서 2.14배로 변경했습니다."
+    },
+    {
+      "spanish": "Danza Dragón baja en la misma proporción: con todas las cargas, ×1,59 desde el nivel 3 (antes ×1,92), ×1,35 en el nivel 1 (antes ×1,55) y ×1,97 en el máximo (antes ×2,51). Sigue cargándose más rápido que Danza Espada.",
+      "english": "Dragon Dance is lowered by the same proportion: with full stacks, ×1.59 from level 3 (was ×1.92), ×1.35 at level 1 (was ×1.55) and ×1.97 at max level (was ×2.51). It still charges up faster than Swords Dance.",
+      "korean": "용의춤도 같은 비율로 낮췄습니다. 최대 누적 시 3레벨부터 1.92배에서 1.59배로, 1레벨은 1.55배에서 1.35배로, 최대 레벨은 2.51배에서 1.97배로 변경했습니다. 여전히 칼춤보다 충전이 빠릅니다."
+    },
+    {
+      "spanish": "La Sentencia de Arceus ahora la lleva el servidor, también en solitario: Arceus va igual para todos, con lag o con pocos FPS, y lo que aguantas lo mide su reloj. Si se corta la conexión, el juego espera hasta que vuelva («Conectando con Arceus…»). Si el servidor no responde, la Sentencia sigue en tu juego, pero ese tiempo no cuenta para el ranking.",
+      "english": "Arceus's Judgment is now run by the server, solo too: Arceus behaves the same for everyone, with lag or low FPS, and how long you last is measured by its clock. If your connection drops, the game waits until it's back (\"Connecting to Arceus…\"). If the server doesn't respond, the Judgment carries on in your game, but that time doesn't count for the ranking.",
+      "korean": "솔로도 서버에서 아르세우스의 심판을 진행합니다. 지연이나 낮은 FPS와 관계없이 동일하게 행동하고 서버 시계로 생존 시간을 잽니다. 연결이 끊기면 복구될 때까지 ‘아르세우스에 연결 중…’ 상태로 기다립니다. 서버가 응답하지 않으면 게임에서 심판을 이어가지만 해당 시간은 순위에 포함되지 않습니다."
+    },
+    {
+      "spanish": "Electormenta (Thundurus) estaba rotísima: cada rayo hacía unas 20 veces lo de Trueno (y unas 40 evolucionada). Ahora cada rayo pega como uno de Trueno, con un radio algo mayor, y evolucionada ya no gana rayos: como mucho 9.",
+      "english": "Wildbolt Storm (Thundurus) was badly broken: each bolt dealt about 20 times as much as Thunder (and about 40 times evolved). Each bolt now hits like a Thunder bolt, with a slightly bigger radius, and the evolved move no longer gains bolts: 9 at most.",
+      "korean": "볼트로스의 번개폭풍 한 발이 번개의 약 20배, 진화 시 약 40배의 피해를 주던 오류를 고쳤습니다. 이제 한 발의 위력은 번개와 같고 반경은 조금 더 넓습니다. 진화해도 최대 9발입니다."
+    },
+    {
+      "spanish": "Al subir de nivel, las cartas no se pueden elegir durante 1 segundo (antes, 0,6): en el móvil era fácil elegir una sin querer. Y un toque que empieza con las cartas aún apagadas ya no elige ninguna.",
+      "english": "When you level up, the cards can't be picked for 1 second (was 0.6): on mobile it was easy to pick one by accident. And a tap that starts while the cards are still dimmed no longer picks anything.",
+      "korean": "모바일에서 실수로 카드를 고르는 일을 줄이기 위해 레벨 업 후 선택 대기 시간을 0.6초에서 1초로 늘렸습니다. 카드가 어두울 때 누르기 시작해도 선택되지 않습니다."
+    },
+    {
+      "spanish": "Con el juego a menos de 30 FPS todo iba a cámara lenta. En grupo, si al anfitrión le iba mal, Arceus, los enemigos y el reloj de la partida iban lentísimos para todos. Ahora el juego va a su velocidad aunque vaya a pocos FPS (hasta 10).",
+      "english": "With the game below 30 FPS, everything ran in slow motion. In co-op, if the host's game was struggling, Arceus, the enemies and the run clock were extremely slow for everyone. The game now runs at its normal speed even at low FPS (down to 10).",
+      "korean": "30 FPS 미만에서 게임이 느려지고 협동 중 방장 기기가 느리면 모두의 아르세우스, 적과 전투 시계가 매우 느려졌습니다. 이제 10 FPS까지 정상 속도로 진행합니다."
+    },
+    {
+      "spanish": "Buzón: los mensajes del equipo (los que no traen regalo) no siempre encendían el puntito rojo. Ahora el buzón mira si tienes algo nuevo al entrar en el juego y al acabar cada partida.",
+      "english": "Mailbox: messages from the team (the ones without a gift) didn't always turn on the red dot. The mailbox now checks for anything new when you enter the game and after every run.",
+      "korean": "우편함에서 선물 없는 운영팀 메시지에 빨간 점이 안 뜨기도 했습니다. 이제 게임 입장과 매 전투 종료 후 새 우편을 확인합니다."
+    },
+    {
+      "spanish": "Buzón: con el juego en inglés, el texto de los mensajes del equipo salía con palabras sueltas traducidas. Ahora sale tal cual lo escribieron.",
+      "english": "Mailbox: with the game in English, the team's messages showed up with random words translated. They now show exactly as written.",
+      "korean": "영어 설정에서 운영팀 메시지의 일부 단어가 임의로 번역되던 문제를 고쳐 작성한 그대로 표시됩니다."
+    },
+    {
+      "spanish": "Arreglo del aviso de Twitch",
+      "english": "Twitch notice fix",
+      "korean": "트위치 알림 수정"
+    },
+    {
+      "spanish": "El aviso grande del directo de Twitch: si tardabas un par de segundos en pulsar «Entrar en Twitch», el botón abría un enlace roto de YouTube. Ahora lleva siempre a Twitch.",
+      "english": "The big Twitch stream notice: if you took a couple of seconds to press \"Go to Twitch\", the button opened a broken YouTube link. It now always takes you to Twitch.",
+      "korean": "대형 트위치 방송 알림에서 몇 초 뒤 트위치 이동 버튼을 누르면 잘못된 유튜브 주소가 열리던 문제를 고쳤습니다. 이제 항상 트위치로 이동합니다."
+    },
+    {
+      "spanish": "Modo streamer para Twitch",
+      "english": "Streamer mode for Twitch",
+      "korean": "트위치 스트리머 모드"
+    },
+    {
+      "spanish": "Modo streamer: si haces directos en Twitch, tus espectadores usan bits desde la extensión de PokéSurvivor para que pasen cosas en tu partida: hordas, un campeón con su nombre, jefes, curas, controles al revés, poderes legendarios… Ábrelo con «Juega con tu comunidad» en el menú o en Ajustes → Streamer.",
+      "english": "Streamer mode: if you stream on Twitch, your viewers use Bits from the PokéSurvivor extension to make things happen in your run: hordes, a champion with their name, bosses, heals, reversed controls, legendary powers… Open it with \"Play with your community\" in the menu or in Settings → Streamer.",
+      "korean": "트위치 방송 중 시청자가 PokéSurvivor 확장 프로그램에서 비트로 적 무리, 시청자 이름의 챔피언, 보스, 회복, 조작 반전, 전설의 힘 등을 발동합니다. 메뉴의 ‘커뮤니티와 함께 플레이’ 또는 설정 → 스트리머에서 여세요."
+    },
+    {
+      "spanish": "Votaciones gratis cada 3 minutos: cada espectador con la sesión iniciada en Twitch tiene un voto, y gana la opción más votada.",
+      "english": "Free votes every 3 minutes: every viewer logged in to Twitch gets one vote, and the most voted option wins.",
+      "korean": "3분마다 무료 투표를 진행합니다. 트위치에 로그인한 시청자마다 한 표를 행사하며 최다 득표 항목이 선택됩니다."
+    },
+    {
+      "spanish": "Ranking de streamers del 15 al 15 de cada mes, en solitario y en grupo, por daño a Arceus y por tiempo ante Arceus. Los 3 primeros de cada tabla en solitario y el primer equipo de cada tabla en grupo ganan una skin hecha para su comunidad. Al lado de cada partida, los 5 espectadores que más bits donaron en ella.",
+      "english": "Streamer leaderboard from the 15th to the 15th of each month, solo and in groups, by damage to Arceus and by time against Arceus. The top 3 of each solo table and the first team of each group table win a skin made for their community. Next to each run, the 5 viewers who donated the most Bits in it.",
+      "korean": "매월 15일부터 다음 달 15일까지 솔로와 그룹별로 아르세우스 피해량과 전투 시간 순위를 집계합니다. 각 솔로 순위 상위 3명과 그룹 순위 1위 팀은 커뮤니티 전용 스킨을 받습니다. 기록 옆에는 해당 판에서 비트를 가장 많이 후원한 시청자 5명이 표시됩니다."
+    },
+    {
+      "spanish": "Partidas en grupo con otros streamers que tengan el modo conectado.",
+      "english": "Group runs with other streamers who have the mode connected.",
+      "korean": "모드를 연결한 다른 스트리머와 그룹 전투를 할 수 있습니다."
+    },
+    {
+      "spanish": "Se conecta una sola vez: instala la extensión en tu canal, copia el código del juego y pégalo en su configuración. Para los bits, el canal tiene que ser afiliado o partner. El modo no da ni quita nada a tu cuenta. Guía completa en Ajustes → Guías.",
+      "english": "You connect it only once: install the extension on your channel, copy the code from the game and paste it in its settings. For Bits, the channel must be Affiliate or Partner. The mode doesn't give or take anything from your account. Full guide in Settings → Guides.",
+      "korean": "연결은 한 번이면 됩니다. 채널에 확장 프로그램을 설치하고 게임 코드를 복사해 확장 프로그램 설정에 붙여 넣으세요. 비트는 제휴 또는 파트너 채널에서 사용합니다. 계정에 보상이 추가되거나 차감되지 않습니다. 전체 안내는 설정 → 가이드에 있습니다."
+    },
+    {
+      "spanish": "Colección de skins en el Vestidor: todas las skins del juego, las tuyas y las que te faltan (en sombra, con un «?»), y dónde se consigue cada una: la rotación semanal de skins, la tienda navideña, las cajas, los premios… Toca una tuya para ponérsela.",
+      "english": "Skin collection in the Wardrobe: every skin in the game, the ones you have and the ones you're missing (in shadow, with a “?”), and where to get each one: the weekly skin rotation, the Christmas shop, the boxes, the prizes… Tap one of yours to put it on.",
+      "korean": "드레스룸의 스킨 도감에서 모든 스킨과 보유 여부, 주간 교체·크리스마스 상점·상자·상품 등의 획득처를 확인합니다. 없는 스킨은 그림자와 물음표로 표시합니다. 보유한 스킨을 누르면 장착합니다."
+    },
+    {
+      "spanish": "La skin de Psyduck de los 20.000 suscriptores ya no hay que reclamarla: si aún no la tenías, se te da sola al entrar al menú.",
+      "english": "The Psyduck skin for 20,000 subscribers no longer has to be claimed: if you didn't have it yet, you get it automatically when you enter the menu.",
+      "korean": "구독자 2만 명 기념 고라파덕 스킨을 따로 수령할 필요가 없습니다. 아직 없다면 메뉴에 들어갈 때 자동으로 받습니다."
+    },
+    {
+      "spanish": "Menos ventanas al entrar: el calendario de adviento ya no se abre solo (está en su botón del menú), y tampoco salen el aviso de los códigos de regalo ni la cuenta atrás de Navidad en grande.",
+      "english": "Fewer pop-ups when you come in: the Advent calendar no longer opens by itself (it's on its menu button), and the gift-codes notice and the big Christmas countdown no longer show up either.",
+      "korean": "입장 시 팝업을 줄였습니다. 강림절 달력은 메뉴 버튼으로 열 수 있으며 선물 코드 알림과 대형 크리스마스 카운트다운도 더 이상 자동으로 나타나지 않습니다."
+    },
+    {
+      "spanish": "Los avisos de vídeo nuevo del canal ahora salen cada vez que entras al juego mientras duran, no sólo la primera vez.",
+      "english": "New-video notices from the channel now show every time you enter the game while they last, not just the first time.",
+      "korean": "채널의 새 영상 알림이 게시 기간 동안 게임에 들어올 때마다 표시됩니다."
+    },
+    {
+      "spanish": "La Sentencia de Arceus con el servidor: si la conexión se quedaba colgada unos segundos (un corte de la wifi, un cambio de red), el juego dejaba de usar el servidor y el resto de la pelea no contaba para el ranking, aunque aguantaras minutos. Ahora vuelve a conectar sola y espera hasta 30 s con el juego parado. Si aun así no puede, te avisa de que lo que queda no cuenta.",
+      "english": "Arceus's Judgment with the server: if the connection hung for a few seconds (a Wi-Fi drop, a network change), the game stopped using the server and the rest of the fight didn't count for the leaderboard, even if you lasted minutes. It now reconnects by itself and waits up to 30 s with the game paused. If it still can't, it tells you the rest won't count.",
+      "korean": "아르세우스의 심판 중 무선 인터넷 끊김이나 네트워크 전환으로 몇 초간 연결이 멈추면 이후 몇 분을 버텨도 순위에 반영되지 않았습니다. 이제 자동으로 재연결하며 최대 30초간 일시 정지하고 기다립니다. 여전히 연결되지 않으면 남은 시간이 반영되지 않는다고 알립니다."
+    },
+    {
+      "spanish": "Arreglos de los fallos que nos habéis mandado",
+      "english": "Fixes for the bugs you sent us",
+      "korean": "제보해 주신 오류 수정"
+    },
+    {
+      "spanish": "Roles: los artistas del juego y los creadores de contenido (Tier 1, 2 y 3) llevan su rol al lado del título en su perfil, en los rankings y en el foro.",
+      "english": "Roles: the game's artists and content creators (Tier 1, 2 and 3) now show their role next to their title on their profile, in the leaderboards and on the forum.",
+      "korean": "게임 아티스트와 콘텐츠 크리에이터(1·2·3등급)의 역할이 프로필, 순위표와 포럼에서 칭호 옆에 표시됩니다."
+    },
+    {
+      "spanish": "Las grietas te llevan antes a las arenas de los tipos que aún no has ganado: así es más fácil completar el logro «Viajero de grietas».",
+      "english": "Rifts now lean towards the arenas of the types you haven't beaten yet, so the \"Rift traveler\" achievement is easier to complete.",
+      "korean": "균열에서 아직 이기지 못한 타입의 경기장이 더 자주 등장해 ‘균열 여행자’ 업적을 달성하기 쉬워집니다."
+    },
+    {
+      "spanish": "Lo que sube a la vez el Ataque y el Ataque Especial (como Carga) sale en la partida como «ATK+AT.E», no sólo como ATK.",
+      "english": "Whatever raises Attack and Special Attack at once (like Charge) now shows in the run as \"ATK+SP.ATK\", not just ATK.",
+      "korean": "충전처럼 공격과 특수공격을 함께 올리는 효과는 전투 중 ‘공격+특수공격’으로 표시됩니다."
+    },
+    {
+      "spanish": "El golpe crítico tiene un tope del 60 %: al llegar, las estadísticas de la pausa lo dicen y la carta Ojo Crítico deja de salir.",
+      "english": "Critical hit chance is capped at 60%: when you reach it, the pause stats say so and the Critical Eye card stops showing up.",
+      "korean": "급소 확률 상한은 60%입니다. 도달하면 일시 정지 통계에 표시되고 급소의 눈 카드가 나오지 않습니다."
+    },
+    {
+      "spanish": "Sentencia de Arceus y ranking: en móviles lentos o con mala conexión, la pelea podía dejar de contar a mitad (partidas de 40 minutos apuntadas con mucho menos, o sin apuntar). Ahora se espera más al servidor, se aguantan los bajones de FPS y, si la conexión de siempre no llega, se prueba la otra al momento.",
+      "english": "Arceus's Judgment and the leaderboard: on slow phones or with a bad connection, the fight could stop counting halfway (40-minute runs recorded with much less time, or not at all). The game now waits longer for the server, tolerates FPS drops and, if the usual connection doesn't get through, tries the other one right away.",
+      "korean": "느린 휴대폰이나 불안정한 연결에서 아르세우스의 심판 집계가 중간에 끊겨 40분 기록이 짧아지거나 누락되기도 했습니다. 이제 서버를 더 오래 기다리고 프레임 저하를 허용하며 평소 연결이 실패하면 즉시 다른 연결을 시도합니다."
+    },
+    {
+      "spanish": "En algunos países (como Colombia) no se podían crear salas de grupo ni entrar en ellas («No se pudo crear la sala», «No se pudo entrar en la sala»): ahora, si no se llega al servidor de salas, se prueba al momento la otra dirección (y si aun así falla, el aviso dice por qué).",
+      "english": "In some countries (like Colombia) group rooms couldn't be created or joined (\"Couldn't create the room\", \"Couldn't join the room\"): now, if the room server can't be reached, the other address is tried right away (and if it still fails, the message says why).",
+      "korean": "콜롬비아 등 일부 국가에서 그룹 방 생성이나 참가에 실패하던 문제를 고쳤습니다. 방 서버에 연결되지 않으면 즉시 다른 주소를 시도하고 그래도 실패하면 이유를 표시합니다."
+    },
+    {
+      "spanish": "Las habilidades que regeneran vida (Regeneración, Cura Natural, Alma Cura) y los Restos curaban siempre lo mismo: ahora curan según tu vida máxima de ese momento, también la que ganas en la partida.",
+      "english": "Abilities that regenerate HP (Regenerator, Natural Cure, Healer) and Leftovers always healed the same amount: they now heal based on your current max HP, including what you gain during the run.",
+      "korean": "항상 일정량을 회복하던 재생력, 자연회복, 치유의마음과 먹다남은음식이 이제 전투 중 증가분을 포함한 현재 최대 HP에 따라 회복합니다."
+    },
+    {
+      "spanish": "El cofre grande a veces no daba el nivel si a la vez cogías un Caramelo Exp.: ahora da los dos.",
+      "english": "The big chest sometimes didn't give its level if you picked up an Exp. Candy at the same time: it now gives both.",
+      "korean": "큰 상자와 경험사탕을 동시에 얻으면 가끔 상자의 레벨 상승이 누락되던 문제를 고쳐 둘 다 적용됩니다."
+    },
+    {
+      "spanish": "La celebración del Prestigio se salía de la pantalla en el móvil tumbado y no se veía el botón «¡Genial!».",
+      "english": "The Prestige celebration went off-screen on a phone in landscape and the \"Awesome!\" button couldn't be seen.",
+      "korean": "휴대폰 가로 화면에서 프레스티지 축하 창이 화면 밖으로 나가 확인 버튼이 보이지 않던 문제를 고쳤습니다."
+    },
+    {
+      "spanish": "Chien-Pao (normal y shiny) flotaba por encima de su sombra al andar en algunas direcciones.",
+      "english": "Chien-Pao (normal and shiny) floated above its shadow when walking in some directions.",
+      "korean": "파오젠과 색이 다른 파오젠이 특정 방향으로 걸을 때 그림자 위로 떠오르던 문제를 고쳤습니다."
+    },
+    {
+      "spanish": "En solitario, en la Sentencia de Arceus, a veces no se te quitaba el ataque que Arceus te rompía y seguía disparando.",
+      "english": "Solo, in Arceus's Judgment, the attack Arceus broke was sometimes not removed and kept firing.",
+      "korean": "솔로 심판에서 아르세우스가 파괴한 기술이 가끔 사라지지 않고 계속 발사되던 문제를 고쳤습니다."
+    },
+    {
+      "spanish": "Cambiar el apodo: si no se puede, ahora dice el motivo además de «No se pudo cambiar el apodo».",
+      "english": "Changing your nickname: if it can't be done, it now gives the reason along with \"Couldn't change the nickname\".",
+      "korean": "닉네임 변경에 실패하면 오류 문구와 함께 이유도 표시합니다."
+    },
+    {
+      "spanish": "En algunos móviles, desde el 14-12, los FPS se hundían poco a poco hasta quedarse casi parados: ya no pasa.",
+      "english": "On some phones, since 12-14, FPS sank little by little until the game almost froze: this no longer happens.",
+      "korean": "12월 14일부터 일부 휴대폰에서 FPS가 서서히 낮아져 거의 멈추던 문제를 고쳤습니다."
+    },
+    {
+      "spanish": "Persecución de Snorlax: los escudos de Carbink y las curas de los demás enemigos ya no le llegan a Snorlax (en la cueva parecía que el daño dejaba de contar).",
+      "english": "Snorlax chase: Carbink's shields and other enemies' heals no longer reach Snorlax (in the cave it looked like damage stopped counting).",
+      "korean": "잠만보 추격전에서 멜리시의 보호막과 다른 적의 회복이 잠만보에게 적용되지 않습니다. 동굴에서 피해가 멈춘 것처럼 보이던 원인이었습니다."
+    },
+    {
+      "spanish": "Persecución de Snorlax: si se cortaba (se cerraba la sesión, se recargaba la página o se iba la conexión), se perdían los garrotes ganados. Ahora se cobran al volver al menú.",
+      "english": "Snorlax chase: if it got cut off (logged out, page reloaded or connection lost), the candy canes you'd earned were lost. They're now paid when you get back to the menu.",
+      "korean": "로그아웃, 새로고침이나 연결 끊김으로 잠만보 추격전이 중단돼도 획득한 지팡이 사탕을 메뉴 복귀 시 지급합니다."
+    },
+    {
+      "spanish": "El nombre de algunos jefes salía descentrado en su barra de vida.",
+      "english": "Some bosses' names were off-center on their health bar.",
+      "korean": "일부 보스 이름이 체력 표시줄 중앙에서 벗어나던 문제를 고쳤습니다."
+    },
+    {
+      "spanish": "Delibird: su cartel contaba todos los regalos del suelo (3/6) aunque sólo pide 3. Y los eventos que duran ya no salen justo antes de Eternatus, cuando se perdían sin premio.",
+      "english": "Delibird: its banner counted every gift on the ground (3/6) even though it only asks for 3. And longer events no longer start right before Eternatus, when they were lost with no reward.",
+      "korean": "딜리버드가 요구하는 선물은 3개인데 바닥의 모든 선물을 기준으로 3/6으로 표시하던 문제를 고쳤습니다. 긴 이벤트가 무한다이노 직전에 시작해 보상 없이 사라지지 않도록 했습니다."
+    },
+    {
+      "spanish": "En grupo, si a alguien se le perdía el aviso de Eternatus por un corte de conexión, se quedaba fuera de la pelea: ahora se le lleva igual.",
+      "english": "In a group, if someone missed the Eternatus signal because of a connection drop, they were left out of the fight: they're now taken there too.",
+      "korean": "그룹에서 연결이 끊겨 무한다이노 신호를 놓친 참가자도 전투로 이동합니다."
+    },
+    {
+      "spanish": "En grupo, estando caído, la carta Vigor, el Mochi Vida o evolucionar te daban vida y salía «Has caído…» con la barra llena.",
+      "english": "In a group, while downed, the Vigor card, the Health Mochi or evolving gave you HP and \"You fell…\" showed with a full bar.",
+      "korean": "그룹에서 쓰러진 상태로 활력 카드, 체력떡 또는 진화로 HP를 얻어 체력이 가득 찼는데도 쓰러짐이 표시되던 문제를 고쳤습니다."
+    },
+    {
+      "spanish": "En grupo, si caía el anfitrión ante Arceus y quedaba vivo un compañero que no estaba con el servidor, Arceus se quedaba quieto y se le podía pegar sin peligro (ese daño subía al ranking). Ahora la pelea sigue contra él, y lo que se hace sin el servidor ya no cuenta para el ranking.",
+      "english": "In a group, if the host fell to Arceus and a teammate who wasn't on the server was still alive, Arceus stood still and could be hit safely (that damage went to the leaderboard). The fight now goes on against them, and what's done without the server no longer counts for the leaderboard.",
+      "korean": "그룹에서 방장이 아르세우스에게 쓰러지고 서버에 연결되지 않은 동료가 살아 있으면 아르세우스가 멈춰 안전하게 공격하고 순위에 반영되던 문제를 고쳤습니다. 이제 전투가 계속되며 서버 연결 없이 준 피해는 순위에 반영되지 않습니다."
+    },
+    {
+      "spanish": "Snorlax Papá Noel: si el móvil reiniciaba la parte gráfica a mitad de un escenario, el suelo y lo que había por el mapa desaparecían hasta el siguiente escenario. Ahora se vuelven a dibujar al momento (también los escombros del Dinamax y el globo del Team Rocket).",
+      "english": "Santa Snorlax: if your phone reset its graphics in the middle of a stage, the floor and everything on the map disappeared until the next stage. They're now redrawn right away (also the Dynamax rubble and Team Rocket's balloon).",
+      "korean": "산타 잠만보 스테이지 도중 휴대폰 그래픽이 초기화되면 다음 단계까지 바닥과 맵이 사라지던 문제를 고쳤습니다. 다이맥스 잔해와 로켓단 열기구도 즉시 다시 그립니다."
+    },
+    {
+      "spanish": "Snorlax Papá Noel: en los móviles con muesca, el letrero de arriba de la persecución ya no se mete debajo de la muesca ni del marcador.",
+      "english": "Santa Snorlax: on phones with a notch, the chase banner at the top no longer slips under the notch or the scoreboard.",
+      "korean": "화면 상단에 노치가 있는 휴대폰에서도 산타 잠만보 추격전 안내가 노치나 점수판 아래에 가려지지 않습니다."
+    },
+    {
+      "spanish": "Arceus sin lag en solitario",
+      "english": "Lag-free Arceus in solo",
+      "korean": "지연 없는 솔로 아르세우스 전투"
+    },
+    {
+      "spanish": "La Sentencia de Arceus en solitario vuelve a ir en tu juego: sin tirones ni «Conectando con Arceus…» por la conexión. El servidor sólo comprueba el tiempo, así que ni el mal wifi ni los pocos FPS dan ventaja: si va a cámara lenta, no cuenta para el ranking. En grupo la sigue llevando el servidor, para que la conexión de uno no frene a Arceus a los demás.",
+      "english": "Arceus's Judgment in solo runs on your device again: no more stutters or \"Connecting to Arceus…\" because of your connection. The server only checks the time, so neither bad Wi-Fi nor low FPS gives an advantage: if it runs in slow motion, it doesn't count for the leaderboard. In groups the server still runs it, so one player's connection doesn't slow Arceus down for everyone else.",
+      "korean": "솔로 아르세우스의 심판은 다시 기기에서 실행해 연결에 따른 끊김과 연결 대기가 사라집니다. 서버는 시간만 확인합니다. 불안정한 무선 인터넷이나 낮은 FPS로 이득을 볼 수 없으며 느리게 진행되면 순위에 포함되지 않습니다. 그룹에서는 한 사람의 연결 때문에 모두 느려지지 않도록 서버가 계속 처리합니다."
+    },
+    {
+      "spanish": "Condiciones de uso: hay página nueva con las normas del juego, de las cuentas y del programa de creadores, enlazada abajo junto a la política de privacidad.",
+      "english": "Terms of Service: there is a new page with the rules of the game, accounts and the creator program, linked at the bottom next to the privacy policy.",
+      "korean": "게임, 계정과 크리에이터 프로그램 규칙을 담은 이용 약관 페이지를 만들고 하단 개인정보 처리방침 옆에 연결했습니다."
+    },
+    {
+      "spanish": "Programa de creadores",
+      "english": "Creator program",
+      "korean": "크리에이터 프로그램"
+    },
+    {
+      "spanish": "Comunidades de creadores: nuevo botón «Comunidades» en el menú. Únete a la comunidad de tus creadores favoritos con su código (hasta 3) o búscalos por su nombre.",
+      "english": "Creator communities: new \"Communities\" button in the menu. Join your favourite creators' communities with their code (up to 3) or search for them by name.",
+      "korean": "메뉴에 커뮤니티 버튼이 생겼습니다. 좋아하는 크리에이터의 코드로 최대 3곳에 가입하거나 이름으로 검색하세요."
+    },
+    {
+      "spanish": "Códigos de la semana: cada semana, los creadores sacan un código de regalo para su comunidad, y lo canjeas desde la misma ventana con un toque.",
+      "english": "Codes of the week: every week, creators release a gift code for their community, and you can redeem it from the same window with one tap.",
+      "korean": "매주 크리에이터가 커뮤니티 선물 코드를 공개합니다. 같은 창에서 한 번 눌러 사용할 수 있습니다."
+    },
+    {
+      "spanish": "Torneos de creadores: al apuntarte entras en su sala de espera, donde eliges tu Pokémon mientras esperas a que el creador lo empiece. Entonces entráis todos a la vez en una partida (Normal, en solitario): si estabas jugando otra, se acaba y se guarda. Hay dos retos: aguantar más tiempo o hacer más daño.",
+      "english": "Creator tournaments: when you sign up you go to its waiting room, where you pick your Pokémon while you wait for the creator to start it. Then everyone goes into a run at the same time (Normal, solo): if you were playing another run, it ends and is saved. There are two challenges: survive the longest or deal the most damage.",
+      "korean": "크리에이터 대회에 신청하면 대기실에서 포켓몬을 고르고 시작을 기다립니다. 모두 동시에 일반 솔로 전투에 입장하며 진행 중이던 전투는 종료 후 저장됩니다. 가장 오래 생존하기와 가장 큰 피해 주기 두 가지 도전이 있습니다."
+    },
+    {
+      "spanish": "Torneos de creadores: en la sala de espera ves las caras y los marcos de los que se van apuntando (toca uno para ver su perfil), y todos jugáis en el mismo mapa: durante la partida ves a los demás del torneo como sombras con su apodo (sólo se ven, no cuentan para nada).",
+      "english": "Creator tournaments: in the waiting room you see the faces and frames of everyone signing up (tap one to see their profile), and you all play on the same map: during the run you see the others in the tournament as ghosts with their nickname (they're only for show, they don't count for anything).",
+      "korean": "크리에이터 대기실에 참가자의 얼굴과 테두리가 보이며 누르면 프로필이 열립니다. 모두 같은 맵에서 플레이하며 다른 참가자는 닉네임이 붙은 유령으로 보입니다. 표시용으로 게임에는 영향을 주지 않습니다."
+    },
+    {
+      "spanish": "En la ventana «Comunidades»: los torneos abiertos para apuntarte, quién está en directo ahora, el creador de la semana y los destacados. El botón del menú avisa cuando hay un torneo abierto o creadores en directo.",
+      "english": "In the \"Communities\" window: the open tournaments you can sign up for, who is streaming right now, the creator of the week and the featured creators. The menu button tells you when there's an open tournament or creators live.",
+      "korean": "커뮤니티 창에서 신청 가능한 대회, 생방송, 이번 주 크리에이터와 추천 크리에이터를 확인합니다. 접수 중인 대회나 생방송이 있으면 메뉴 버튼에 표시됩니다."
+    },
+    {
+      "spanish": "Para los creadores: en «Comunidades», lo primero es «Entra a tu página de creador»: un toque y estás en tu panel de pokesurvivor.com/creators, con la misma cuenta. Si ya lo has pedido, ahí ves cómo va tu solicitud.",
+      "english": "For creators: in \"Communities\", the first thing is \"Go to your creator page\": one tap and you're in your panel at pokesurvivor.com/creators, with the same account. If you've already applied, that's where you see how your application is going.",
+      "korean": "크리에이터는 커뮤니티 맨 위의 ‘크리에이터 페이지로 이동’을 눌러 같은 계정으로 pokesurvivor.com/creators 관리 화면을 열 수 있습니다. 이미 신청했다면 여기서 진행 상황을 확인하세요."
+    },
+    {
+      "spanish": "Premios por estar en comunidades: monedas cada semana que juegues 1 hora (por cada comunidad) y por jugar sus torneos, rachas con caja rara, el marco rojo con el código de tu creador y su foto, una caja si la comunidad llega a su meta y, a veces, un −20 % en tu próxima skin. Todo llega al buzón el lunes.",
+      "english": "Rewards for being in communities: coins every week you play 1 hour (for each community) and for playing their tournaments, streaks with a rare box, the red frame with your creator's code and their picture, a box if the community reaches its goal and, sometimes, −20% on your next skin. Everything arrives in your mailbox on Monday.",
+      "korean": "매주 1시간 플레이하면 커뮤니티마다 코인을 받고 대회 참가로도 코인을 받습니다. 연속 기록에 따른 희귀 상자, 크리에이터 코드가 있는 빨간 테두리와 사진, 공동 목표 달성 상자, 가끔 다음 스킨 20% 할인도 있습니다. 모두 월요일에 우편함으로 도착합니다."
+    },
+    {
+      "spanish": "Torneos de creadores: no puedes apuntarte a otro torneo hasta que acabe en el que estás. Y si ya sólo quedas tú en la partida, se acaba sola: has aguantado más que nadie.",
+      "english": "Creator tournaments: you can't sign up for another tournament until the one you're in ends. And if you're the only one still playing, your run ends on its own: you lasted longer than anyone.",
+      "korean": "참가 중인 크리에이터 대회가 끝나야 다른 대회에 신청할 수 있습니다. 혼자 남으면 가장 오래 버틴 것이므로 전투가 자동 종료됩니다."
+    },
+    {
+      "spanish": "Torneos de creadores: en su partida, abajo a la derecha, cuántos siguen vivos.",
+      "english": "Creator tournaments: in their run, the bottom right shows how many are still alive.",
+      "korean": "크리에이터 대회 전투 중 오른쪽 아래에 생존자 수가 표시됩니다."
+    },
+    {
+      "spanish": "Torneos de creadores: si el Team Rocket se te lleva a su casino en la partida del torneo, a los 3 minutos te suelta solo (lo que hayas ganado se queda).",
+      "english": "Creator tournaments: if Team Rocket takes you to its casino during your tournament run, it lets you go on its own after 3 minutes (you keep what you won).",
+      "korean": "대회 중 로켓단 카지노에 끌려가면 3분 뒤 자동으로 풀려나며 당첨금은 유지됩니다."
+    },
+    {
+      "spanish": "Torneos de creadores: en su partida, las cartas de nivel se eligen solas al azar si en 5 segundos no has elegido, para que nadie pare el torneo.",
+      "english": "Creator tournaments: in their run, level-up cards are picked at random if you haven't chosen within 5 seconds, so nobody holds up the tournament.",
+      "korean": "대회가 지연되지 않도록 레벨 업 카드를 5초 안에 고르지 않으면 무작위로 선택합니다."
+    },
+    {
+      "spanish": "Comunidades: para apuntarte al torneo de un creador, antes tienes que ser de su comunidad («Unirme a su comunidad»). Y puedes entrar en comunidades hasta 10 veces por semana (salir no gasta; el lunes vuelven).",
+      "english": "Communities: to sign up for a creator's tournament, you first have to be in their community (\"Join their community\"). And you can join communities up to 10 times a week (leaving is free; they reset on Monday).",
+      "korean": "크리에이터 대회에 신청하려면 먼저 해당 커뮤니티에 가입해야 합니다. 주당 최대 10회 가입할 수 있으며 탈퇴는 무료이고 월요일에 초기화됩니다."
+    },
+    {
+      "spanish": "Torneos de creadores: el creador también puede jugar su propio torneo. Y si lo cancela, aunque ya haya empezado, los que están jugando su partida del torneo salen de ella (se guarda y se cobra como siempre).",
+      "english": "Creator tournaments: creators can also play their own tournament. And if they cancel it, even after it has started, anyone playing their tournament run is taken out of it (it is saved and paid out as usual).",
+      "korean": "크리에이터도 자신의 대회에 참가할 수 있습니다. 시작 후라도 대회를 취소하면 참가자의 대회 전투가 종료되며 평소처럼 저장되고 보상이 지급됩니다."
+    },
+    {
+      "spanish": "El calendario de adviento ahora es el regalo de la barra de arriba, al lado de Novedades: se mueve y lleva un punto rojo cuando tienes una caja por abrir. Así el menú deja sitio a «Comunidades».",
+      "english": "The advent calendar is now the gift in the top bar, next to What's new: it wiggles and shows a red dot when you have a box to open. This makes room for \"Communities\" in the menu.",
+      "korean": "강림절 달력을 상단 소식 옆 선물 아이콘으로 옮겼습니다. 열 상자가 있으면 흔들리고 빨간 점이 표시됩니다. 메뉴의 빈자리에는 커뮤니티가 들어갑니다."
+    },
+    {
+      "spanish": "En el móvil en horizontal y en las tabletas, menú nuevo: los botones más juntos, tu compañero alto y más grande y, al lado, el último vídeo (sólo la imagen) y botones grandes para Comunidades y el Foro. En el móvil, el título se ve siempre entero: si no cabe al lado de la barra, va debajo, más pequeño.",
+      "english": "New menu on phones in landscape and on tablets: the buttons closer together, your partner tall and bigger and, next to it, the latest video (just the picture) and big buttons for Communities and the Forum. On phones, the title always shows in full: if it doesn't fit next to the top bar, it goes below it, smaller.",
+      "korean": "가로 모드 휴대폰과 태블릿의 메뉴를 바꿨습니다. 버튼 간격을 좁히고 파트너를 더 크게 세로로 표시합니다. 옆에는 최신 영상 그림과 큰 커뮤니티 및 포럼 버튼이 있습니다. 휴대폰에서 제목이 상단 표시줄 옆에 들어가지 않으면 아래에 작게 표시해 항상 전체가 보입니다."
+    },
+    {
+      "spanish": "Torneos: mirar a los demás",
+      "english": "Tournaments: watch the others",
+      "korean": "대회에서 다른 참가자 관전하기"
+    },
+    {
+      "spanish": "Torneos de creadores: los del Tier 3 pueden llevar código (🔒). Para apuntarte, escribe el que dice el creador en su directo.",
+      "english": "Creator tournaments: Tier 3 ones can have a code (🔒). To join, type the one the creator gives out on their stream.",
+      "korean": "3등급 크리에이터의 대회에는 코드(🔒)가 필요할 수 있습니다. 참가하려면 방송에서 알려 주는 코드를 입력하세요."
+    },
+    {
+      "spanish": "Roles del equipo en el perfil, los rankings y el foro: Admin, Head Mod, Moderador y Tester (sólo la etiqueta).",
+      "english": "Team roles on profiles, rankings and the forum: Admin, Head Mod, Moderator and Tester (just the tag).",
+      "korean": "프로필, 순위표와 포럼에 관리자, 수석 운영자, 운영자, 테스터 역할을 표시합니다(표시만 적용)."
+    },
+    {
+      "spanish": "Torneos de creadores: en su partida, ninguna elección se puede alargar sin fin: fusiones, Quitamovimientos, objetos, poderes, evoluciones y formas tienen 10 s (si no eliges, se elige sola; el Quitamovimientos, sin cambiar nada) y la pausa, 30 s.",
+      "english": "Creator tournaments: in their run, no choice can drag on forever: fusions, the Move Deleter, items, powers, evolutions and forms get 10 s (if you don't choose, one is picked for you; the Move Deleter changes nothing) and pausing, 30 s.",
+      "korean": "대회 중 융합, 기술 잊기, 도구, 특수 능력, 진화와 모습 선택은 10초로 제한됩니다. 시간이 지나면 자동으로 고르며 기술 잊기는 변경하지 않습니다. 일시 정지는 30초까지 가능합니다."
+    },
+    {
+      "spanish": "Torneos de creadores: os veis también en las grietas, contra Eternatus y en la Sala del Origen de Arceus (en la partida del torneo, sus arenas están en el mismo sitio para todos). Y al caer te quedas mirando a los demás que siguen jugando: eliges a quién con ◀ ▶ o en la lista (y el resumen, cuando quieras).",
+      "english": "Creator tournaments: you now also see each other in rifts, against Eternatus and in Arceus's Hall of Origin (in the tournament run, their arenas are in the same place for everyone). And when you fall, you stay watching the others still playing: pick who with ◀ ▶ or from the list (and see the summary whenever you like).",
+      "korean": "크리에이터 대회에서는 균열, 무한다이노 전투, 아르세우스의 시작의 방도 모두 같은 위치에서 서로 볼 수 있습니다. 쓰러진 뒤에도 남은 참가자를 관전할 수 있습니다. ◀ ▶ 또는 목록에서 대상을 고르고 언제든 요약을 확인하세요."
     }
   ]
 }

@@ -15,6 +15,7 @@ const context = await chromium.launchPersistentContext('', {
 });
 const page = await context.newPage();
 page.setDefaultTimeout(20_000);
+await page.addLocatorHandler(page.locator('#trailer-close'), button => button.click(), { noWaitAfter: true });
 const errors = [];
 page.on('pageerror', (error) => errors.push(error.message));
 
@@ -146,7 +147,7 @@ try {
       overlapsText: textRects.some(text => text.width && text.height && text.left < icon.right && text.right > icon.left && text.top < icon.bottom && text.bottom > icon.top),
     };
   }));
-  assert.equal(menuIcons.length, 13);
+  assert.equal(menuIcons.length, 14);
   assert.ok(menuIcons.every(icon => icon.contained && icon.xOffset < 1 && icon.yOffset < 1 && !icon.overlapsText),
     `Menu icons must fit their cards, center their images and leave text clear: ${JSON.stringify(menuIcons)}`);
   console.log('Korean menu:', menu);
@@ -177,7 +178,7 @@ try {
   await shop.locator('[data-tab="tm"]').click();
   await shop.getByRole('heading', { name: '오늘의 기술머신' }).waitFor();
   assert.match(await shop.innerText(), /특성캡슐/);
-  assert.doesNotMatch(await shop.innerText(), /[\p{Script=Latin}\p{Script=Han}]/u);
+  assert.doesNotMatch((await shop.innerText()).replace(/\bHP\b/g, ''), /[\p{Script=Latin}\p{Script=Han}]/u);
   await page.screenshot({ path: path.join(output, 'shop-korean.png'), animations: 'disabled' });
   await shop.locator('[data-back]').click();
   await frame.locator('[data-go="bag"]').click();

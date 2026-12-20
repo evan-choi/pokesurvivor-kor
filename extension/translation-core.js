@@ -49,6 +49,10 @@
   }
 
   function translateBody(text, depth = 0, moveName = false) {
+    if (moveName && text.endsWith(' +')) {
+      const base = lookup(text.slice(0, -2), true);
+      if (base) return base + ' +';
+    }
     const direct = lookup(text, moveName);
     if (direct !== undefined) return direct;
     if (depth < 3) {
@@ -87,7 +91,10 @@
   }
 
   function translateMove(text) {
-    return translate(text, true);
+    // The game's DOM observer can apply its type dictionary before our move context.
+    const result = translate(text, true);
+    if (typeof result !== 'string') return result;
+    return result.replace(/^(\s*(?:선택: |기술머신 )?)에스퍼(?=(?: \+)?(?: \(기본\))?\s*$)/u, '$1사이코키네시스');
   }
 
   function translateRewardConfirmation(text) {
