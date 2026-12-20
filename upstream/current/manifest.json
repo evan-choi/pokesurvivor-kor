@@ -1,50 +1,50 @@
 {
-  "capturedAt": "2026-11-18T09:07:55.776Z",
-  "comparedWith": "483235ea1b22016517cc7ff442728ada29a146c3dac4e95f5b55f2029fbcac14",
-  "extractorVersion": 2,
+  "capturedAt": "2026-12-20T10:30:59.976Z",
+  "comparedWith": "937ff0f38868b6344db4a3fe00a0d90162afbfb6e87dc543ae459921944bb892",
+  "extractorVersion": 3,
   "files": {
     "extracted/catalogs.json": {
-      "bytes": 1143410,
-      "sha256": "022cc91f7b77b540aff362367b1a4f21f3b67f210ac3e4314115765dc14c9825"
+      "bytes": 1215413,
+      "sha256": "c85dbb74704d095e52fd1692e009ba067b977fc476683137bf1abb0f59a9c73f"
     },
     "extracted/locale.json": {
-      "bytes": 238640,
-      "sha256": "c2a504a1a880baf0183da3e5b58d22f2be86cf5e2511d504b47882934cb0f78a"
+      "bytes": 399211,
+      "sha256": "1d26dcc93a52d002e43ecc2914a0878f7c36bf66a6766f9cfba766a6c85fa450"
     },
     "extracted/modules.json": {
-      "bytes": 141024,
-      "sha256": "c0b76bf31511847384a0b972f3762d9e100e669a3e9f0f4af2c9812fabcd5cf6"
+      "bytes": 191231,
+      "sha256": "add737d840b83b762bc807ca2fb167c7e3059e98d280e975387d0874bdcd526e"
     },
     "extracted/news.json": {
-      "bytes": 136089,
-      "sha256": "bd3c9859280353ee9d3e4dbc86195eed64d949684bfa314af26233e81d76e87a"
+      "bytes": 219311,
+      "sha256": "f2aa0d7302d11acbe16e491b797b368daec327c8f0ad736f709064e8788f8578"
     },
     "extracted/strings.json": {
-      "bytes": 688770,
-      "sha256": "ace01233740fd56983e7be5644e366f308a83756d115d4d5169021cca30ad555"
+      "bytes": 988261,
+      "sha256": "865353b6c7e42609ed4e3c02fb74390c11ea8cdd0c2ba2cf344a8b2d8717b572"
     },
     "source/app.min.js": {
-      "bytes": 4895297,
-      "sha256": "e561de8ce126c2f91a000273721eaa7f56baee36f9f7f9563b64a21e5916b651",
-      "url": "https://pokesurvivor.com/js/app.min.js?v=05f665510a"
+      "bytes": 4623761,
+      "sha256": "fc182a7918bece43b74a65bbdf9a1cc4ced04f199b3487bad352363cdea2d883",
+      "url": "https://pokesurvivor.com/js/app.min.js?v=5b0575a351"
     },
     "source/index.html": {
-      "bytes": 36975,
-      "sha256": "1a235605dd16c2e48f427e14c10a188e81e35973391d95df2ac4f70528dfbe26",
+      "bytes": 51255,
+      "sha256": "4630632679814e3ab46807ae78401860f2e14d28695305f624eda2d33456a400",
       "url": "https://pokesurvivor.com/"
     },
     "source/locales.js": {
       "bytes": 1464,
       "sha256": "d147ad357e32797ecb705a4ebead7e0df54208246f78539d281009af452b431b",
-      "url": "https://pokesurvivor.com/js/core/locales.js?v=508aeaadfc"
+      "url": "https://pokesurvivor.com/js/core/locales.js?v=1b1bc468c8"
     },
     "source/style.css": {
-      "bytes": 149736,
-      "sha256": "7ef113c2407303271eba17f423fe034959e00d13f1adc1ff69d37ba9bf1fa334",
-      "url": "https://pokesurvivor.com/css/style.css?v=2948f71330"
+      "bytes": 322722,
+      "sha256": "9342d86535d0db8a5b7bb5c1628bd12fc0cbcc4ff82ea723615b5075d85acbcb",
+      "url": "https://pokesurvivor.com/css/style.css?v=f658a3d163"
     }
   },
-  "gameVersion": "05f665510a",
+  "gameVersion": "5b0575a351",
   "schemaVersion": 1,
   "sourceUrl": "https://pokesurvivor.com/"
 }

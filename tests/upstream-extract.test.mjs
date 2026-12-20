@@ -4,9 +4,18 @@ import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { extractSnapshot } from '../scripts/upstream-extract.mjs';
+import vm from 'node:vm';
+import { captureLocale, extractSnapshot } from '../scripts/upstream-extract.mjs';
 
 const baseline = fileURLToPath(new URL('../upstream/current/source/', import.meta.url));
+
+test('the locale hook collects small English patches without merging other languages or move overrides', () => {
+  const source = `function R(a,b='en',c=''){}
+    R({Foro:'Forum'}); R({Foro:'포럼'},'ko'); R({Foro:'other'},'en','move');`;
+  const context = {};
+  vm.runInNewContext(captureLocale(source, 'captured'), context);
+  assert.deepEqual({ ...context.captured }, { Foro: 'Forum' });
+});
 
 test('the saved game extracts deterministically without starting a run', async () => {
   const first = await extractSnapshot(baseline);

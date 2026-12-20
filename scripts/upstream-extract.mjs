@@ -2,9 +2,10 @@ import { readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import vm from 'node:vm';
 
-export const EXTRACTOR_VERSION = 2;
+export const EXTRACTOR_VERSION = 3;
 const require = createRequire(import.meta.url);
 const obfuscated = /^(?:a0_)?_?0x[\da-f]+$|^_[\da-f]{7}$/;
 
@@ -12,7 +13,7 @@ async function parseSource(source) {
   let parser;
   try {
     const packageDirectory = path.dirname(require.resolve('playwright/package.json'));
-    parser = (await import(path.join(packageDirectory, 'lib/transform/babelBundle.js'))).default;
+    parser = (await import(pathToFileURL(path.join(packageDirectory, 'lib/transform/babelBundle.js')))).default;
   } catch (cause) {
     throw new Error('Installed Playwright parser is unavailable; update the snapshot extractor.', { cause });
   }
@@ -20,8 +21,8 @@ async function parseSource(source) {
 }
 
 async function decodeSource(source) {
-  const application = /a0_0x[\da-f]+\(\),\(\(\(\)=>\{/.exec(source);
-  const decoder = /const _0x[\da-f]+=(a0_0x[\da-f]+)(?=[,;])/.exec(source);
+  const application = /a0\w+\(\),\(\(\(\)=>\{/.exec(source);
+  const decoder = /const \w+=(a0\w+)(?=[,;])/.exec(source);
   if (!application || !decoder) throw new Error('Game decoder structure changed; update the snapshot extractor.');
   const context = vm.createContext({});
   vm.runInContext(source.slice(0, application.index), context, { timeout: 10000 });
@@ -30,11 +31,11 @@ async function decodeSource(source) {
   let previousSize;
   do {
     previousSize = aliases.size;
-    for (const match of source.matchAll(/(_0x[\da-f]+)=(a0_0x[\da-f]+|_0x[\da-f]+)(?=[,;])/g)) {
+    for (const match of source.matchAll(/\b(\w+)=(\w+)(?=[,;])/g)) {
       if (aliases.has(match[2])) aliases.add(match[1]);
     }
   } while (aliases.size !== previousSize);
-  const calls = new RegExp(`(?:${[...aliases].join('|')})\\((0x[\\da-f]+)\\)`, 'g');
+  const calls = new RegExp(`\\b(?:${[...aliases].join('|')})\\((0x[\\da-f]+)\\)`, 'g');
   return source.replace(calls, (_, index) => JSON.stringify(context[decoder[1]](Number(index))));
 }
 
@@ -71,17 +72,30 @@ function staticData(ast, traverse, minimumOffset) {
     },
   });
   if (!news.length) throw new Error('Game news catalog was not found.');
-  const dates = news.map(entry => entry.d);
-  if (new Set(dates).size !== dates.length) throw new Error('Game news dates are ambiguous.');
+  // Several releases can share a date. Keep the oldest entry at its original key.
+  const byDate = {};
+  for (const { d, ...entry } of news.reverse()) {
+    let key = d;
+    for (let i = 2; Object.hasOwn(byDate, key); i++) key = d + '#' + i;
+    byDate[key] = entry;
+  }
   return {
     strings: Object.fromEntries([...strings].sort().map(value => [value, true])),
-    news: Object.fromEntries(news.map(({ d, ...entry }) => [d, entry])),
+    news: byDate,
   };
+}
+
+// Capture every English registration, including small patches and single-entry dictionaries.
+export function captureLocale(source, target) {
+  const register = /function \w+\((\w+),(\w+)='en',(\w+)=''\)\{/;
+  if (!register.test(source)) throw new Error('Game locale registry changed.');
+  return source.replace(register, (match, dict, lang, scope) =>
+    match + `if(${lang}==='en'&&!${scope})Object.assign(globalThis.${target}??={},${dict});`);
 }
 
 async function runtimeData(sourceDirectory, decoded) {
   const { chromium } = await import('@playwright/test');
-  const registry = /var (_0x[\da-f]+)=Object\['create'\]\(null\);/.exec(decoded);
+  const registry = /var (\w+)=Object\['create'\]\(null\);/.exec(decoded);
   if (!registry) throw new Error('Game module registry changed; update the snapshot extractor.');
   const html = await readFile(path.join(sourceDirectory, 'index.html'), 'utf8');
   const locales = await readFile(path.join(sourceDirectory, 'locales.js'), 'utf8');
@@ -93,20 +107,11 @@ async function runtimeData(sourceDirectory, decoded) {
     await page.setContent(html.replace(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi, ''));
     await page.evaluate(() => {
       Object.defineProperty(document, 'readyState', { get: () => 'loading' });
-      globalThis.__snapshotDictionaries = [];
-      const entries = Object.entries;
-      Object.entries = function (object) {
-        const values = entries(object);
-        if (values.length > 10 && values.every(([key, value]) => typeof value === 'string')) {
-          globalThis.__snapshotDictionaries.push(object);
-        }
-        return values;
-      };
     });
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     await page.addScriptTag({ content: locales });
-    await page.addScriptTag({ content: decoded.replace(registry[0], `${registry[0]}globalThis.__snapshotModules=${registry[1]};`) });
+    await page.addScriptTag({ content: captureLocale(decoded, '__snapshotLocale').replace(registry[0], `${registry[0]}globalThis.__snapshotModules=${registry[1]};`) });
     if (errors.length) throw new Error(`Game snapshot initialization failed: ${errors.join('; ')}`);
     return await page.evaluate(() => {
       const root = globalThis.__snapshotModules;
@@ -139,7 +144,7 @@ async function runtimeData(sourceDirectory, decoded) {
         const prototype = typeof value === 'function' ? Object.getOwnPropertyNames(value.prototype || {}).sort() : [];
         shapes.push({ name: /^_[\da-f]{7}$/.test(name) ? null : name, type: Array.isArray(value) ? 'array' : typeof value, keys, prototype });
       }
-      const locale = Object.assign({}, ...globalThis.__snapshotDictionaries);
+      const locale = globalThis.__snapshotLocale;
       if (Object.keys(locale).length < 1000) throw new Error('English locale dictionary was not captured.');
       return { locale, catalogs, shapes };
     });
