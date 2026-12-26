@@ -2655,5 +2655,27 @@
       "Torneos: mirar a los demás",
       "Tournaments: watch the others"
     ]
+  },
+  "2026-12-25": {
+    "chg": [
+      [
+        "Torneos de creadores: en su partida, ahora tienes 5 s para elegir (antes, 10). Si no eliges, te quedas sin elegir: la fusión y el poder se pierden, la evolución y la forma se quedan como están y el Quitamovimientos no cambia nada. Los objetos, uno al azar.",
+        "Creator tournaments: in their run, you now get 5 s to choose (it was 10). If you don't choose, you get nothing: the fusion and the power are lost, the evolution and the form stay as they are and the Move Deleter changes nothing. Items: one at random."
+      ],
+      [
+        "Comunidades: el código extra que saca un creador sale también en su comunidad, junto al de la semana.",
+        "Communities: a creator's extra code now also shows in their community, next to the weekly one."
+      ]
+    ],
+    "fix": [
+      [
+        "Arceus en grupo: si al anfitrión se le cortaba la conexión un momento, el juego se paraba pero Arceus seguía lanzando ataques, que caían todos a la vez al volver. Ya no: con el juego parado, sus ataques no se acumulan.",
+        "Arceus in a group: if the host's connection dropped for a moment, the game paused but Arceus kept casting attacks, which all landed at once when it came back. Not any more: while the game is paused, his attacks don't pile up."
+      ]
+    ],
+    "title": [
+      "Torneos: 5 s para elegir",
+      "Tournaments: 5 s to choose"
+    ]
   }
 }

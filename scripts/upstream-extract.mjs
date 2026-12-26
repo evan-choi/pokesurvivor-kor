@@ -5,7 +5,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import vm from 'node:vm';
 
-export const EXTRACTOR_VERSION = 3;
+export const EXTRACTOR_VERSION = 4;
 const require = createRequire(import.meta.url);
 const obfuscated = /^(?:a0_)?_?0x[\da-f]+$|^_[\da-f]{7}$/;
 
@@ -25,7 +25,19 @@ async function decodeSource(source) {
   const decoder = /const \w+=(a0\w+)(?=[,;])/.exec(source);
   if (!application || !decoder) throw new Error('Game decoder structure changed; update the snapshot extractor.');
   const context = vm.createContext({});
-  vm.runInContext(source.slice(0, application.index), context, { timeout: 10000 });
+  // Some builds hoist the string table from the end of the file. Move only that
+  // declaration before the app so its encoded strings stay out of staticData.
+  const table = /;(?=function (a0\w+)\(\)\{const \w+=\[')/g;
+  const tail = [...source.matchAll(table)].find(match => match.index > application.index &&
+    source.trimEnd().endsWith('return ' + match[1] + '();}'));
+  const prefix = source.slice(0, application.index);
+  if (tail) {
+    const factory = source.slice(tail.index + 1);
+    source = factory + source.slice(0, tail.index + 1);
+    vm.runInContext(factory + prefix, context, { timeout: 10000 });
+  } else {
+    vm.runInContext(prefix, context, { timeout: 10000 });
+  }
   if (typeof context[decoder[1]] !== 'function') throw new Error('Game string decoder is unavailable.');
   const aliases = new Set([decoder[1]]);
   let previousSize;
