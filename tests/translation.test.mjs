@@ -68,9 +68,18 @@ test('all power moves use their official Korean names in both game languages', (
   }
 });
 
+test('tournament timeouts distinguish forfeiting a choice from automatic selection', () => {
+  for (const source of ['Torneo: si no eliges, te quedas sin elegir en 5 s',
+    "Tournament: if you don't choose, you get nothing in 5 s"]) {
+    assert.equal(translate(source), '대회 · 5초 후 선택 기회 소멸');
+  }
+  assert.equal(translate("Tournament: if you don't choose, one is picked at random in 5 s"), '대회 · 선택하지 않으면 5초 후 무작위 선택');
+  assert.equal(translate('Extra code'), '추가 코드');
+});
+
 test('new game news translates the complete Spanish and English paragraphs', () => {
   const { entries } = JSON.parse(readFileSync(new URL('fixtures/official-game-news.json', import.meta.url), 'utf8'));
-  assert.equal(entries.length, 206);
+  assert.equal(entries.length, 210);
   for (const { spanish, english, korean } of entries) {
     assert.equal(translate(spanish), korean, spanish);
     assert.equal(translate(english), korean, english);

@@ -16,6 +16,7 @@ const context = await chromium.launchPersistentContext('', {
 const page = await context.newPage();
 page.setDefaultTimeout(20_000);
 await page.addLocatorHandler(page.locator('#trailer-close'), button => button.click(), { noWaitAfter: true });
+await page.addLocatorHandler(page.locator('#subs-close'), button => button.click());
 const errors = [];
 page.on('pageerror', (error) => errors.push(error.message));
 

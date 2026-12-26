@@ -2632,4 +2632,7 @@ globalThis.PSKO_MESSAGES = globalThis.PSKO_MESSAGES.concat([
   ["−{x} % de tu comunidad","−{x}% from your community","커뮤니티 할인 −{x}%"],
   ["−{x} % de tu comunidad en la próxima skin que compres","−{x}% from your community on the next skin you buy","다음 스킨 구매 시 커뮤니티 할인 −{x}%"],
   ["−{x} % en tu próxima skin, hasta el {x}","−{x}% on your next skin, until {x}","다음 스킨 −{x}% 할인 · {x}까지"],
+  ["ME COMEN VIVO EN CELL SURVIVOR 🧬 La BUILD de rodillos | EP 2","ME COMEN VIVO EN CELL 생존자 🧬 La 전투 구성 de rodillos | EP 2","셀 서바이버에서 산 채로 잡아먹히다 🧬 롤러 조합 2화"],
+  ["Código extra","Extra code","추가 코드"],
+  ["Torneo: si no eliges, te quedas sin elegir en {x} s","Tournament: if you don't choose, you get nothing in {x} s","대회 · {x}초 후 선택 기회 소멸"],
 ]);

@@ -128,6 +128,12 @@ async function capture(label) {
         skippedUserText++;
         return;
       }
+      // Only the creator name may remain in another script inside the live status.
+      if (((attribute === 'text' && element.matches('#menu-crea.live #menu-crea-sub')) ||
+           (attribute === 'title' && element.matches('#menu-crea.live'))) && /^.+ 님 방송 중$/u.test(text)) {
+        skippedUserText++;
+        return;
+      }
       const key = `${text}|${attribute}`;
       if (seen.has(key)) return;
       seen.add(key);
@@ -175,8 +181,8 @@ async function auditGeneratedChoices() {
   await resetScreens();
   const { records, counts } = await run(() => {
     const game = window.__PSKO_TEST_GAME__;
-    const player = game._6546a2d.player;
-    const choices = game._cfed715.STATS.map(stat => ({
+    const player = game._0f341fa.player;
+    const choices = game._fb37179.STATS.map(stat => ({
       type: 'stat', key: `stat:${stat.id}`, title: stat.title, desc: stat.desc,
       icon: stat.icon, color: '#8fa3c4', tag: 'Mejora',
     }));
@@ -186,7 +192,7 @@ async function auditGeneratedChoices() {
     try {
       Math.random = () => 0;
       const sample = Object.assign(Object.create(player), { itemSlots: 3, got4: false, gotWis: false });
-      const offered = game._cfed715.offer(sample, 10000);
+      const offered = game._fb37179.offer(sample, 10000);
       counts.offered = offered.length;
       choices.push(...offered);
     } finally { Math.random = random; }
@@ -241,7 +247,7 @@ async function auditPowerChoices() {
   const records = await run(() => {
     const game = window.__PSKO_TEST_GAME__;
     const powers = game.Power;
-    const config = game._1f019e1;
+    const config = game._70e34bb;
     const names = [
       ...Object.entries(config.Z_BY_TYPE).map(([id, source]) => ({ kind: 'z', id, source })),
       ...Object.entries(config.MAX_BY_TYPE).map(([id, source]) => ({ kind: 'max', id, source })),
@@ -249,7 +255,7 @@ async function auditPowerChoices() {
       ...Object.entries(config.GMAX).map(([id, value]) => ({ kind: 'gmax', id, source: value.name })),
     ];
     const entries = new Map();
-    for (const dex of Object.keys(game._a80a319)) {
+    for (const dex of Object.keys(game._edd4f4d)) {
       for (const option of powers.options(Number(dex))) {
         entries.set(`${option.title}|${option.desc}`, option);
       }
@@ -401,10 +407,10 @@ try {
     const game = window.__PSKO_TEST_GAME__;
     // The official bundle hashes module names; fail explicitly when a release changes them.
     const names = {
-      U: 'U', DB: '_ea09efb', MenuUI: '_39d4bf5', SettingsUI: '_2e90955',
-      NewsUI: '_aba327c', SupportUI: '_9569557', NickUI: '_e5d30e0', GoalsUI: '_301af52',
-      GachaUI: '_38b5894', Moves: '_5fb15bb', RunUI: '_90a706e',
-      ShopUI: '_fadf280', ClosetUI: '_8991bba', MasteryUI: '_78f5c6f',
+      U: 'U', DB: '_2fd797b', MenuUI: '_d651379', SettingsUI: '_0febe4b',
+      NewsUI: '_e5c1df3', SupportUI: '_7f36a23', NickUI: '_bd6a356', GoalsUI: '_e2e0591',
+      GachaUI: '_17ccf8d', Moves: '_cf8df3b', RunUI: '_dd6dda8',
+      ShopUI: '_35e6480', ClosetUI: '_6febb02', MasteryUI: '_9349054',
     };
     const components = Object.fromEntries(Object.entries(names).map(([name, key]) => {
       if (!game?.[key]) throw new Error(`UI audit module changed: ${name}`);
@@ -446,7 +452,7 @@ try {
   for (const [spanish, english] of locale.untranslated) findings.push({ screen: 'locale-registry', spanish, english });
   const nativeChecks = await run((body, preservedLabels) => {
     const game = window.__PSKO_TEST_GAME__;
-    const notice = (template, ...values) => window.PSKO.translate(game.T(game._cdd5f6b.f(template, ...values)));
+    const notice = (template, ...values) => window.PSKO.translate(game.T(game._b1c2022.f(template, ...values)));
     return {
       aliases: ['Mando conectado', 'Mando conectado:', 'atrás / cerrar', 'TIRADA ×100'].map(text => game.T(text)),
       products: ['Switch', 'The Pokémon Company', 'CREDITS.md', 'Authentication > Settings > Authorized domains']
@@ -459,6 +465,7 @@ try {
         return !/[가-힣]/u.test(translated) && preservedLabels[source] !== translated;
       }),
       primalNames: ['Groudon Primigenio', 'Kyogre Primigenio', 'Primal Groudon', 'Primal Kyogre'].map(name => game.T(name)),
+      creator: game.T(game._b1c2022.f('{name}, en directo', 'Fire')),
       playerNames: ['Fire', 'Ash Pokémon', 'Psychic'].flatMap(name => [
         notice('Viendo a {x}', name),
         notice('{name} es el nuevo anfitrión', name),
@@ -470,7 +477,7 @@ try {
   }, preservedLabels);
   if (JSON.stringify(nativeChecks.aliases) !== JSON.stringify(['컨트롤러 연결됨', '컨트롤러 연결됨:', '뒤로 / 닫기', '뽑기 ×100']) ||
       JSON.stringify(nativeChecks.products) !== JSON.stringify(['Switch', 'The Pokémon Company', 'CREDITS.md', 'Authentication > Settings > Authorized domains']) ||
-      nativeChecks.rewritten.length ||
+      nativeChecks.creator !== 'Fire 님 방송 중' || nativeChecks.rewritten.length ||
       JSON.stringify(nativeChecks.primalNames) !== JSON.stringify(['원시그란돈', '원시가이오가', '원시그란돈', '원시가이오가']) ||
       JSON.stringify(nativeChecks.playerNames) !== JSON.stringify(['Fire', 'Ash Pokémon', 'Psychic'].flatMap(name => [
         `${name} 관전 중`, `${name} 님이 새 방장이 되었습니다`,
@@ -483,12 +490,12 @@ try {
   const traitCatalog = await run(() => {
     const game = window.__PSKO_TEST_GAME__;
     return [
-      ...game._303444a.map(nature => {
-        const source = game._901c0a8.name(nature.n);
+      ...game._519a80e.map(nature => {
+        const source = game._329489a.name(nature.n);
         return { kind: 'nature', source, translated: window.PSKO_NATURES[source] || source };
       }),
-      ...Object.keys(game._fe92d04).map(id => {
-        const source = game._901c0a8.abilityName(id);
+      ...Object.keys(game._07e7881).map(id => {
+        const source = game._329489a.abilityName(id);
         return { kind: 'ability', source, translated: window.PSKO_ABILITIES[source] || source };
       }),
     ];
@@ -501,13 +508,13 @@ try {
   }
   const formCatalog = await run(() => {
     const game = window.__PSKO_TEST_GAME__;
-    const definitions = game._ee3b79a;
-    if (!definitions?.list?.length || !game._6bddb4b || !game._a80a319) {
+    const definitions = game._c4d8ea7;
+    if (!definitions?.list?.length || !game._a8e33a9 || !game._edd4f4d) {
       throw new Error('The live Pokémon/form catalog changed.');
     }
     const labels = new Set([
-      ...Object.values(game._a80a319).map(pokemon => pokemon.name),
-      ...Object.values(game._6bddb4b).flatMap(form => [form.name, form.fn]),
+      ...Object.values(game._edd4f4d).map(pokemon => pokemon.name),
+      ...Object.values(game._a8e33a9).flatMap(form => [form.name, form.fn]),
       ...Object.entries(definitions.names.en).flat(),
       ...Object.entries(definitions.fnames.en).flat(),
     ].filter(name => typeof name === 'string' && name));
@@ -539,7 +546,7 @@ try {
       notice.when = () => true;
       localStorage.removeItem(notice.key);
     }
-    window.__PSKO_TEST_GAME__._dd988a6.updateNotices();
+    window.__PSKO_TEST_GAME__._69838a6.updateNotices();
   });
   await capture('account-update-notice');
   if (/[a-z]/i.test(await frame.locator('#scr-savenote').innerText())) {
@@ -571,15 +578,15 @@ try {
       id: 'Local test controller', index: 0, connected: true, mapping: 'standard',
       buttons: Array.from({ length: 17 }, () => ({ pressed: false, value: 0 })), axes: [0, 0, 0, 0],
     }] });
-    window.__PSKO_TEST_GAME__._ce3919c.poll(performance.now());
+    window.__PSKO_TEST_GAME__._f23ead2.poll(performance.now());
   });
   await openPanel('SettingsUI', 'ctl');
   await capture('settings-connected-controller');
   await run(() => { delete navigator.getGamepads; });
   await resetScreens();
-  await run(() => window.__PSKO_TEST_GAME__._87a6ac2.open());
+  await run(() => window.__PSKO_TEST_GAME__._6bf1669.open());
   await capture('touch-layout');
-  await run(() => window.__PSKO_TEST_GAME__._87a6ac2.close());
+  await run(() => window.__PSKO_TEST_GAME__._6bf1669.close());
   await openPanel('NewsUI');
   await capture('news');
   await frame.locator('#news-body .news-more[aria-expanded="false"]').evaluateAll(buttons => buttons.forEach(button => button.click()));
@@ -768,8 +775,8 @@ try {
   await run(() => {
     const save = window.__PSKO_TEST_GAME__.DB.save;
     save.bag = { mint: 5, cap: 5, caph: 5, candy: 70 };
-    save.tms = Object.fromEntries(Object.keys(window.__PSKO_TEST_GAME__._53922e4).map(id => [id, 1]));
-    window.__PSKO_TEST_GAME__._901c0a8.setAbility(121, 0);
+    save.tms = Object.fromEntries(Object.keys(window.__PSKO_TEST_GAME__._9899253).map(id => [id, 1]));
+    window.__PSKO_TEST_GAME__._329489a.setAbility(121, 0);
   });
   await resetScreens(true);
   await frame.locator('[data-go="dex"]').click();
@@ -934,17 +941,17 @@ try {
   await resetScreens();
   await run(() => {
     const game = window.__PSKO_TEST_GAME__;
-    game._a368ed7.showData({ name: 'Local player', title: 'Brillante', favs: [{ dex: 1, shiny: true }],
+    game._2dc5f23.showData({ name: 'Local player', title: 'Brillante', favs: [{ dex: 1, shiny: true }],
       best: { solo: 200, group: 300, level: 40, bosses: 8, legends: 2, kills: 700, medals: 0 } });
     game.UI.show('scr-profile');
   });
   await capture('public-profile');
   await resetScreens(true);
-  await run(() => window.__PSKO_TEST_GAME__._075f538.play());
-  await frame.waitForFunction(() => !!window.__PSKO_TEST_GAME__._6546a2d.player);
+  await run(() => window.__PSKO_TEST_GAME__._61aabee.play());
+  await frame.waitForFunction(() => !!window.__PSKO_TEST_GAME__._0f341fa.player);
   await frame.keyboard.press('Escape');
   await run(() => {
-    const game = window.__PSKO_TEST_GAME__, player = game._6546a2d.player;
+    const game = window.__PSKO_TEST_GAME__, player = game._0f341fa.player;
     player.orbs = ['slumber', 'slow', 'blowback', 'focus'].map(id => ({ id, n: 3 }));
     player.orbBuff = { focus: 12, luminous: 13, quick: 8 };
     player.statsTaken = { hp: 3, magnet: 2 };
@@ -972,17 +979,17 @@ try {
   await resetScreens();
   await run(() => {
     const game = window.__PSKO_TEST_GAME__;
-    const player = game._6546a2d.player;
-    game.RunUI.showEvo({ ...player, dex: 1, mon: { ...game._a80a319[1], nature: player.mon.nature } },
+    const player = game._0f341fa.player;
+    game.RunUI.showEvo({ ...player, dex: 1, mon: { ...game._edd4f4d[1], nature: player.mon.nature } },
       { opts: [2, 3], all: [2, 3], half: false }, () => {});
   });
   await capture('pokemon-evolution-choices');
   await resetScreens();
   await run(() => {
     const game = window.__PSKO_TEST_GAME__;
-    const player = game._6546a2d.player;
-    game.RunUI.showForm({ ...player, dex: 479, form: 0, mon: { ...game._a80a319[479], nature: player.mon.nature } },
-      { forms: game._d002733.of(479, 'stat') }, () => {});
+    const player = game._0f341fa.player;
+    game.RunUI.showForm({ ...player, dex: 479, form: 0, mon: { ...game._edd4f4d[479], nature: player.mon.nature } },
+      { forms: game._d19ed9b.of(479, 'stat') }, () => {});
   });
   await capture('pokemon-form-choices');
   for (const gengar of [false, true]) {
@@ -992,7 +999,7 @@ try {
       game.RunUI.showOver({ dead: !gengar, time: 600, level: 40, kills: 1500, coins: 200,
         t1: 3, t10: 2, candy: 10, judge: { gengar, dmg: 20000, time: 120 },
         chal: { cond: game.Challenge.CONDS[0], prize: true },
-        mastery: { dex: 1, gained: 200, after: gengar ? 1e9 : 200, got: Object.keys(game._ac634de.BY) },
+        mastery: { dex: 1, gained: 200, after: gengar ? 1e9 : 200, got: Object.keys(game._0105c78.BY) },
         moves: [{ id: 'psychic', name: 'Psíquico', lvl: 5 }], caught: [{ dex: 1, isNew: true }], record: true }, () => {});
     }, gengar);
     await capture(gengar ? 'run-rewards-gengar-complete-mastery' : 'run-rewards-arceus-mastery');
