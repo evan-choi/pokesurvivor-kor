@@ -3,6 +3,8 @@
 import { TIER_SOURCE, DEX_SOURCE, readOwnedPokemon, parseRankings, validateRankings, rankOwnedPokemon } from './owned-pokemon.mjs';
 import { createPokemonSearch } from './pokemon-search.mjs';
 
+document.getElementById('version').textContent = 'v' + chrome.runtime.getManifest().version;
+
 const collectionStatus = document.getElementById('collection-status');
 const collectionCount = document.getElementById('collection-count');
 const pokemonList = document.getElementById('pokemon-list');

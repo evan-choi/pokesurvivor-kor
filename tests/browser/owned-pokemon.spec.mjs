@@ -98,6 +98,12 @@ test('popup keeps its header and shows the collection or launch button according
   await expect(github).toHaveAttribute('href', 'https://github.com/evan-choi/pokesurvivor-kor');
   await expect(github).toHaveAttribute('target', '_blank');
   await expect(github).toHaveAttribute('rel', 'noopener noreferrer');
+  const version = await popup.evaluate(() => 'v' + chrome.runtime.getManifest().version);
+  await expect(popup.locator('#version')).toHaveText(version);
+  const label = await popup.locator('#version').boundingBox();
+  const heading = await popup.locator('h1').boundingBox();
+  expect(label.x).toBeGreaterThan(heading.x + heading.width);
+  expect(label.y + label.height).toBeLessThanOrEqual(heading.y + heading.height + 1);
   const headerBounds = await popup.locator('header').boundingBox();
   const githubBounds = await github.boundingBox();
   expect(Math.abs(githubBounds.y + githubBounds.height / 2 - headerBounds.y - headerBounds.height / 2)).toBeLessThan(1);
@@ -116,7 +122,7 @@ test('popup keeps its header and shows the collection or launch button according
   await expect(popup.locator('.play')).toBeVisible();
   await expect(popup.locator('header')).toBeVisible();
   await expect(popup.locator('.collection')).toBeHidden();
-  expect((await popup.locator('body').innerText()).replace(/\s+/g, ' ').trim()).toBe('POKÉSURVIVOR 한국어 모드 게임 열기 ↗');
+  expect((await popup.locator('body').innerText()).replace(/\s+/g, ' ').trim()).toBe('POKÉSURVIVOR 한국어 모드 ' + version + ' 게임 열기 ↗');
   await popup.locator('body').screenshot({ path: testInfo.outputPath('game-closed.png') });
 });
 

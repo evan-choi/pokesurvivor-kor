@@ -8,7 +8,9 @@ header { display: flex; flex-shrink: 0; gap: 12px; align-items: center; margin-b
 header span { font-size: 10px; letter-spacing: 2px; color: #b4c6ee; font-weight: 700; }
 .github-link { display: grid; place-items: center; flex-shrink: 0; width: 32px; height: 32px; margin-left: auto; color: #b4c6ee; border-radius: 6px; }
 .github-link:hover { color: #f3f6ff; background: #1b2c50; }
-h1 { margin: 3px 0 0; font-size: 22px; }
+.popup-title { display: flex; align-items: baseline; gap: 8px; margin-top: 3px; white-space: nowrap; }
+h1 { margin: 0; font-size: 22px; }
+#version { margin: 0; font-size: 12px; color: #aabddf; }
 strong { font-size: 14px; }
 small { display: block; margin-top: 5px; color: #c4d0e8; font-size: 11px; }
 a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #8db7ff; outline-offset: 3px; }
